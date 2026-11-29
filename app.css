@@ -436,6 +436,35 @@ a { color: var(--brass); }
 .opt[aria-pressed="true"] { background: var(--seat); border-color: var(--seat); color: var(--seat-ink); }
 .opt small { color: inherit; opacity: 0.75; margin-left: 4px; }
 .fgroup .hint.sub { margin: 12px 0 8px; }
+/* Tagesleiste: bestimmten Tag wählen, seitlich wischbar */
+.daystrip {
+  position: relative;
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  padding: 2px 2px 8px;
+  margin: 0 -2px;
+}
+.opt.day {
+  flex: 0 0 auto;
+  display: grid;
+  justify-items: center;
+  gap: 1px;
+  min-width: 54px;
+  padding: 6px 8px;
+  border-radius: var(--r-s);
+  line-height: 1.15;
+  scroll-snap-align: start;
+}
+.opt.day .dw { font-size: 12px; opacity: 0.8; }
+.opt.day .dd { font-size: 15px; font-weight: 600; }
+.opt.day small { margin: 0; font-size: 11px; }
+.opt.day.we:not([aria-pressed="true"]) .dw { color: var(--brass); opacity: 1; }
+.opt.day.zero:not([aria-pressed="true"]) { opacity: 0.4; }
+.opt.day.wk { margin-left: 8px; }
 .vlist { display: grid; gap: 6px; }
 .vlist .opt { border-radius: var(--r-s); text-align: left; display: flex; justify-content: space-between; gap: 10px; }
 .vlist .opt span:last-child { opacity: 0.8; font-size: 13px; }

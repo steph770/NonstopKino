@@ -79,6 +79,10 @@ const MON = ["Jänner", "Februar", "März", "April", "Mai", "Juni", "Juli", "Aug
 const pad = (n) => String(n).padStart(2, "0");
 function startOfDay(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
 function addDays(d, n) { const x = new Date(d); x.setDate(x.getDate() + n); return x; }
+// Bestimmter Tag im Wann-Filter: state.when = "2026-12-03"
+const DAY_RE = /^\d{4}-\d{2}-\d{2}$/;
+function isDayKey(k) { return DAY_RE.test(k || ""); }
+function isoDay(d) { return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`; }
 
 function dayWord(d, now) {
   const diff = Math.round((startOfDay(d) - startOfDay(now)) / 864e5);
@@ -413,7 +417,7 @@ async function connectGroup() {
   GROUP.me = loadMe();
   renderGroupInfo();
   try {
-    const mod = await import("./gruppe.js?v=18");
+    const mod = await import("./gruppe.js?v=19");
     GROUP.status = "verbinde";
     renderGroupInfo();
     GROUP.api = await mod.connect({
@@ -441,6 +445,7 @@ async function connectGroup() {
 
 function whenRange(key, now) {
   const today = startOfDay(now);
+  if (isDayKey(key)) { const d = parseLocal(key); return [d, addDays(d, 1)]; }
   switch (key) {
     case "today": return [now, addDays(today, 1)];
     case "tomorrow": return [addDays(today, 1), addDays(today, 2)];
@@ -457,6 +462,28 @@ function whenRange(key, now) {
     default: return [now, new Date(8.64e15)];
   }
 }
+function whenLabel(key, now = new Date()) {
+  if (isDayKey(key)) return dayWord(parseLocal(key), now);
+  const w = WHEN.find((x) => x[0] === key);
+  return w ? w[1] : "";
+}
+// Ein gewählter Tag, der schon vorbei ist (App über Nacht offen), fällt auf die Voreinstellung zurück.
+function fixStaleDay(now = new Date()) {
+  const stale = isDayKey(state.when) ? state.when < isoDay(now) : !WHEN.some((w) => w[0] === state.when);
+  if (stale) { state.when = DEFAULTS.when; saveState(); }
+}
+// Welcher Tag in der Tagesleiste markiert ist (Heute/Morgen zählen mit)
+function selectedDay(now) {
+  if (isDayKey(state.when)) return state.when;
+  if (state.when === "today") return isoDay(now);
+  if (state.when === "tomorrow") return isoDay(addDays(now, 1));
+  return null;
+}
+function showPasses(s) {
+  if (state.cinemas.length && !state.cinemas.includes(s.cinema)) return false;
+  if (state.versions.length && !state.versions.includes(s.version)) return false;
+  return true;
+}
 
 /* ---------- Filtern & Sortieren ---------- */
 function screeningsFor(film, now, ignoreFilters = false) {
@@ -465,9 +492,7 @@ function screeningsFor(film, now, ignoreFilters = false) {
     if (s._d < now) return false;
     if (ignoreFilters) return true;
     if (s._d < from || s._d >= to) return false;
-    if (state.cinemas.length && !state.cinemas.includes(s.cinema)) return false;
-    if (state.versions.length && !state.versions.includes(s.version)) return false;
-    return true;
+    return showPasses(s);
   });
 }
 
@@ -586,6 +611,7 @@ function ticketHTML({ f, shows }, now, i = 0) {
 }
 
 function renderList() {
+  fixStaleDay();
   const el = $("#list");
   const { rows, now } = compute();
   const totalShows = rows.reduce((n, r) => n + r.shows.length, 0);
@@ -608,7 +634,7 @@ function renderList() {
 }
 
 const CHIP_DEFS = [
-  ["when", "Wann", () => (state.when !== DEFAULTS.when ? WHEN.find((w) => w[0] === state.when)[1] : "")],
+  ["when", "Wann", () => (state.when !== DEFAULTS.when ? whenLabel(state.when) : "")],
   ["votes", "Bewertung", () => voteFilterCount()],
   ["cinemas", "Kino", () => state.cinemas.length],
   ["versions", "Fassung", () => state.versions.length],
@@ -624,7 +650,7 @@ function renderChips() {
     const on = !!v;
     if (key === "votes" && !GROUP.code) return "";
     if (key === "when") {
-      const cur = WHEN.find((w) => w[0] === state.when)[1];
+      const cur = whenLabel(state.when);
       return `<button type="button" class="chip${on ? " on" : ""}" data-open="when">${esc(cur)}</button>`;
     }
     const extra = on ? `<span class="n">${typeof v === "number" ? v : esc(v)}</span>` : "";
@@ -634,6 +660,37 @@ function renderChips() {
 
 function optBtn(group, value, label, pressed, sub = "") {
   return `<button type="button" class="opt" data-group="${group}" data-value="${esc(value)}" aria-pressed="${pressed}">${esc(label)}${sub ? `<small>${esc(sub)}</small>` : ""}</button>`;
+}
+
+function dayStripHTML(now, upcoming) {
+  const total = new Map(), match = new Map();
+  for (const { s, f } of upcoming) {
+    const k = isoDay(s._d);
+    total.set(k, (total.get(k) || 0) + 1);
+    if (showPasses(s) && filmPasses(f)) match.set(k, (match.get(k) || 0) + 1);
+  }
+  const sel = selectedDay(now);
+  if (sel && sel >= isoDay(now) && !total.has(sel)) total.set(sel, 0);
+  const days = [...total.keys()].sort();
+  const btns = days.map((k, i) => {
+    const d = parseLocal(k);
+    const n = match.get(k) || 0;
+    const wd = d.getDay();
+    const word = dayWord(d, now);
+    const top = word === "Heute" || word === "Morgen" ? word : WD[wd];
+    const cls = ["opt", "day", n ? "" : "zero", wd === 0 || wd === 6 ? "we" : "", wd === 1 && i > 0 ? "wk" : ""].filter(Boolean).join(" ");
+    const label = `${WD_LONG[wd]}, ${d.getDate()}. ${MON[d.getMonth()]}, ${n} ${n === 1 ? "Vorstellung" : "Vorstellungen"}`;
+    return `<button type="button" class="${cls}" data-group="when" data-value="${k}" aria-pressed="${sel === k}" aria-label="${esc(label)}">
+      <span class="dw">${top}</span><span class="dd">${d.getDate()}.${d.getMonth() + 1}.</span><small>${n}</small></button>`;
+  }).join("");
+  return `<div class="daystrip" role="group" aria-label="Bestimmter Tag">${btns}</div>`;
+}
+// Gewählten Tag in der Leiste sichtbar machen (beim Öffnen des Filters)
+function centerDay() {
+  document.querySelectorAll(".daystrip").forEach((strip) => {
+    const b = strip.querySelector('[aria-pressed="true"]');
+    strip.scrollLeft = b ? b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2 : 0;
+  });
 }
 
 function filterHTML() {
@@ -668,7 +725,10 @@ function filterHTML() {
   return `
   <section class="fgroup" id="f-when"><h3>Wann</h3><div class="opts">
     ${WHEN.map(([k, l]) => optBtn("when", k, l, state.when === k)).join("")}
-  </div></section>
+  </div>
+    <p class="hint sub">Oder ein bestimmter Tag. Die Zahl zeigt, wie viele Vorstellungen zu deinen übrigen Filtern passen.</p>
+    ${dayStripHTML(now, upcoming)}
+  </section>
   ${votesHTML}
   <section class="fgroup" id="f-cinemas"><h3>Kino</h3><div class="opts">
     ${cinemas.map((c) => optBtn("cinemas", c, c, state.cinemas.includes(c))).join("")}
@@ -695,14 +755,21 @@ function filterHTML() {
 }
 
 function renderFilters() {
+  fixStaleDay();
+  // Seitliche Position der Tagesleisten merken, damit sie beim Neuzeichnen nicht zurückspringen
+  const keep = [...document.querySelectorAll(".daystrip")].map((el) => el.scrollLeft);
   const html = filterHTML();
   $("#sheetBody").innerHTML = html;
   const any = activeCount() + (state.q ? 1 : 0) > 0;
   $("#side").innerHTML = (any ? `<button type="button" class="ghost side-reset" data-reset>✕ Alle Filter löschen</button>` : "") + html;
+  document.querySelectorAll(".daystrip").forEach((el, i) => { if (keep[i]) el.scrollLeft = keep[i]; });
 }
 
 function toggle(group, value) {
-  if (group === "when") state.when = value;
+  if (group === "when") {
+    const now = new Date();
+    state.when = value === isoDay(now) ? "today" : value === isoDay(addDays(now, 1)) ? "tomorrow" : value;
+  }
   else if (group === "metaMin") state.metaMin = Number(value);
   else if (group === "rtMin") state.rtMin = Number(value);
   else if (group === "allWant") state.allWant = !state.allWant;
@@ -819,6 +886,7 @@ function bind() {
     if (t.dataset.open) {
       renderFilters();
       $("#sheet").showModal();
+      centerDay();
       const sec = $(`#sheetBody #f-${t.dataset.open}`);
       if (sec) sec.scrollIntoView({ block: "start" });
       return;
@@ -864,6 +932,17 @@ function bind() {
     }
   });
   $("#sheet").addEventListener("click", (e) => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+  // Mausrad scrollt die Tagesleiste seitlich (am Handy wischt man ohnehin)
+  document.addEventListener("wheel", (e) => {
+    const strip = e.target.closest && e.target.closest(".daystrip");
+    if (!strip || Math.abs(e.deltaX) >= Math.abs(e.deltaY)) return;
+    const max = strip.scrollWidth - strip.clientWidth;
+    if (max <= 0) return;
+    const left = strip.scrollLeft;
+    if ((e.deltaY < 0 && left <= 0) || (e.deltaY > 0 && left >= max - 1)) return;
+    e.preventDefault();
+    strip.scrollLeft = left + e.deltaY;
+  }, { passive: false });
   $("#detail").addEventListener("cancel", (e) => { e.preventDefault(); closeDetail(); });
   window.addEventListener("popstate", () => { if (!location.hash.startsWith("#film=")) closeDetail(true); });
   document.addEventListener("input", (e) => {
@@ -946,6 +1025,7 @@ async function init() {
   }
   $("#status").textContent = statusText();
   renderFilters();
+  centerDay();
   renderList();
   connectGroup();
   const m = location.hash.match(/^#film=(.+)$/);
