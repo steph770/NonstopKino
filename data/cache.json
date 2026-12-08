@@ -58,8 +58,8 @@
    "ics": {
     "2026-12-21T20:30|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201639"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:53+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:43+01:00"
   },
   "2001-a-space-odyssey": {
    "facts": {
@@ -213,8 +213,8 @@
    "ics": {
     "2026-12-18T20:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202131"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:53+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:44+01:00"
   },
   "a-chump-at-oxford": {
    "facts": {
@@ -238,7 +238,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:39:56+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -273,8 +273,8 @@
     "2026-12-26T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202104",
     "2027-01-03T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202103"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:54+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:44+01:00"
   },
   "a-goodnight-kiss-irena": {
    "facts": {
@@ -382,7 +382,7 @@
     "rt": 76
    },
    "omdbAt": "2026-12-07T14:39:58+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -500,8 +500,8 @@
     "metascore": null,
     "rt": 97
    },
-   "omdbAt": "2026-12-06T13:03:27+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:44+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -542,8 +542,8 @@
     "metascore": null,
     "rt": 63
    },
-   "omdbAt": "2026-12-06T13:03:27+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:45+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -663,8 +663,8 @@
    "ics": {
     "2027-02-04T19:30|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=205243"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-07T14:39:58+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:45+01:00"
   },
   "abschied-von-gestern": {
    "facts": {
@@ -817,8 +817,8 @@
     "metascore": 89,
     "rt": 90
    },
-   "omdbAt": "2026-12-06T13:03:28+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:45+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -897,8 +897,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:29+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:46+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -940,8 +940,8 @@
     "metascore": 89,
     "rt": 93
    },
-   "omdbAt": "2026-12-06T13:03:29+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:46+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -1069,8 +1069,8 @@
     "metascore": 71,
     "rt": 88
    },
-   "omdbAt": "2026-12-06T13:03:29+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:46+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -1145,8 +1145,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:30+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:46+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -1196,8 +1196,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:31+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:47+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -1322,8 +1322,8 @@
     "metascore": 77,
     "rt": 86
    },
-   "omdbAt": "2026-12-06T13:03:31+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:47+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -1366,8 +1366,8 @@
     "metascore": 79,
     "rt": 95
    },
-   "omdbAt": "2026-12-06T13:03:31+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:47+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "NZ",
@@ -1403,8 +1403,8 @@
    "ics": {
     "2026-12-15T19:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202152"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:54+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:48+01:00"
   },
   "angry-spirits": {
    "facts": {
@@ -1443,8 +1443,8 @@
     "metascore": 77,
     "rt": 97
    },
-   "omdbAt": "2026-12-06T13:03:32+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:48+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -1485,8 +1485,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:32+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:48+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -1570,8 +1570,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:32+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:48+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "UA",
@@ -1614,7 +1614,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:39:59+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "IT",
@@ -1662,7 +1662,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:39:59+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -1681,6 +1681,50 @@
    },
    "tmdbAt": "2026-11-28T12:55:04+01:00",
    "tmdbId": 1769019
+  },
+  "audrey": {
+   "facts": {
+    "cast": "",
+    "description": "Audrey Hepburn gewann ihren ersten Oscar im Alter von 24 Jahren und entwickelte sich zu einer der größten kulturellen Ikonen der Welt: Eine einmalige Schönheit und legendärer Star des Goldenen Zeitalters Hollywoods, dessen Stil und bahnbrechende Zusammenarbeit mit Hubert de Givenchy weiter an Fahrt aufnahm. Aber wer war die echte Audrey Hepburn? Die Filmemacherin Helena Coan untersucht das bemerkenswerte Leben und die Karriere der Schauspielerin und Modeikone Audrey Hepburn.",
+    "director": "Helena Coan",
+    "language": "Englisch",
+    "runtime": 100,
+    "title": "Audrey",
+    "year": 2020
+   },
+   "factsAt": "2026-12-08T15:34:49+01:00",
+   "ics": {
+    "2026-12-16T19:30|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=192320"
+   },
+   "omdb": {
+    "imdbRating": 7.1,
+    "imdbVotes": 2937,
+    "metascore": 66,
+    "rt": 79
+   },
+   "omdbAt": "2026-12-08T15:34:50+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "GB",
+     "US"
+    ],
+    "genres": [
+     "Dokumentarfilm",
+     "Historie",
+     "TV-Film"
+    ],
+    "imdbId": "tt10731386",
+    "origin": "us",
+    "originalTitle": "Audrey",
+    "overview": "",
+    "poster": "/ikAgImz1rkedYM2mW0TeGZP1xdi.jpg",
+    "runtime": 101,
+    "trailer": "https://www.youtube.com/watch?v=DOY77nyd6fY",
+    "year": 2020
+   },
+   "tmdbAt": "2026-12-08T15:34:49+01:00",
+   "tmdbId": 757388
   },
   "auf-der-suche-nach-der-weihnachtswerkstatt": {
    "facts": {
@@ -1741,8 +1785,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:32+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:50+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "NO"
@@ -1784,8 +1828,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:33+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:50+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -1828,7 +1872,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:00+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "LV",
@@ -2090,7 +2134,7 @@
     "2026-12-18T19:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202297",
     "2026-12-20T20:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202296"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -2310,8 +2354,8 @@
     "metascore": 79,
     "rt": 100
    },
-   "omdbAt": "2026-12-06T13:03:33+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:51+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -2397,8 +2441,8 @@
     "metascore": null,
     "rt": 79
    },
-   "omdbAt": "2026-12-06T13:03:33+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:51+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -2635,8 +2679,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:33+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:51+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -2765,8 +2809,8 @@
    "ics": {
     "2026-12-20T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202260"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:55+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:51+01:00"
   },
   "bloede-muetze": {
    "facts": {
@@ -2808,7 +2852,7 @@
     "rt": 73
    },
    "omdbAt": "2026-12-07T14:40:03+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -2838,17 +2882,26 @@
     "title": "Bloody Tennis",
     "year": 2026
    },
-   "factsAt": "2026-10-31T11:42:40+01:00",
+   "factsAt": "2026-12-08T15:34:52+01:00",
    "ics": {
-    "2026-10-31T21:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=187651"
+    "2026-12-11T20:30|De France": "https://nonstopkino.at/feed/calendar/?id=205842",
+    "2026-12-11T20:45|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206069",
+    "2026-12-12T20:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205899",
+    "2026-12-12T21:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206068",
+    "2026-12-13T20:45|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206066",
+    "2026-12-13T20:45|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205898",
+    "2026-12-15T20:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205897",
+    "2026-12-16T21:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206065",
+    "2026-12-17T20:30|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206067"
    },
    "omdb": {
     "imdbRating": 5.7,
     "imdbVotes": 27,
-    "metascore": null
+    "metascore": null,
+    "rt": 67
    },
-   "omdbAt": "2026-10-31T12:34:03+01:00",
-   "seenAt": "2026-10-31T20:41:20+01:00",
+   "omdbAt": "2026-12-08T15:34:53+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -2860,13 +2913,13 @@
     "imdbId": "tt34735922",
     "origin": "intl",
     "originalTitle": "Bloody Tennis",
-    "overview": "",
-    "poster": "/3lc1DsvKGUEtAcd8Od0viYk327Y.jpg",
-    "runtime": 94,
-    "trailer": "https://www.youtube.com/watch?v=0mqIGYUr3_4",
+    "overview": "Nachdem Sophie aus Detroit an einer elitären Tennisakademie aufgenommen wird, die tief im Süden Europas verborgen liegt, sieht sie sich nicht nur gnadenloser Konkurrenz in der Form fanatischer junger Spielerinnen gegenüber, sondern auch den zunehmend unheimlichen Einflüssen der Schule selbst. Als die Grenzen zwischen Ehrgeiz und Moral, Realität und Alptraum verschwimmen, wird Sophie langsam klar, dass der Weg zum Ruhm nur weiterführt, wenn sie bereit ist, einen Teil von sich selbst hinter sich zu lassen.",
+    "poster": "/kLTxxHwzPlusGDQlmu6nDtcYCQH.jpg",
+    "runtime": 95,
+    "trailer": "https://www.youtube.com/watch?v=ok6yoDd-FKU",
     "year": 2026
    },
-   "tmdbAt": "2026-10-31T11:16:44+01:00",
+   "tmdbAt": "2026-12-08T15:34:52+01:00",
    "tmdbId": 1314122
   },
   "blow-up": {
@@ -2892,7 +2945,7 @@
     "rt": 86
    },
    "omdbAt": "2026-12-07T14:40:04+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -3148,8 +3201,8 @@
     "metascore": 81,
     "rt": 82
    },
-   "omdbAt": "2026-12-06T13:03:34+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:53+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -3198,10 +3251,10 @@
     "imdbRating": null,
     "imdbVotes": null,
     "metascore": null,
-    "rt": 88
+    "rt": 89
    },
-   "omdbAt": "2026-12-01T22:19:33+01:00",
-   "seenAt": "2026-12-03T03:30:58+01:00",
+   "omdbAt": "2026-12-08T15:34:53+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -3271,8 +3324,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:34+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:54+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -3331,7 +3384,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:05+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "IT"
@@ -3500,7 +3553,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:06+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -3523,6 +3576,49 @@
    "tmdbAt": "2026-12-07T14:40:05+01:00",
    "tmdbId": 149738
   },
+  "cage-wolves": {
+   "facts": {
+    "cast": "",
+    "description": "Der Dokumentarfilm CAGE WOLVES zeigt roh, ungeschönt und hautnah die Realität marginalisierter junger Männer in Wien. Bei Cage Wolves, einem Mixed Martial Arts-Gym in Wien Floridsdorf, finden Sie Halt, Sinn und Gemeinschaft. Der Film dokumentiert ihren Kampf um Anerkennung in einer Welt, in der niemand hinschaut oder auf sie wartet.  CAGE WOLVES ist eine unvoreingenommene, explorative Begegnung und ein Beitrag zu einer konstruktiven Debatte über Migration, Gewalt, Männlichkeit und soziale Gerechtigkeit.",
+    "director": "Moritz Wehr, Michael Suntinger, Philipp Wohltmann",
+    "language": "Deutsch",
+    "runtime": 74,
+    "title": "Cage Wolves",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:34:54+01:00",
+   "ics": {
+    "2026-12-13T14:55|Leokino": "https://nonstopkino.at/feed/calendar/?id=205315",
+    "2026-12-14T16:35|Leokino": "https://nonstopkino.at/feed/calendar/?id=205308",
+    "2027-01-12T20:00|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=205969"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-08T15:34:55+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "AT"
+    ],
+    "genres": [
+     "Dokumentarfilm"
+    ],
+    "imdbId": "tt45811121",
+    "origin": "at",
+    "originalTitle": "Cage Wolves",
+    "overview": "Der Dokumentarfilm CAGE WOLVES zeigt roh, ungeschönt und hautnah die Realität marginalisierter junger Männer in Wien. Bei Cage Wolves, einem Mixed Martial Arts-Gym in Wien Floridsdorf, finden Sie Halt, Sinn und Gemeinschaft. Der Film dokumentiert ihren Kampf um Anerkennung in einer Welt, in der niemand hinschaut oder auf sie wartet.  CAGE WOLVES ist eine unvoreingenommene, explorative Begegnung und ein Beitrag zu einer konstruktiven Debatte über Migration, Gewalt, Männlichkeit und soziale Gerechtigkeit.",
+    "poster": "/6HxnVcegrQ98PHwQnNHltjBQJCM.jpg",
+    "runtime": 74,
+    "trailer": "https://www.youtube.com/watch?v=SezAA8TqwbQ",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:34:55+01:00",
+   "tmdbId": 1749240
+  },
   "camila-das-maedchen-und-der-priester": {
    "facts": {
     "cast": "Susú Pecoraro, Imanol Arias, Héctor Alterio, Elena Tasisto, Mona Maris",
@@ -3544,8 +3640,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:34+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:55+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AR",
@@ -3721,6 +3817,49 @@
    "seenAt": "2026-12-07T14:41:22+01:00",
    "tmdbAt": "2026-12-06T21:37:56+01:00"
   },
+  "casablanca": {
+   "facts": {
+    "cast": "Humphrey Bogart, Ingrid Bergman, Paul Henreid",
+    "description": "Humphrey Bogart und Ingrid Bergman: die nordafrikanische Hitze und die träge rotierenden Ventilatoren, die große Politik und die an diesem gottverlassenen Ort Gestrandeten, Rick’s American Café; eine herzzereißende Liebesgeschichte; der sich mit Zynismus wappnende Kerl und die Fraue des anderen; sein selbstloser Verzicht, ihre Abschiedstränen und der alle Sehnsüchte bündelnde Song \"As time goes by\". Ein von der Kritik noch immer nicht gewürdigtes Meisterwerk.",
+    "director": "Michael Curtiz",
+    "language": "Englisch",
+    "runtime": 102,
+    "title": "Casablanca",
+    "year": 1942
+   },
+   "factsAt": "2026-12-08T15:34:56+01:00",
+   "ics": {
+    "2026-12-24T18:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206003",
+    "2026-12-29T18:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205979"
+   },
+   "omdb": {
+    "imdbRating": 8.5,
+    "imdbVotes": 662325,
+    "metascore": 100,
+    "rt": 99
+   },
+   "omdbAt": "2026-12-08T15:34:57+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Drama",
+     "Liebesfilm"
+    ],
+    "imdbId": "tt0034583",
+    "origin": "us",
+    "originalTitle": "Casablanca",
+    "overview": "Während des Zweiten Weltkrieges betreibt der zynische Amerikaner Rick Blaine eine Bar in Casablanca, in der eines Tages der vor den Nazis geflohene Widerstandskämpfer Victor Laszlo mit seiner Frau Ilsa auftaucht. Von Nazi-Major Strasser verfolgt hoffen sie, dass ihnen Rick zur Flucht in die USA verhelfen kann. Nach anfänglicher Weigerung erfüllt Rick, der früher eine Affäre mit Ilsa hatte, ihren Wunsch. Kurz vor dem Abflug muss sich Ilsa endgültig zwischen den beiden Männern entscheiden.",
+    "poster": "/9qxNdrySV2fb0BBNSPIg0NVtjuf.jpg",
+    "runtime": 98,
+    "trailer": "https://www.youtube.com/watch?v=MF7JH_54d8c",
+    "year": 1943
+   },
+   "tmdbAt": "2026-12-08T15:34:56+01:00",
+   "tmdbId": 289
+  },
   "catch-me-if-you-can": {
    "facts": {
     "cast": "Leonardo DiCaprio, Tom Hanks, Christopher Walken, Martin Sheen, Jennifer Garner, Ellen Pompeo",
@@ -3743,7 +3882,7 @@
     "rt": 96
    },
    "omdbAt": "2026-12-07T14:40:07+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -3785,7 +3924,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:08+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -3973,8 +4112,8 @@
     "metascore": 72,
     "rt": 83
    },
-   "omdbAt": "2026-12-06T13:03:34+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:57+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -4033,8 +4172,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:35+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:57+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "PL"
@@ -4093,8 +4232,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:35+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:57+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "CZ",
@@ -4136,8 +4275,8 @@
     "metascore": 78,
     "rt": 88
    },
-   "omdbAt": "2026-12-06T13:03:35+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:58+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "HK"
@@ -4196,8 +4335,8 @@
     "metascore": 99,
     "rt": 95
    },
-   "omdbAt": "2026-12-06T13:03:35+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:58+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -4275,8 +4414,8 @@
    "ics": {
     "2026-12-30T20:15|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=200148"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:57+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:58+01:00"
   },
   "cloak-and-dagger": {
    "facts": {
@@ -4343,7 +4482,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-07T14:40:09+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -4388,8 +4527,8 @@
     "metascore": 84,
     "rt": 98
    },
-   "omdbAt": "2026-12-06T13:03:36+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:59+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -4424,8 +4563,8 @@
    "ics": {
     "2026-12-17T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202134"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:57+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:34:59+01:00"
   },
   "coffee-and-cigarettes": {
    "facts": {
@@ -4491,8 +4630,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:36+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:34:59+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -4512,6 +4651,67 @@
    },
    "tmdbAt": "2026-11-28T12:55:10+01:00",
    "tmdbId": 1477583
+  },
+  "couscous-und-geheimnisse": {
+   "facts": {
+    "cast": "Younès Boucif, Clara Bretheau, Hiam Abbass",
+    "description": "Mehdi ist ein junger Koch aus Algerien und führt ein Doppelleben. Tagsüber arbeitet er mit seiner Freundin Léa in einem Bistro. Vor seiner Mutter Fatima spielt er dagegen den perfekten Sohn. Sie weiß weder von Léa noch davon, dass Mehdi die französische Küche liebt. Lange geht das gut – bis Léa endlich Mehdis Mutter kennenlernen möchte. Mehdi versucht, das Treffen zu verhindern, und sorgt damit nur für noch mehr Chaos.",
+    "director": "Amine Adjina",
+    "language": "Französisch",
+    "runtime": 105,
+    "title": "Couscous und Geheimnisse",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:35:00+01:00",
+   "ics": {
+    "2026-12-15T09:15|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=183008"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-08T15:35:01+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "BE",
+     "FR",
+     "LU"
+    ],
+    "genres": [
+     "Komödie",
+     "Drama"
+    ],
+    "imdbId": "tt34487826",
+    "origin": "intl",
+    "originalTitle": "La Petite Cuisine de Mehdi",
+    "overview": "Der junge algerische Koch Mehdi führt ein Doppelleben: Während er tagsüber gemeinsam mit seiner Partnerin Léa als Koch in einem Bistro arbeitet, spielt er abends vor seiner algerischen Mutter Fatima den perfekten Sohn und verbirgt vor ihr nicht nur seine Beziehung zu Léa, sondern auch seine Leidenschaft für die französische Kochkultur.",
+    "poster": "/iGUHa0gkvMmOm7t7rSHgvNKgywC.jpg",
+    "runtime": 105,
+    "trailer": "https://www.youtube.com/watch?v=w_2rEw3fpDI",
+    "year": 2025
+   },
+   "tmdbAt": "2026-12-08T15:35:01+01:00",
+   "tmdbId": 1266826
+  },
+  "coward": {
+   "facts": {
+    "cast": "Emmanuel Macchia, Valentin Campagne, Jonas Wertz",
+    "description": "Belgien, 1916. Am Ersten Weltkriegs-Himmel tobt der Grabenkrieg. Der junge Soldat Pierre trifft voller Idealismus an der belgischen Front ein – bereit, sich zu beweisen. Hinter den Linien begegnet er Francis, der die Aufgabe erhält, mit Musik und Theater die Truppenmoral zu stärken. Aus kargen Mitteln entsteht eine Theaterrevue: Rollenspiele, Humor und Kunst bieten den Soldaten einen flüchtigen Rückzugsort vor der Grausamkeit des Krieges. Doch was passiert, wenn die Vorstellung zu Ende geht?",
+    "director": "Lukas Dhont",
+    "language": "Französisch, Niederländisch",
+    "runtime": 111,
+    "title": "Coward",
+    "year": 2025
+   },
+   "factsAt": "2026-12-08T15:35:01+01:00",
+   "ics": {
+    "2026-12-14T20:00|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=205808"
+   },
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:02+01:00"
   },
   "coyote-vs-acme": {
    "facts": {
@@ -4726,8 +4926,8 @@
     "metascore": null,
     "rt": 96
    },
-   "omdbAt": "2026-12-06T13:03:36+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:02+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -4892,8 +5092,8 @@
     "metascore": null,
     "rt": 0
    },
-   "omdbAt": "2026-12-06T13:03:37+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:03+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -4937,8 +5137,8 @@
     "metascore": 70,
     "rt": 75
    },
-   "omdbAt": "2026-12-06T13:03:37+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:03+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -5032,8 +5232,8 @@
     "metascore": 82,
     "rt": 87
    },
-   "omdbAt": "2026-12-06T13:03:37+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:03+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -5074,10 +5274,10 @@
     "imdbRating": 6.9,
     "imdbVotes": 402,
     "metascore": null,
-    "rt": null
+    "rt": 80
    },
-   "omdbAt": "2026-12-06T13:03:37+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:04+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AR",
@@ -5173,8 +5373,8 @@
     "2026-12-27T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202257",
     "2027-01-01T20:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202256"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:57+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:04+01:00"
   },
   "der-bockerer": {
    "facts": {
@@ -5197,7 +5397,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:11+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -5287,7 +5487,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:12+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -5333,8 +5533,8 @@
     "2026-12-07T15:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203987",
     "2026-12-08T14:10|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=204614"
    },
-   "seenAt": "2026-12-06T21:38:26+01:00",
-   "tmdbAt": "2026-12-06T21:37:58+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:05+01:00"
   },
   "der-illusionist": {
    "facts": {
@@ -5354,10 +5554,10 @@
     "imdbRating": 7.4,
     "imdbVotes": 37939,
     "metascore": 82,
-    "rt": null
+    "rt": 90
    },
-   "omdbAt": "2026-12-04T05:27:15+01:00",
-   "seenAt": "2026-12-05T21:36:28+01:00",
+   "omdbAt": "2026-12-08T15:35:05+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -5393,7 +5593,7 @@
    "ics": {
     "2026-12-10T19:30|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=203798"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -5618,8 +5818,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:38+01:00",
-   "seenAt": "2026-12-06T21:38:26+01:00",
+   "omdbAt": "2026-12-08T15:35:05+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -5659,8 +5859,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:38+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:06+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -5681,6 +5881,67 @@
    "tmdbAt": "2026-11-28T12:55:13+01:00",
    "tmdbId": 204625
   },
+  "der-regenbogenfisch": {
+   "facts": {
+    "cast": "",
+    "description": "Der Regenbogenfisch ist mit seinem glitzernden Prachtkleid der schönste Fisch im ganzen Ozean, und er weiß es. Eitel und stolz macht er sich bei den anderen Meeresbewohnern nicht gerade beliebt: Statt mit ihnen zu spielen oder bei Problemen zu helfen, betrachtet sich der Schönling lieber im Spiegel und ignoriert alle anderen. Dann passiert’s! Der Regenbogenfisch verliert seine allerliebste Glitzerschuppe. Ausgerechnet der Kleine Blaue Fisch, den er sonst links liegen lässt, eilt ihm sofort zu Hilfe. Gemeinsam machen sich die beiden in den Tiefen der See auf die Suche. Auf diesem aufregenden Abenteuer erkennt der Regenbogenfisch, dass es viel Wertvolleres als eine verlorene Schuppe gibt",
+    "director": "Florian Moch",
+    "language": "Deutsch",
+    "runtime": 68,
+    "title": "Der Regenbogenfisch",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:35:06+01:00",
+   "ics": {
+    "2026-12-08T10:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203953",
+    "2026-12-08T14:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203981",
+    "2026-12-08T14:00|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204092",
+    "2026-12-09T14:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203952",
+    "2026-12-11T13:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=205966",
+    "2026-12-12T13:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206141",
+    "2026-12-12T15:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=206273",
+    "2026-12-13T14:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206304",
+    "2026-12-13T16:40|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=206261",
+    "2026-12-17T14:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206299",
+    "2026-12-19T14:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206016",
+    "2026-12-20T13:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206013",
+    "2026-12-26T14:15|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205987",
+    "2026-12-28T14:30|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200184",
+    "2026-12-28T15:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205983",
+    "2026-12-29T15:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205980",
+    "2026-12-29T15:00|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200183",
+    "2026-12-30T14:50|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200182"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-08T15:35:07+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "DE",
+     "CH"
+    ],
+    "genres": [
+     "Familie",
+     "Animation",
+     "Abenteuer"
+    ],
+    "imdbId": "tt43632661",
+    "origin": "intl",
+    "originalTitle": "Der Regenbogenfisch",
+    "overview": "Mit seinem schillernden Schuppenkleid ist der Regenbogenfisch der allerschönste Fisch im ganzen Ozean. Doch seine Eitelkeit und sein Stolz sorgen dafür, dass er die anderen Meeresbewohner auf Abstand hält. Erst als der Regenbogenfisch erkennt, dass man Freunde nicht durch Schönheit gewinnen kann, beginnt er, seine Glitzerschuppen mit den anderen Fischen zu teilen. Erstmals wurde der weltweit bekannte Kinderbuch-Klassiker des Schweizer Autors Marcus Pfister von der Augsburger Puppenkiste für die Grossleinwand adaptiert. Einzigartig und zeitgemäss interpretiert – mit frischen Akzenten, Liebe zum Detail.",
+    "poster": "/gjrX5FooRmMT3BXd3woiO67qp6p.jpg",
+    "runtime": 70,
+    "trailer": "https://www.youtube.com/watch?v=LYRHp0SFd4s",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:35:07+01:00",
+   "tmdbId": 1625344
+  },
   "der-revisor": {
    "facts": {
     "cast": "Igor Gorbatschow, Juri Tolubejew, Anastassija Georgijewskaja, Tamara Nossowa, Alexander Polinski",
@@ -5696,8 +5957,8 @@
     "2026-12-22T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202116",
     "2027-01-05T20:15|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202115"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:37:59+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:08+01:00"
   },
   "der-tiger-von-eschnapur": {
    "facts": {
@@ -5739,7 +6000,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-07T14:40:14+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -5822,8 +6083,8 @@
     "metascore": 92,
     "rt": 98
    },
-   "omdbAt": "2026-12-06T13:03:38+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:08+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -5909,7 +6170,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-07T14:40:15+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -6041,7 +6302,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-07T14:40:16+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -6280,7 +6541,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:16+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -6357,8 +6618,8 @@
     "metascore": null,
     "rt": 84
    },
-   "omdbAt": "2026-12-06T13:03:38+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:08+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -6403,8 +6664,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:39+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:09+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -6458,8 +6719,8 @@
     "2026-12-08T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202229",
     "2026-12-15T20:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202228"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:00+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:09+01:00"
   },
   "die-frau-nach-der-man-sich-sehnt": {
    "facts": {
@@ -6482,7 +6743,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:18+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -6501,6 +6762,48 @@
    },
    "tmdbAt": "2026-12-07T14:40:18+01:00",
    "tmdbId": 111831
+  },
+  "die-hard-stirb-langsam": {
+   "facts": {
+    "cast": "BRUCE WILLIS, ALAN RICKMAN UVM.",
+    "description": "Der toughe New Yorker Polizist John McClane (Bruce Willis in der Rolle seines Lebens) fährt zum Weihnachtsfest nach Kalifornien, um sich dort mit seiner Frau, die bei einem japanischen Konzern Karriere gemacht hat, zu versöhnen. Als er in dem riesigen Bürohaus ankommt und sich gerade im Waschraum frischmacht, stürmen dreißig schwerbewaffnete Gangster, die es auf die Wertpapiere des Konzerns abgesehen haben, das Gebäude und riegeln es hermetisch ab.",
+    "director": "JOHN MCTIERNAN",
+    "language": "Englisch",
+    "runtime": 132,
+    "title": "Die Hard – Stirb langsam",
+    "year": 1988
+   },
+   "factsAt": "2026-12-08T15:35:10+01:00",
+   "ics": {
+    "2026-12-14T20:30|Haydn Kino": "https://nonstopkino.at/feed/calendar/?id=205527"
+   },
+   "omdb": {
+    "imdbRating": 8.2,
+    "imdbVotes": 1041575,
+    "metascore": 72,
+    "rt": 94
+   },
+   "omdbAt": "2026-12-08T15:35:11+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Action",
+     "Thriller"
+    ],
+    "imdbId": "tt0095016",
+    "origin": "us",
+    "originalTitle": "Die Hard",
+    "overview": "Eigentlich möchte der New Yorker Polizist John McClane dieses Weihnachten nur seine Noch-Ehefrau Holly, welche in Los Angeles in einer großen, erfolgreichen Firma Karriere gemacht hat, besuchen und das Fest mit den beiden gemeinsamen Kinder verbringen. Als die Feierlichkeiten im Nakatomi Plaza beginnen sollen, stürmt eine Gruppe von Terroristen das Hochhaus und nur John McClane schafft es ihnen zu entwischen. Lediglich bewaffnet mit ein paar Zigaretten und einem Walkie-Talkie, wodurch er den Funk der Geiselnehmer mithören kann, und mit Waffen, welche die Terroristen gelegentlich so rumliegen lassen, muss John nun nicht nur sein eigenes Leben retten, sondern möglichst auch das aller anderen Beteiligten. Und so beschließt er, die äußerst brutale Truppe auszumerzen und sich einen Terroristen nach dem anderen vorzuknöpfen. Während draußen dann schon die Polizei und das FBI stümperhaft versucht, das Gebäude zu stürmen, kämpft McClane ohne Schuhe gegen die 12 Aggressoren...",
+    "poster": "/bEra6hps6fBk7Uq4hE6CioIhKIT.jpg",
+    "runtime": 131,
+    "trailer": "https://www.youtube.com/watch?v=t1cm-E7KeAQ",
+    "year": 1988
+   },
+   "tmdbAt": "2026-12-08T15:35:10+01:00",
+   "tmdbId": 562
   },
   "die-legende-vom-haesslichen-koenig": {
    "facts": {
@@ -6619,8 +6922,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:39+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:11+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "BE",
@@ -6662,8 +6965,8 @@
     "metascore": 64,
     "rt": 79
    },
-   "omdbAt": "2026-12-06T13:03:39+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:11+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -6708,8 +7011,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:39+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:11+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -6872,8 +7175,8 @@
    "ics": {
     "2026-12-13T16:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202177"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:00+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:12+01:00"
   },
   "die-unendliche-geschichte": {
    "facts": {
@@ -6897,8 +7200,8 @@
     "metascore": 49,
     "rt": 83
    },
-   "omdbAt": "2026-12-06T13:03:40+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:12+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -6977,8 +7280,8 @@
    "ics": {
     "2026-12-29T13:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=179736"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:00+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:13+01:00"
   },
   "die-wolle-der-mensch-das-schaf": {
    "facts": {
@@ -7077,8 +7380,8 @@
     "metascore": null,
     "rt": 53
    },
-   "omdbAt": "2026-12-06T13:03:40+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:13+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7176,8 +7479,8 @@
     "2026-12-16T17:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202146",
     "2026-12-23T20:15|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202145"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:01+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:13+01:00"
   },
   "diu-code-sykora-%d0%b3%d1%83%d1%80-%d0%ba%d0%be%d0%b4-%d1%81%d1%96%d0%ba%d0%be%d1%80%d0%b0": {
    "facts": {
@@ -7297,8 +7600,8 @@
     "metascore": 93,
     "rt": 91
    },
-   "omdbAt": "2026-12-06T13:03:41+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:14+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7340,7 +7643,7 @@
     "rt": 89
    },
    "omdbAt": "2026-12-07T14:40:20+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7418,8 +7721,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:41+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:14+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -7440,6 +7743,48 @@
    },
    "tmdbAt": "2026-11-28T12:55:19+01:00",
    "tmdbId": 1170608
+  },
+  "dune-part-two": {
+   "facts": {
+    "cast": "Timothée Chalamet, Florence Pugh, Rebecca Ferguson, Zendaya, Léa Seydoux u.a.",
+    "description": "Die Geschichte der mythischen Reise von Paul Atreides, der sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer begibt, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+    "director": "Denis Villeneuve",
+    "language": "",
+    "runtime": 166,
+    "title": "Dune: Part Two",
+    "year": 2024
+   },
+   "factsAt": "2026-12-08T15:35:14+01:00",
+   "ics": {
+    "2026-12-12T14:00|Haydn Kino": "https://nonstopkino.at/feed/calendar/?id=205570"
+   },
+   "omdb": {
+    "imdbRating": 8.4,
+    "imdbVotes": 797737,
+    "metascore": 79,
+    "rt": 92
+   },
+   "omdbAt": "2026-12-08T15:35:15+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Science Fiction",
+     "Abenteuer"
+    ],
+    "imdbId": "tt15239678",
+    "origin": "us",
+    "originalTitle": "Dune: Part Two",
+    "overview": "Paul Atreides begibt sich mithilfe von Chani und den Fremen auf einen Rachefeldzug gegen die Verschwörer, die seine Familie vernichtet haben. Der junge Paul steht vor der Wahl zwischen der Liebe seines Lebens und dem Schicksal des gesamten Universums. Mit allen Mitteln aber muss er versuchen, eine schreckliche Zukunft zu verhindern – eine Zukunft, die niemand außer ihm vorhersehen kann.",
+    "poster": "/zYLP7Uiqz6XqoiQLAu4XQ6DRUMz.jpg",
+    "runtime": 167,
+    "trailer": "https://www.youtube.com/watch?v=uEFq2Jp9YbE",
+    "year": 2024
+   },
+   "tmdbAt": "2026-12-08T15:35:15+01:00",
+   "tmdbId": 693134
   },
   "e-t-der-ausserirdische": {
    "facts": {
@@ -7465,8 +7810,8 @@
     "metascore": 92,
     "rt": 99
    },
-   "omdbAt": "2026-12-06T13:03:41+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:16+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7487,6 +7832,83 @@
    },
    "tmdbAt": "2026-11-28T12:55:19+01:00",
    "tmdbId": 601
+  },
+  "ebenezer-eine-weihnachtsgeschichte": {
+   "facts": {
+    "cast": "Johnny Depp, Rupert Grint, Daisy Ridley, Sam Claflin, Tramell Tillman",
+    "description": "Eine spannende Geistergeschichte, die in Dickens' London spielt und der übernatürlichen Reise eines Mannes folgt, um sich seiner Vergangenheit, Gegenwart und Zukunft zu stellen, während er um eine zweite Chance auf Erlösung kämpft.",
+    "director": "Ti West",
+    "language": "Englisch",
+    "runtime": 115,
+    "title": "Ebenezer – Eine Weihnachtsgeschichte",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:35:16+01:00",
+   "ics": {
+    "2026-12-08T17:45|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204087",
+    "2026-12-09T20:30|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204077",
+    "2026-12-11T15:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206135",
+    "2026-12-11T16:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206307",
+    "2026-12-11T20:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206032",
+    "2026-12-12T14:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206130",
+    "2026-12-12T16:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206305",
+    "2026-12-12T20:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206029",
+    "2026-12-13T15:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206311",
+    "2026-12-13T15:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206134",
+    "2026-12-15T15:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206132",
+    "2026-12-15T19:45|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=206250",
+    "2026-12-16T14:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206312",
+    "2026-12-16T15:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206133",
+    "2026-12-17T14:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206310",
+    "2026-12-17T15:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206131",
+    "2026-12-17T17:45|Kino im Kesselhaus": "https://nonstopkino.at/feed/calendar/?id=205489",
+    "2026-12-17T21:45|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206020",
+    "2026-12-18T18:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201948",
+    "2026-12-18T18:10|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206018",
+    "2026-12-18T20:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206017",
+    "2026-12-19T17:45|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206015",
+    "2026-12-19T18:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201787",
+    "2026-12-20T19:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206011",
+    "2026-12-20T20:15|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201937",
+    "2026-12-21T20:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206010",
+    "2026-12-21T20:15|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201947",
+    "2026-12-22T18:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201946",
+    "2026-12-23T17:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206006",
+    "2026-12-23T18:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201893",
+    "2026-12-23T20:10|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206007",
+    "2026-12-24T14:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=201675",
+    "2026-12-24T15:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=201690",
+    "2026-12-25T18:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201945",
+    "2026-12-25T19:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205988"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-08T15:35:17+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "GB"
+    ],
+    "genres": [
+     "Fantasy",
+     "Komödie"
+    ],
+    "imdbId": "tt38773219",
+    "origin": "us",
+    "originalTitle": "Ebenezer",
+    "overview": "Johnny Depp wird in dieser Dickens-Verfilmung zum alten grantigen Geizkragen Ebenezer Scrooge.  Der verbitterte, knauserige Geizhals Ebenezer Scrooge verachtet das Weihnachtsfest und behandelt seine Mitmenschen kalt. Am Heiligen Abend wird er von mysteriösen übernatürlichen Mächten heimgesucht. Auf einer fantastischen Reise durch seine Vergangenheit, Gegenwart und Zukunft wird er mit den Konsequenzen seines Handelns konfrontiert. Er muss sich seinen eigenen Entscheidungen stellen, um noch eine Chance auf Erlösung und innere Wandlung zu erhalten.",
+    "poster": "/3VArJnDlvOnAIjzngIwjHU7CVVD.jpg",
+    "runtime": 116,
+    "trailer": "https://www.youtube.com/watch?v=D-n-lqKVr78",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:35:17+01:00",
+   "tmdbId": 1567605
   },
   "ecce-homo-der-verlorene-caravaggi": {
    "facts": {
@@ -7594,8 +8016,8 @@
     "metascore": 74,
     "rt": 93
    },
-   "omdbAt": "2026-12-06T13:03:41+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:17+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7631,8 +8053,8 @@
    "ics": {
     "2026-12-10T21:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202205"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:04+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:18+01:00"
   },
   "eighty-plus-restitucija-ili-san-i-java-stare-garde": {
    "facts": {
@@ -7656,7 +8078,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:21+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "RS",
@@ -7717,8 +8139,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:42+01:00",
-   "seenAt": "2026-12-06T21:38:26+01:00",
+   "omdbAt": "2026-12-08T15:35:18+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "IS",
@@ -7772,8 +8194,8 @@
     "metascore": null,
     "rt": 78
    },
-   "omdbAt": "2026-12-06T13:03:42+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:18+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -7821,8 +8243,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:42+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:19+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "NO"
@@ -7860,8 +8282,8 @@
     "2026-12-07T18:00|Schikaneder": "https://nonstopkino.at/feed/calendar/?id=204461",
     "2026-12-08T19:45|Schikaneder": "https://nonstopkino.at/feed/calendar/?id=204457"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:04+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:19+01:00"
   },
   "eine-hochzeit": {
    "facts": {
@@ -7885,7 +8307,7 @@
     "rt": 69
    },
    "omdbAt": "2026-12-07T14:40:22+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8030,7 +8452,7 @@
     "rt": 75
    },
    "omdbAt": "2026-12-07T14:40:24+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8240,8 +8662,8 @@
     "metascore": 58,
     "rt": 76
    },
-   "omdbAt": "2026-12-06T13:03:43+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:19+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8359,12 +8781,12 @@
     "title": "Everest – Die andere Seite",
     "year": 2026
    },
-   "factsAt": "2026-11-24T14:52:21+01:00",
+   "factsAt": "2026-12-08T15:35:20+01:00",
    "ics": {
     "2027-01-06T15:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=201871"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:05+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:21+01:00"
   },
   "everyones-child": {
    "facts": {
@@ -8490,8 +8912,8 @@
     "metascore": 82,
     "rt": 97
    },
-   "omdbAt": "2026-12-06T13:03:44+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:21+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -8534,7 +8956,7 @@
     "rt": 86
    },
    "omdbAt": "2026-12-07T14:40:25+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -8626,7 +9048,7 @@
     "rt": 79
    },
    "omdbAt": "2026-12-07T14:40:26+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -8674,7 +9096,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-07T14:40:27+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -8734,8 +9156,8 @@
     "metascore": null,
     "rt": 90
    },
-   "omdbAt": "2026-12-06T13:03:44+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:21+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8878,8 +9300,8 @@
     "metascore": 78,
     "rt": 91
    },
-   "omdbAt": "2026-12-06T13:03:44+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "RO",
@@ -8972,8 +9394,8 @@
     "metascore": null,
     "rt": 100
    },
-   "omdbAt": "2026-12-06T13:03:44+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -9092,8 +9514,8 @@
     "metascore": 82,
     "rt": 92
    },
-   "omdbAt": "2026-12-06T13:03:45+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -9233,8 +9655,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:45+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -9296,8 +9718,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:45+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:23+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -9344,8 +9766,8 @@
     "metascore": 70,
     "rt": 70
    },
-   "omdbAt": "2026-12-06T13:03:45+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:23+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -9510,7 +9932,7 @@
     "rt": 84
    },
    "omdbAt": "2026-12-07T14:40:27+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "IT"
@@ -9637,8 +10059,8 @@
     "metascore": 72,
     "rt": 95
    },
-   "omdbAt": "2026-12-06T13:03:46+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:23+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -9679,10 +10101,10 @@
     "imdbRating": null,
     "imdbVotes": null,
     "metascore": null,
-    "rt": null
+    "rt": 91
    },
-   "omdbAt": "2026-12-01T22:20:02+01:00",
-   "seenAt": "2026-12-03T03:30:58+01:00",
+   "omdbAt": "2026-12-08T15:35:23+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -9766,8 +10188,8 @@
     "metascore": 70,
     "rt": 87
    },
-   "omdbAt": "2026-12-06T13:03:46+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:24+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -9831,6 +10253,23 @@
    },
    "tmdbAt": "2026-11-10T20:49:17+01:00",
    "tmdbId": 1491479
+  },
+  "gruber-vertont-maerchen-von-lotte-reinger": {
+   "facts": {
+    "cast": "Gerhard Gruber",
+    "description": "Aufpreis: 5€ Lotte Reiniger, D, Kurzfilme von 1920 - 1954, Gesamtdauer 56 Min. Stimmungsvoll im Advent vertont Stummfilmpianist Gerhard Gruber ausgewählte Märchen von Lotte Reiniger, deren zahlreiche Scherenschnitte, Silhouetten-Animationsilme und Buchillustrationen bis heute faszinieren und verzaubern. Lotte Reiniger, D, Kurzfilme von 1920 - 1954, Gesamtdauer der Kurzfilme 58 Min. Stimmungsvoll im Advent vertont Stummfilmpianist Gerhard Gruber ausgewählte Märchen von Lotte Reiniger, deren zahlreiche Scherenschnitte, Silhouetten-Animationsilme und Buchillustrationen bis heute faszinieren und verzaubern. Däumelinchen | Der fliegende Koffer | Der gestiefelte Kater | Die Goldene Gans | Hänsel und Gretel | Hans und die Bohnenranke Zu Beginn gibt es eine kurze Einführung von Gerhard Gruber über die Arbeitsweise von Lotte Reiniger. Inspiriert von Lotte Reiniger: Der Schmeckende Wurm (Helmuth M. Wolf, AT 2022, 5 Min., Scherenschnittfilm, Musik Lipp&Lenz) Eine altüberlieferte Sage, dass man einst in einem Keller des Hauses \"zum schmeckenden Wurm\" (1. Bezirk, Wollzeile) ein lindwurmähnliches Ungeheuer gefunden habe, dessen greuliche Abbildung noch lange als Schild des Handelsgeschäftes in diesem Haus zu sehen war. Dieses Ungeheuer soll sich durch einen äußerst scharfen und widrigen Gestank ausgezeichnet haben, wovon der Beiname herrührt (schmecken = riechen).",
+    "director": "",
+    "language": "Deutsch",
+    "runtime": 58,
+    "title": "Gruber vertont: Märchen von Lotte Reinger",
+    "year": 2024
+   },
+   "factsAt": "2026-12-08T15:35:24+01:00",
+   "ics": {
+    "2026-12-13T19:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206026"
+   },
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:25+01:00"
   },
   "gruberturnheim-vertonen-das-lied-des-weissen-zombie": {
    "facts": {
@@ -9928,7 +10367,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:29+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -10097,7 +10536,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-07T14:40:30+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "HK"
@@ -10140,7 +10579,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:31+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -10212,59 +10651,67 @@
     "title": "Heimsuchung",
     "year": 2026
    },
-   "factsAt": "2026-11-24T14:52:27+01:00",
+   "factsAt": "2026-12-08T15:35:25+01:00",
    "ics": {
-    "2026-11-24T16:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=201044",
-    "2026-11-24T16:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=200617",
-    "2026-11-24T16:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=200308",
-    "2026-11-24T17:45|DAS KINO": "https://nonstopkino.at/feed/calendar/?id=201233",
-    "2026-11-24T17:45|Leokino": "https://nonstopkino.at/feed/calendar/?id=200806",
-    "2026-11-24T18:15|De France": "https://nonstopkino.at/feed/calendar/?id=201143",
-    "2026-11-24T19:30|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=201302",
-    "2026-11-24T19:45|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=200973",
-    "2026-11-24T20:00|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=201537",
-    "2026-11-24T20:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=201337",
-    "2026-11-24T20:15|KINOLA": "https://nonstopkino.at/feed/calendar/?id=200918",
-    "2026-11-24T20:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=201207",
-    "2026-11-25T16:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=200301",
-    "2026-11-25T16:35|Leokino": "https://nonstopkino.at/feed/calendar/?id=200802",
-    "2026-11-25T17:00|DAS KINO": "https://nonstopkino.at/feed/calendar/?id=201235",
-    "2026-11-25T17:00|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=201536",
-    "2026-11-25T17:30|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=200972",
-    "2026-11-25T17:30|CineCenter": "https://nonstopkino.at/feed/calendar/?id=201043",
-    "2026-11-25T17:45|KINOLA": "https://nonstopkino.at/feed/calendar/?id=200916",
-    "2026-11-25T18:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=201206",
-    "2026-11-25T18:15|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=200414",
-    "2026-11-25T19:30|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=201304",
-    "2026-11-25T20:00|De France": "https://nonstopkino.at/feed/calendar/?id=201149",
-    "2026-11-26T07:15|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=200971",
-    "2026-11-26T15:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=200694",
-    "2026-11-26T15:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=201042",
-    "2026-11-26T15:15|Leokino": "https://nonstopkino.at/feed/calendar/?id=200800",
-    "2026-11-26T16:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=201205",
-    "2026-11-26T16:40|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=201301",
-    "2026-11-26T17:15|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=201535",
-    "2026-11-26T17:30|Moviemento": "https://nonstopkino.at/feed/calendar/?id=201326",
-    "2026-11-26T17:45|DAS KINO": "https://nonstopkino.at/feed/calendar/?id=201237",
-    "2026-11-26T17:45|De France": "https://nonstopkino.at/feed/calendar/?id=201142",
-    "2026-11-27T15:30|Leokino": "https://nonstopkino.at/feed/calendar/?id=202502",
-    "2026-11-27T17:15|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=202851",
-    "2026-11-27T19:30|Stadtkino Bruck an der Mur": "https://nonstopkino.at/feed/calendar/?id=201252",
-    "2026-11-28T15:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=202624",
-    "2026-11-28T17:30|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=202850",
-    "2026-11-28T17:50|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=202403",
-    "2026-11-28T18:20|Leokino": "https://nonstopkino.at/feed/calendar/?id=202493",
-    "2026-11-29T12:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=194992",
-    "2026-11-29T15:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=202417",
-    "2026-11-29T17:20|Leokino": "https://nonstopkino.at/feed/calendar/?id=202483",
-    "2026-11-30T17:30|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=202849",
-    "2026-11-30T18:15|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=202683",
-    "2026-12-01T16:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=202679",
-    "2026-12-01T17:15|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=202848",
-    "2026-12-01T17:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=202622",
-    "2026-12-02T16:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=202674",
-    "2026-12-03T15:55|Leokino": "https://nonstopkino.at/feed/calendar/?id=202461",
-    "2026-12-03T17:00|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=202847"
+    "2026-12-08T15:15|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=204874",
+    "2026-12-08T15:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203946",
+    "2026-12-08T15:30|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=203848",
+    "2026-12-08T15:45|CineCenter": "https://nonstopkino.at/feed/calendar/?id=204809",
+    "2026-12-08T17:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=204959",
+    "2026-12-08T17:15|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=204742",
+    "2026-12-08T18:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=205103",
+    "2026-12-08T18:15|DAS KINO": "https://nonstopkino.at/feed/calendar/?id=204661",
+    "2026-12-08T19:45|Stadtkino Villach": "https://nonstopkino.at/feed/calendar/?id=204578",
+    "2026-12-09T17:30|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=203847",
+    "2026-12-09T17:30|DAS KINO": "https://nonstopkino.at/feed/calendar/?id=204660",
+    "2026-12-09T17:45|Kino im Kesselhaus": "https://nonstopkino.at/feed/calendar/?id=205062",
+    "2026-12-09T18:00|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=204624",
+    "2026-12-09T18:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=204958",
+    "2026-12-09T20:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=204808",
+    "2026-12-10T16:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=204202",
+    "2026-12-10T17:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=204957",
+    "2026-12-10T17:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=204024",
+    "2026-12-10T18:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=204807",
+    "2026-12-10T18:15|Moviemento": "https://nonstopkino.at/feed/calendar/?id=205085",
+    "2026-12-10T20:00|De France": "https://nonstopkino.at/feed/calendar/?id=204910",
+    "2026-12-10T20:00|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=204741",
+    "2026-12-10T20:00|Kino im Kesselhaus": "https://nonstopkino.at/feed/calendar/?id=205059",
+    "2026-12-11T15:30|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206129",
+    "2026-12-11T15:45|Kino im Kesselhaus": "https://nonstopkino.at/feed/calendar/?id=205501",
+    "2026-12-11T17:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206168",
+    "2026-12-11T18:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205765",
+    "2026-12-11T18:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205893",
+    "2026-12-12T14:45|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=205803",
+    "2026-12-12T15:30|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=205661",
+    "2026-12-12T15:30|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205761",
+    "2026-12-12T17:30|De France": "https://nonstopkino.at/feed/calendar/?id=205833",
+    "2026-12-12T20:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205762",
+    "2026-12-12T20:00|Kino im Kesselhaus": "https://nonstopkino.at/feed/calendar/?id=205496",
+    "2026-12-12T20:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205892",
+    "2026-12-13T13:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205760",
+    "2026-12-13T14:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205891",
+    "2026-12-13T15:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206170",
+    "2026-12-13T16:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206294",
+    "2026-12-13T16:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206105",
+    "2026-12-13T17:30|De France": "https://nonstopkino.at/feed/calendar/?id=205832",
+    "2026-12-13T17:45|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205759",
+    "2026-12-13T18:00|Kino im Kesselhaus": "https://nonstopkino.at/feed/calendar/?id=205493",
+    "2026-12-14T14:30|Leokino": "https://nonstopkino.at/feed/calendar/?id=205309",
+    "2026-12-14T17:00|Actors Studio": "https://nonstopkino.at/feed/calendar/?id=205660",
+    "2026-12-14T17:30|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205758",
+    "2026-12-14T17:30|De France": "https://nonstopkino.at/feed/calendar/?id=205831",
+    "2026-12-15T16:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=205372",
+    "2026-12-15T17:15|Leokino": "https://nonstopkino.at/feed/calendar/?id=205301",
+    "2026-12-15T18:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205764",
+    "2026-12-15T18:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205890",
+    "2026-12-16T14:45|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206085",
+    "2026-12-16T16:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=205366",
+    "2026-12-16T17:30|De France": "https://nonstopkino.at/feed/calendar/?id=205830",
+    "2026-12-16T17:45|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206287",
+    "2026-12-16T18:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205766",
+    "2026-12-17T15:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=206077",
+    "2026-12-17T18:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205763",
+    "2026-12-17T19:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206169"
    },
    "omdb": {
     "imdbRating": 6.8,
@@ -10273,7 +10720,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:31+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -10314,8 +10761,8 @@
     "metascore": null,
     "rt": 86
    },
-   "omdbAt": "2026-12-06T13:03:46+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:26+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -10581,8 +11028,8 @@
     "2026-12-05T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200283",
     "2026-12-13T12:15|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=199908"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:05+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:27+01:00"
   },
   "hitlerjunge-quex": {
    "facts": {
@@ -10776,8 +11223,8 @@
     "metascore": 57,
     "rt": 46
    },
-   "omdbAt": "2026-12-06T13:03:47+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:27+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AU",
@@ -10820,7 +11267,7 @@
     "rt": 66
    },
    "omdbAt": "2026-12-07T14:40:32+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -10920,8 +11367,8 @@
     "metascore": 83,
     "rt": 96
    },
-   "omdbAt": "2026-12-06T13:03:47+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:27+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -10952,7 +11399,7 @@
     "title": "Hotel",
     "year": 2004
    },
-   "factsAt": "2026-11-24T14:52:30+01:00",
+   "factsAt": "2026-12-08T15:35:27+01:00",
    "ics": {
     "2027-01-09T21:15|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=196725",
     "2027-01-15T22:00|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=198514"
@@ -10963,8 +11410,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:47+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:28+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -10984,7 +11431,7 @@
     "trailer": "https://www.youtube.com/watch?v=ddy2-NpYxIU",
     "year": 2004
    },
-   "tmdbAt": "2026-11-24T14:52:30+01:00",
+   "tmdbAt": "2026-12-08T15:35:28+01:00",
    "tmdbId": 52251
   },
   "house-by-the-river": {
@@ -11333,8 +11780,8 @@
     "metascore": null,
     "rt": 88
    },
-   "omdbAt": "2026-12-06T13:03:47+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:29+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -11409,20 +11856,16 @@
     "title": "Identitti",
     "year": 2026
    },
-   "factsAt": "2026-11-24T14:52:35+01:00",
+   "factsAt": "2026-12-08T15:35:29+01:00",
    "ics": {
-    "2026-11-24T15:45|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=200418",
-    "2026-11-24T17:30|Top Kino": "https://nonstopkino.at/feed/calendar/?id=201839",
-    "2026-11-24T18:00|Cinematograph": "https://nonstopkino.at/feed/calendar/?id=200831",
-    "2026-11-25T17:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=201838",
-    "2026-11-25T18:00|Cinematograph": "https://nonstopkino.at/feed/calendar/?id=200828",
-    "2026-11-26T20:20|Cinematograph": "https://nonstopkino.at/feed/calendar/?id=200825",
-    "2026-11-27T21:30|Top Kino": "https://nonstopkino.at/feed/calendar/?id=202807",
-    "2026-12-01T15:50|Cinematograph": "https://nonstopkino.at/feed/calendar/?id=202444",
-    "2026-12-01T19:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=202793",
-    "2026-12-02T15:05|Cinematograph": "https://nonstopkino.at/feed/calendar/?id=202441",
-    "2026-12-02T21:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=202789",
-    "2026-12-03T17:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=202788"
+    "2026-12-08T21:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=204474",
+    "2026-12-09T21:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=204470",
+    "2026-12-10T15:55|Cinematograph": "https://nonstopkino.at/feed/calendar/?id=204275",
+    "2026-12-10T16:00|Top Kino": "https://nonstopkino.at/feed/calendar/?id=204468",
+    "2026-12-11T17:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=205648",
+    "2026-12-13T21:30|Top Kino": "https://nonstopkino.at/feed/calendar/?id=205630",
+    "2026-12-16T19:15|Top Kino": "https://nonstopkino.at/feed/calendar/?id=205617",
+    "2026-12-17T21:30|Top Kino": "https://nonstopkino.at/feed/calendar/?id=205609"
    },
    "omdb": {
     "imdbRating": null,
@@ -11430,8 +11873,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:48+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:30+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -11449,7 +11892,7 @@
     "trailer": "https://www.youtube.com/watch?v=W_-9g2aWO74",
     "year": 2026
    },
-   "tmdbAt": "2026-11-24T14:52:36+01:00",
+   "tmdbAt": "2026-12-08T15:35:30+01:00",
    "tmdbId": 1466007
   },
   "il-pranzo-di-ferragosto": {
@@ -11466,8 +11909,8 @@
    "ics": {
     "2026-12-13T14:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=200940"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:06+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:30+01:00"
   },
   "im-schatten-der-traeume": {
    "facts": {
@@ -11490,7 +11933,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:33+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -11526,8 +11969,8 @@
    "ics": {
     "2026-12-12T18:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=200937"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:06+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:31+01:00"
   },
   "ingeborg-bachmann-jemand-der-einmal-ich-war": {
    "facts": {
@@ -11736,8 +12179,32 @@
     "2026-12-07T19:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202241",
     "2027-01-04T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202242"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:07+01:00"
+   "omdb": {
+    "imdbRating": 7.2,
+    "imdbVotes": 1612,
+    "metascore": null,
+    "rt": 100
+   },
+   "omdbAt": "2026-12-08T15:35:32+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "FR"
+    ],
+    "genres": [
+     "Fantasy"
+    ],
+    "imdbId": "tt0093295",
+    "origin": "intl",
+    "originalTitle": "Jane B. par Agnès V.",
+    "overview": "",
+    "poster": "/gGLO4hkFZPmLJWRGf9TzTqg0cUo.jpg",
+    "runtime": 99,
+    "trailer": "https://www.youtube.com/watch?v=nATEW42x75I",
+    "year": 1988
+   },
+   "tmdbAt": "2026-12-08T15:35:31+01:00",
+   "tmdbId": 53028
   },
   "jaws": {
    "facts": {
@@ -11762,7 +12229,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-07T14:40:35+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -11806,7 +12273,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-07T14:40:36+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -11847,8 +12314,8 @@
     "metascore": 61,
     "rt": 96
    },
-   "omdbAt": "2026-12-06T13:03:48+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:32+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -11934,7 +12401,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-07T14:40:37+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -12016,8 +12483,8 @@
    "ics": {
     "2026-12-09T17:30|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=186623"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:08+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:33+01:00"
   },
   "ken-russells-the-devils-directors-cut": {
    "facts": {
@@ -12042,8 +12509,8 @@
     "metascore": 68,
     "rt": 55
    },
-   "omdbAt": "2026-12-06T13:03:48+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:33+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -12126,8 +12593,8 @@
     "metascore": 85,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:48+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:34+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -12338,8 +12805,8 @@
    "ics": {
     "2026-12-13T11:00|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=179466"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:09+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:34+01:00"
   },
   "kino-fuer-die-kleinsten-platz-fuer-alle": {
    "facts": {
@@ -12372,8 +12839,8 @@
    "ics": {
     "2026-12-13T14:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201624"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:09+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:35+01:00"
   },
   "kino-fuer-die-kleinsten-tierisch-was-los": {
    "facts": {
@@ -12406,8 +12873,8 @@
    "ics": {
     "2026-12-27T11:00|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=179464"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:10+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:35+01:00"
   },
   "kiss-me-deadly": {
    "facts": {
@@ -12474,7 +12941,7 @@
     "rt": 67
    },
    "omdbAt": "2026-12-07T14:40:38+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -12673,7 +13140,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:39+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -12938,8 +13405,8 @@
     "metascore": 86,
     "rt": 86
    },
-   "omdbAt": "2026-12-06T13:03:49+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:36+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "ES",
@@ -13054,8 +13521,8 @@
     "metascore": 100,
     "rt": 93
    },
-   "omdbAt": "2026-12-06T13:03:49+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:36+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -13090,8 +13557,8 @@
    "ics": {
     "2026-12-10T19:30|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=200942"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:10+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:36+01:00"
   },
   "la-perra": {
    "facts": {
@@ -13111,10 +13578,10 @@
     "imdbRating": 5.1,
     "imdbVotes": 21,
     "metascore": null,
-    "rt": null
+    "rt": 62
    },
-   "omdbAt": "2026-12-03T03:30:28+01:00",
-   "seenAt": "2026-12-04T05:28:31+01:00",
+   "omdbAt": "2026-12-08T15:35:37+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "BR",
@@ -13173,7 +13640,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:40+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -13259,7 +13726,7 @@
     "rt": 25
    },
    "omdbAt": "2026-12-07T14:40:41+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -13377,13 +13844,13 @@
     "2026-12-13T17:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205272"
    },
    "omdb": {
-    "imdbRating": 6.6,
-    "imdbVotes": 43293,
+    "imdbRating": 6.7,
+    "imdbVotes": 43888,
     "metascore": 52,
     "rt": 57
    },
-   "omdbAt": "2026-12-06T13:03:51+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:37+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -13486,7 +13953,7 @@
     "2026-12-17T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202209",
     "2026-12-19T20:45|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202208"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -13505,6 +13972,26 @@
    },
    "tmdbAt": "2026-12-05T13:06:52+01:00",
    "tmdbId": 1860136
+  },
+  "lebewohl-meine-konkubine": {
+   "facts": {
+    "cast": "Leslie Cheung, Fengyi Zhang, Gong Li u.a.",
+    "description": "China, 1977 kurz nach dem Ende der sogenannten Kulturrevolution: Auf einer Bühne trifft Peking-Opernstar Cheng seinen früheren Partner Duan wieder. In den 1920er Jahren begannen sie gemeinsam ihre Ausbildung in der Peking Oper. Bald ist der sensible Cheng auf Frauenrollen abonniert, Draufgänger Duan auf Helden. Mit der Oper „Lebewohl, meine Konkubine“ ernten sie Ruhm, doch Cheng leidet. Heimlich liebt er Duan. Der aber heiratet die betörende Prostituierte Juxian… Vor dem Hintergrund der gravierenden politischen Umbrüche im China des 20. Jahrhunderts erzählt Chen Kaige eine prachtvolle, leidenschaftliche, gleichwohl unkitschige Dreieckslovestory, die 1993 die Goldene Palme in Cannes gewann.",
+    "director": "Chen Kaige",
+    "language": "Chinesisch",
+    "runtime": 171,
+    "title": "Lebewohl, meine Konkubine",
+    "year": 1993
+   },
+   "factsAt": "2026-12-08T15:35:37+01:00",
+   "ics": {
+    "2026-12-17T17:30|Gartenbaukino": "https://nonstopkino.at/feed/calendar/?id=205931",
+    "2026-12-26T19:45|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201922",
+    "2026-12-27T15:45|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201921",
+    "2026-12-30T15:45|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201915"
+   },
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:38+01:00"
   },
   "leica-ein-jahrhundert-in-bildern": {
    "facts": {
@@ -13533,7 +14020,7 @@
     "2027-01-10T12:45|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203635",
     "2027-01-10T13:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203598"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -13574,8 +14061,8 @@
     "metascore": null,
     "rt": 96
    },
-   "omdbAt": "2026-12-06T13:03:51+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:38+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AU"
@@ -13612,8 +14099,8 @@
    "ics": {
     "2026-12-10T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202216"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:11+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:39+01:00"
   },
   "liebhaberinnen": {
    "facts": {
@@ -13633,8 +14120,8 @@
     "2026-12-01T17:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=202794",
     "2026-12-03T19:45|Top Kino": "https://nonstopkino.at/feed/calendar/?id=202787"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:11+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:39+01:00"
   },
   "lieblingsmenschen": {
    "facts": {
@@ -13655,8 +14142,8 @@
     "2027-01-01T13:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203458",
     "2027-01-17T13:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203454"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:12+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:40+01:00"
   },
   "lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir": {
    "facts": {
@@ -13692,7 +14179,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:43+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -13735,7 +14222,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-07T14:40:44+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -13847,8 +14334,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:51+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:40+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -13891,8 +14378,8 @@
     "metascore": null,
     "rt": 100
    },
-   "omdbAt": "2026-12-06T13:03:51+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:40+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "ES",
@@ -14086,8 +14573,8 @@
     "metascore": 55,
     "rt": 65
    },
-   "omdbAt": "2026-12-06T13:03:52+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:41+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -14110,6 +14597,23 @@
    "tmdbAt": "2026-12-01T22:20:21+01:00",
    "tmdbId": 508
   },
+  "love-von-gaspar-noe": {
+   "facts": {
+    "cast": "Karl Glusman, Aomi Muyock, Klara Kristin, Juan Saavedra, Vincent Maraval",
+    "description": "Im autobiografisch gefärbten, sexuell expliziten ›Love‹ von Gaspar Noé treffen Verlustängste und Begehren auf die ultimative Liebe. Zügellos ist sie, Murphys stürmische Liebe zu Elektra, ein Rausch aus Drogen und Sex und wilden Experimenten. Die Leidenschaft scheint grenzenlos. Und doch sind mittlerweile zwei Jahre vergangen, seitdem die Französin den jungen Amerikaner nach einem Seitensprung samt Kind verlassen hat. Als ihn ausgerechnet am Neujahrstag die Nachricht erreicht, Elektra könnte sich etwas angetan haben, begibt sich Murphy auf die Suche nach ihr – auf eine Reise ans Ende der Nacht, in der sich Murphy den Dämonen der Vergangenheit stellt und sich in einem orgiastischen Trip verliert, der ihn an die Grenzen seiner Existenz führt…",
+    "director": "Gaspar Noé",
+    "language": "Englisch, Französisch",
+    "runtime": 137,
+    "title": "Love von Gaspar Noé",
+    "year": 2015
+   },
+   "factsAt": "2026-12-08T15:35:41+01:00",
+   "ics": {
+    "2026-12-12T22:30|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=198617"
+   },
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:42+01:00"
+  },
   "low-expectations": {
    "facts": {
     "cast": "Marie Ulven, Anders Danielsen Lie, Tone Mostraum",
@@ -14130,8 +14634,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:52+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:42+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "NO",
@@ -14219,8 +14723,8 @@
     "metascore": 57,
     "rt": 56
    },
-   "omdbAt": "2026-12-06T13:03:52+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:42+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -14333,8 +14837,53 @@
    "ics": {
     "2026-12-08T20:15|URANIA CEE🧡NEMA": "https://nonstopkino.at/feed/calendar/?id=204339"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:13+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:44+01:00"
+  },
+  "mandy": {
+   "facts": {
+    "cast": "Nicolas Cage, Andrea Riseborough, Linus Roache, Ned Dennehy u.a.",
+    "description": "Die Schattenberge, 1983. Red und Mandy führen ein liebevolles und friedliches Leben. Doch als ihr nach Kiefern duftender Zufluchtsort brutal zerstört wird, wird Red auf eine phantasmagorische Reise voller blutiger Rache und Feuer katapultiert.",
+    "director": "Panos Cosmatos",
+    "language": "Englisch",
+    "runtime": 121,
+    "title": "Mandy",
+    "year": 2018
+   },
+   "factsAt": "2026-12-08T15:35:44+01:00",
+   "ics": {
+    "2026-12-27T19:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205984"
+   },
+   "omdb": {
+    "imdbRating": 6.5,
+    "imdbVotes": 99850,
+    "metascore": 83,
+    "rt": 91
+   },
+   "omdbAt": "2026-12-08T15:35:45+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "GB",
+     "BE"
+    ],
+    "genres": [
+     "Fantasy",
+     "Action",
+     "Horror"
+    ],
+    "imdbId": "tt6998518",
+    "origin": "us",
+    "originalTitle": "Mandy",
+    "overview": "Red Miller ist ein gebrochener, rastloser und verzweifelter Mann. Eine Sekte hat Mandy Bloom auf dem Gewissen, also die Frau, die er über alles auf der Welt geliebt hat. Um ihren Tod zu rächen, macht Red sich 1983 im Pacific Northwest auf die Suche nach dem Kult-Anführer Jeremiah Sand, um ihn für dessen sadistische Tat büßen zu lassen.",
+    "poster": "/g1fJnHFkwZgu9jzv3qWHzKlJE1n.jpg",
+    "runtime": 116,
+    "trailer": "https://www.youtube.com/watch?v=W8GGQePqiC0",
+    "year": 2018
+   },
+   "tmdbAt": "2026-12-08T15:35:45+01:00",
+   "tmdbId": 460885
   },
   "marie-antoinette": {
    "facts": {
@@ -14360,7 +14909,7 @@
     "rt": 58
    },
    "omdbAt": "2026-12-07T14:40:44+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -14393,7 +14942,7 @@
     "title": "Mary Poppins",
     "year": 1964
    },
-   "factsAt": "2026-11-24T14:52:50+01:00",
+   "factsAt": "2026-12-08T15:35:45+01:00",
    "ics": {
     "2027-01-01T15:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=199879",
     "2027-01-06T15:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=199873"
@@ -14404,8 +14953,8 @@
     "metascore": 88,
     "rt": 95
    },
-   "omdbAt": "2026-12-06T13:03:52+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:46+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -14424,7 +14973,7 @@
     "trailer": "https://www.youtube.com/watch?v=Ss50nLzsEXc",
     "year": 1964
    },
-   "tmdbAt": "2026-11-24T14:52:50+01:00",
+   "tmdbAt": "2026-12-08T15:35:46+01:00",
    "tmdbId": 433
   },
   "mathilda": {
@@ -14464,8 +15013,8 @@
     "metascore": null,
     "rt": 75
    },
-   "omdbAt": "2026-12-06T13:03:53+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:47+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "UA"
@@ -14611,8 +15160,8 @@
     "metascore": 87,
     "rt": 94
    },
-   "omdbAt": "2026-12-06T13:03:53+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:47+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -14633,6 +15182,98 @@
    },
    "tmdbAt": "2026-11-28T12:55:40+01:00",
    "tmdbId": 8392
+  },
+  "meine-frau-unsere-schwiegertochter-und-ich": {
+   "facts": {
+    "cast": "Robert De Niro, Ben Stiller, Ariana Grande, Owen Wilson, Blythe Danner, Teri Polo u.a.",
+    "description": "20 Jahre nach dem ersten Zusammentreffen geht die beliebte Komödienreihe in die vierte Runde. Das Familienleben könnte eigentlich so harmonisch und entspannt sein. Greg Focker hat die Differenzen mit seinem Schwiegervater mittlerweile größtenteils überwunden, ist verheiratet und hat mittlerweile erwachsene Kinder. Als sein Sohn jedoch seine Freundin Olivia mit nach Hause bringt und zu allem väterlichen Misstrauen auch noch ankündigt, sie heiraten zu wollen, ertappt sich Greg in der Helikopter-Vater-Manier, gegen die er selbst Jahre zuvor ankämpfen musste. Comedy-Ikone und Emmy-Preisträger Ben Stiller lässt dabei kein noch so peinliches Missverständnis aus und spielt erneut an der Seite des zweifachen Oscar-Preisträgers Robert De Niro. Ergänzt wird der Cast zusätzlich durch die Oscar-nominierte Grammy-Gewinnerin Ariana Grande. Ein humorvoller Balanceakt zwischen familiärer Erwartung und ungeschickten Annäherungsversuchen.",
+    "director": "John Hamburg",
+    "language": "Englisch",
+    "runtime": 105,
+    "title": "Meine Frau, unsere Schwiegertochter und Ich",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:35:47+01:00",
+   "ics": {
+    "2026-12-08T10:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=201747",
+    "2026-12-08T10:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=201738",
+    "2026-12-08T18:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203998",
+    "2026-12-08T18:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203916",
+    "2026-12-08T18:40|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204086",
+    "2026-12-08T20:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203940",
+    "2026-12-08T20:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203997",
+    "2026-12-08T20:30|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204083",
+    "2026-12-09T18:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203994",
+    "2026-12-09T18:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203910",
+    "2026-12-09T18:30|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204080",
+    "2026-12-09T20:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203993",
+    "2026-12-10T18:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=204004",
+    "2026-12-10T20:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203907",
+    "2026-12-10T20:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=204003",
+    "2026-12-10T20:30|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204071",
+    "2026-12-11T15:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206164",
+    "2026-12-11T18:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206163",
+    "2026-12-11T18:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=206278",
+    "2026-12-11T18:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206298",
+    "2026-12-12T15:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206162",
+    "2026-12-12T18:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206161",
+    "2026-12-12T18:00|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=206270",
+    "2026-12-12T18:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206297",
+    "2026-12-13T10:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=201746",
+    "2026-12-13T15:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206160",
+    "2026-12-13T18:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206159",
+    "2026-12-13T18:00|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=206260",
+    "2026-12-13T18:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206296",
+    "2026-12-14T15:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203610",
+    "2026-12-14T20:10|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=206253",
+    "2026-12-14T20:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=206291",
+    "2026-12-14T20:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206156",
+    "2026-12-15T09:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203651",
+    "2026-12-15T17:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206158",
+    "2026-12-16T09:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203699",
+    "2026-12-16T20:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206155",
+    "2026-12-17T17:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=206157",
+    "2026-12-26T10:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203478",
+    "2026-12-27T12:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203477",
+    "2026-12-28T18:40|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205981",
+    "2026-12-29T20:10|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205978",
+    "2026-12-30T19:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205975",
+    "2026-12-31T15:45|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=201808",
+    "2026-12-31T17:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=201798",
+    "2026-12-31T18:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205973",
+    "2027-01-03T10:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203644",
+    "2027-01-03T12:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203476",
+    "2027-01-18T16:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203776",
+    "2027-01-18T16:01|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=204515",
+    "2027-01-20T10:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203694"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": 38
+   },
+   "omdbAt": "2026-12-08T15:35:48+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Komödie",
+     "Liebesfilm"
+    ],
+    "imdbId": "tt34966140",
+    "origin": "us",
+    "originalTitle": "Focker In-Law",
+    "overview": "Vor über zwanzig Jahren hielt Greg Focker bei Schwiegervater Jack um Pams Hand an – mit reichlich peinlichen Momenten. Nun will Gregs Sohn Henry seine Freundin Olivia heiraten, eine FBI-Verhandlungsexpertin. Greg ist misstrauisch: Manipuliert sie Henry gezielt? Er nimmt die künftige Schwiegertochter unter die Lupe – mit Methoden, die verdächtig an Jack erinnern. Doch ihm fehlt jedes Geschick, und sein Rettungsversuch sorgt für neue Spannungen in der Familie.",
+    "poster": "/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
+    "runtime": 105,
+    "trailer": "https://www.youtube.com/watch?v=M9-jsrH5fW8",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:35:48+01:00",
+   "tmdbId": 1400336
   },
   "meine-stiefmutter-ist-eine-hexe": {
    "facts": {
@@ -14708,8 +15349,8 @@
    "ics": {
     "2026-12-09T20:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=204127"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:14+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:49+01:00"
   },
   "midnight-cowboy": {
    "facts": {
@@ -14775,7 +15416,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:45+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "SI",
@@ -14859,8 +15500,8 @@
     "2026-12-08T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200267",
     "2026-12-09T15:35|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200266"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:14+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:49+01:00"
   },
   "mira": {
    "facts": {
@@ -14924,8 +15565,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:54+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:50+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AR",
@@ -14968,8 +15609,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:54+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:50+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "NO"
@@ -15013,8 +15654,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:54+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:50+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -15097,8 +15738,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:54+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:50+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AR"
@@ -15182,8 +15823,8 @@
     "metascore": 74,
     "rt": 90
    },
-   "omdbAt": "2026-12-06T13:03:55+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:51+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -15321,8 +15962,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:55+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:51+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "SE",
@@ -15360,8 +16001,8 @@
     "2026-12-11T19:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202200",
     "2026-12-21T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202201"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:14+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:51+01:00"
   },
   "moscas": {
    "facts": {
@@ -15602,8 +16243,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:55+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:52+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -15645,7 +16286,7 @@
     "rt": 72
    },
    "omdbAt": "2026-12-07T14:40:47+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -15681,8 +16322,8 @@
     "2026-12-12T14:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=179740",
     "2026-12-20T13:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=179739"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:15+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:35:52+01:00"
   },
   "naza": {
    "facts": {
@@ -15716,8 +16357,8 @@
     "metascore": 94,
     "rt": 100
    },
-   "omdbAt": "2026-12-06T13:03:55+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:52+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -15759,8 +16400,8 @@
     "metascore": 78,
     "rt": 80
    },
-   "omdbAt": "2026-12-06T13:03:56+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:53+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -16079,8 +16720,8 @@
     "metascore": null,
     "rt": 64
    },
-   "omdbAt": "2026-12-06T13:03:56+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:53+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -16230,7 +16871,7 @@
     "2026-11-30T17:30|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=202516",
     "2026-12-01T16:30|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=202513"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -16351,6 +16992,77 @@
    },
    "tmdbAt": "2026-11-20T12:48:40+01:00",
    "tmdbId": 653
+  },
+  "nur-getraeumt-juste-une-illusion": {
+   "facts": {
+    "cast": "Louis Garrel, Camille Cottin, Pierre Lottin, Simon Boublil",
+    "description": "Zwischen Walkman, Neonfarben und Schulterpolstern gelingt dem ZIEMLICH BESTE FREUNDE-Erfolgsduo Éric Toledano und Olivier Nakache eine ebenso humorvolle wie herzerwärmende Hommage an die magischen 80er-Jahre ihrer Jugend. Starbesetzt mit Camille Cottin, Louis Garrel, Pierre Lottin und Newcomer Simon Boublil ist NUR GETRÄUMT ein Feelgood-Highlight voller Nostalgie und unvergesslicher Hits.",
+    "director": "Eric Toledano, Olivier Nakache",
+    "language": "Französisch",
+    "runtime": 119,
+    "title": "Nur Geträumt (Juste une illusion)",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:35:53+01:00",
+   "ics": {
+    "2026-12-15T20:00|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=205796",
+    "2026-12-17T20:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205869",
+    "2026-12-17T20:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205719",
+    "2026-12-17T20:15|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200223",
+    "2026-12-18T16:00|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200222",
+    "2026-12-18T20:15|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201941",
+    "2026-12-19T17:55|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200221",
+    "2026-12-19T20:15|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201940",
+    "2026-12-20T18:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201938",
+    "2026-12-20T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200219",
+    "2026-12-21T15:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203609",
+    "2026-12-21T18:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201936",
+    "2026-12-21T18:00|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200220",
+    "2026-12-22T16:00|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200218",
+    "2026-12-22T20:15|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201933",
+    "2026-12-23T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200224",
+    "2026-12-23T20:15|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201934",
+    "2026-12-25T15:45|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201926",
+    "2026-12-25T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200217",
+    "2026-12-26T16:00|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201924",
+    "2026-12-26T16:15|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200216",
+    "2026-12-27T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200215",
+    "2026-12-27T20:15|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201919",
+    "2026-12-28T15:45|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201918",
+    "2026-12-28T18:00|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200214",
+    "2026-12-29T16:30|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201916",
+    "2026-12-29T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200213",
+    "2026-12-30T16:15|Volkskino": "https://nonstopkino.at/feed/calendar/?id=200212",
+    "2026-12-31T16:15|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=201799",
+    "2027-01-03T13:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203448"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": 92
+   },
+   "omdbAt": "2026-12-08T15:35:55+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "FR"
+    ],
+    "genres": [
+     "Komödie",
+     "Drama"
+    ],
+    "imdbId": "tt36842933",
+    "origin": "intl",
+    "originalTitle": "Juste une illusion",
+    "overview": "1985, ein Vorort von Paris: Der fast 13-jährige Vincent steckt mitten im ganz normalen Familienwahnsinn. Während die Mutter von einer Karriere träumt, aber nur zum Kaffeekochen abgestellt wird, sein arbeitsloser Vater den allzu hilfsbereiten Nachbarn argwöhnisch beäugt und der große Bruder heimlich mit Mixtapes handelt, erlebt Vincent die bittersüßen Qualen der ersten Liebe. Derweil setzen seine besten Freunde alles daran, einen nicht jugendfreien Film aus der Videothek zu schmuggeln. Im Trubel familiärer Dauerkonflikte und pubertärer Gefühlsstürme stellt sich Vincent den großen Fragen des Lebens und muss erkennen: Auch die Erwachsenen haben längst nicht auf alles eine Antwort.",
+    "poster": "/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
+    "runtime": 119,
+    "trailer": "https://www.youtube.com/watch?v=vZtK0AdeXk8",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:35:54+01:00",
+   "tmdbId": 1404684
   },
   "oberst-redl": {
    "facts": {
@@ -16477,8 +17189,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:56+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:55+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -16523,7 +17235,7 @@
     "rt": 50
    },
    "omdbAt": "2026-12-07T14:40:49+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -16585,7 +17297,7 @@
     "rt": 69
    },
    "omdbAt": "2026-12-07T14:40:50+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -16941,7 +17653,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:51+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -17068,6 +17780,38 @@
    "tmdbAt": "2026-11-05T21:02:21+01:00",
    "tmdbId": 1367997
   },
+  "peter-alexander-alles-nur-aus-liebe": {
+   "facts": {
+    "cast": "Peter Alexander, Gunther Philipp, Vivi Bach, Waltraut Haas",
+    "description": "Eine musikalische Zeitreise in die 50er und 60er Jahre – präsentiert von MAX MÜLLER „Peter Alexander: Alles nur aus Liebe“ ist ein Film mit Nostalgie, Charme und vielen unvergesslichen Melodien. Das musikalische Erbe aus den Filmen mit Peter Alexander wird hier auf besondere Weise neu erlebbar gemacht: 23 seiner bekanntesten Lieder aus den beliebtesten Kinofilmen der 1950er- und 1960er-Jahre werden sorgfältig kuratiert, in ihren originalen Filmausschnitten gezeigt und zu einem neuen und stimmungsvollen Gesamterlebnis verbunden. „Alles nur aus Liebe“ ist ein gemeinschaftliches Erlebnis, es ist als Singalong Film konzipiert, die Liedtexte sind eingeblendet: Das Publikum ist eingeladen, mitzusingen, mitzuschwelgen und sich von der Atmosphäre einer vielleicht unbeschwerteren Zeit mitreißen zu lassen. Klassiker wie „Im weißen Rössl“, „Verliebt, verlobt, verheiratet\", \"Das tu ich alles aus Liebe\" wecken Erinnerungen und schaffen zugleich neue, gemeinsame Momente im Kinosaal.",
+    "director": "Manfred Hoschek",
+    "language": "Deutsch",
+    "runtime": 76,
+    "title": "Peter Alexander: Alles nur aus Liebe",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:35:55+01:00",
+   "ics": {
+    "2026-12-31T16:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205974"
+   },
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "AT"
+    ],
+    "genres": [],
+    "imdbId": "",
+    "origin": "at",
+    "originalTitle": "Peter Alexander - Alles nur aus Liebe",
+    "overview": "„Peter Alexander: Alles nur aus Liebe“ ist ein Film mit Nostalgie, Charme und vielen unvergesslichen Melodien. Das musikalische Erbe aus den Filmen mit Peter Alexander wird hier auf besondere Weise neu erlebbar gemacht: 23 seiner bekanntesten Lieder aus den beliebtesten Kinofilmen der 1950er- und 1960er-Jahre werden sorgfältig kuratiert, in ihren originalen Filmausschnitten gezeigt und zu einem neuen und stimmungsvollen Gesamterlebnis verbunden.  Durch den Film führt Max Müller, der mit Charme, Witz und feinem Gespür für die Zeitgeschichte durch das Programm leitet und den Film zu einer runden Hommage an einen der größten Entertainer des deutschsprachigen Raums macht.",
+    "poster": "/mz8IPwovxE3e6CE3t8nOZJOE080.jpg",
+    "runtime": 78,
+    "trailer": "https://www.youtube.com/watch?v=CytjTEzouoQ",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:35:56+01:00",
+   "tmdbId": 1699814
+  },
   "phaidros": {
    "facts": {
     "cast": "Julian Sharp, May Teodosio, Tamara Mascara, Nicola Filippelli, Alexander E. Fennon",
@@ -17089,8 +17833,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:56+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:56+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -17206,8 +17950,8 @@
     "metascore": null,
     "rt": 33
    },
-   "omdbAt": "2026-12-06T13:03:57+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:57+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "SE",
@@ -17525,8 +18269,8 @@
     "metascore": 68,
     "rt": 87
    },
-   "omdbAt": "2026-12-06T13:03:57+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:35:57+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -17570,7 +18314,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-07T14:40:51+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -17787,7 +18531,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-07T14:40:52+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -17807,6 +18551,51 @@
    },
    "tmdbAt": "2026-12-07T14:40:52+01:00",
    "tmdbId": 85
+  },
+  "rains-over-babel-llueve-sobre-babel": {
+   "facts": {
+    "cast": "Celina Biurrun, Felipe Aguilar Rodríguez, Jhon Bayron Quintero Valencia, Jhon Narváez",
+    "description": "Ein wildes, verspieltes Debüt aus Lateinamerika: RAINS OVER BABEL spielt im neongetränkten queeren Club „Babel“, einer schillernden Spelunke, in der La Flaca – die Personifizierung des Todes –  mit den Seelen ihrer Gäste um nichts Geringeres, als deren verbleibende Lebenszeit spielt. Als der Seelenfänger Dante kurz vor dem Ende seines Vertrags nach Antworten aus seiner Vergangenheit sucht, kreuzen sich die Wege verlorener Seelen: Eine Dragqueen, die mit ihrer streng religiösen Familie ringt, ein Geist auf der Jagd nach seinem eigenen Körper und Verzweifelte, die alles für das Leben ihrer Liebsten riskieren. RAINS OVER BABEL ist ein bildgewaltiges, queeres Fantasy-Drama und das visionäre Regiedebüt von Gala del Sol. Eine exzentrische, hochenergetische Neuinterpretation von Dantes Inferno – hypnotisch, mythologisch und absolut unvergesslich.",
+    "director": "Gala del Sol",
+    "language": "Spanisch",
+    "runtime": 111,
+    "title": "Rains Over Babel (Llueve sobre Babel)",
+    "year": 2025
+   },
+   "factsAt": "2026-12-08T15:35:57+01:00",
+   "ics": {
+    "2026-12-14T20:30|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=193025"
+   },
+   "omdb": {
+    "imdbRating": 6.1,
+    "imdbVotes": 445,
+    "metascore": null,
+    "rt": 93
+   },
+   "omdbAt": "2026-12-08T15:35:59+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "CO",
+     "ES",
+     "US"
+    ],
+    "genres": [
+     "Fantasy",
+     "Drama",
+     "Komödie"
+    ],
+    "imdbId": "tt32808757",
+    "origin": "us",
+    "originalTitle": "Llueve sobre Babel",
+    "overview": "Rains over Babel spielt im neongetränkten queeren Club „Babel“, wo La Flaca mit den Seelen ihrer Gäste um Lebenszeit spielt. Seelenfänger Dante sucht einen Ausweg, Roma und Darla bereiten sich auf die Drag Wars vor, Pastor Don Alfonso wettert dagegen, und Timbi muss mit La Pitonisa und dem sprechenden Salamander Rosa den Leadsänger von The Black Mamba finden. Gala del Sol liefert eine schweißtreibende, glittergeschwängerte Tropical-Punk-Extravaganza, bei der Figuren und Bass gleichermaßen explodieren.",
+    "poster": "/lIytBOs5lsf2tYeBBa6rnWOHGDx.jpg",
+    "runtime": 111,
+    "trailer": "https://www.youtube.com/watch?v=mLSZjalFco0",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:35:58+01:00",
+   "tmdbId": 1388977
   },
   "rancho-notorious": {
    "facts": {
@@ -17849,6 +18638,50 @@
    },
    "tmdbAt": "2026-11-19T12:48:37+01:00",
    "tmdbId": 28894
+  },
+  "red-snow": {
+   "facts": {
+    "cast": "Anni Iikkanen, Hannu-Pekka Björkman, Tommi Korpela",
+    "description": "Teenagerin Johanna ist dauergrantig, seitdem sich ihre Mutter aus dem Staub gemacht hat und sie ihr irdisches Dasein nebst idiotischem Vater, dessen neuer Flamme und ihrem unerträglich ahnungslosen kleinen Bruder fristen muss. Tatsächlich sehnt sich ihre jugendlich-nachtschwarze Seele nach vampirischen Wegbegleitern. Doch als beim Familienfest im Landhaus ihrer stinkreichen Großmutter plötzlich ein bierbäuchiger Weihnachtsmann vor der Tür steht und um Einlass bittet, ahnt das Twilight-Fangirl noch nicht, dass ihr größter Traum noch in dieser Nacht wahr werden wird – allerdings nicht so, wie sie sich das vorgestellt hat. Ilja Rautsi, Stammdrehbuchautor von Hanna Bergholm (Hatching, Nightborn), entfesselt in RED SNOW eine in lakonischem Schmäh gewälzte, mit sensationellen analogen Creature-Effeken ausgestattete Familienaufstellung, bei der das literweise herumspritzende Blut nicht nur den Schnee, sondern auch alles andere rot einfärbt. (mk)",
+    "director": "Ilja Rautsi",
+    "language": "Finnisch",
+    "runtime": 92,
+    "title": "Red Snow",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:35:59+01:00",
+   "ics": {
+    "2026-12-17T20:15|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=203809"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-08T15:36:00+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "FI",
+     "SE",
+     "EE"
+    ],
+    "genres": [
+     "Horror",
+     "Komödie"
+    ],
+    "imdbId": "tt36119435",
+    "origin": "intl",
+    "originalTitle": "Punaista lunta",
+    "overview": "Martti, der unter einer ewigen Midlife-Crisis leidet, ist ein einsamer Vampir, der einen Weg gefunden hat, seinen unstillbaren Blutdurst zu stillen. Jedes Jahr zu Weihnachten dringt er, als Weihnachtsmann verkleidet, in die Häuser unschuldiger Familien ein und hinterlässt dort völlige Verwüstung, während im Hintergrund fröhliche Weihnachtslieder erklingen. Bis zu jenem Weihnachtsfest, an dem Martti zu Johanna, die von gotischer Romantik träumt, und ihrer Familie in das Herrenhaus der Großmutter eingeladen wird. Johannas und Martins Lebensziele treffen auf höchst seltsame Weise aufeinander, doch ihrem gemeinsamen Ziel stehen Hindernisse im Weg: ein Mann aus Tappara, der mit Vaterwitzen um sich wirft, eine fragwürdig qualifizierte Haushälterin sowie ein rachsüchtiger Major. Es folgt eine gnadenlose Verfolgungsjagd in der Heiligabendnacht, die jeder nacheinander am eigenen Leib zu spüren bekommt.",
+    "poster": "/i26eVEyu3pzKgfhJnbYFANAl6YK.jpg",
+    "runtime": 92,
+    "trailer": "https://www.youtube.com/watch?v=jtjDrAt270c",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:36:00+01:00",
+   "tmdbId": 1015887
   },
   "resident-evil": {
    "facts": {
@@ -17992,8 +18825,8 @@
    "ics": {
     "2026-12-08T19:30|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=190645"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:15+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:01+01:00"
   },
   "romeria": {
    "facts": {
@@ -18067,8 +18900,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:57+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:01+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "SE",
@@ -18226,7 +19059,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-07T14:40:54+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -18315,7 +19148,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:40:54+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -18445,8 +19278,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:57+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:01+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AR"
@@ -18489,8 +19322,8 @@
     "metascore": 72,
     "rt": 78
    },
-   "omdbAt": "2026-12-06T13:03:58+01:00",
-   "seenAt": "2026-12-06T21:38:26+01:00",
+   "omdbAt": "2026-12-08T15:36:01+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -18528,8 +19361,8 @@
     "2026-12-18T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202192",
     "2026-12-26T20:45|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202193"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:16+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:02+01:00"
   },
   "shaun-das-schaf-der-film": {
    "facts": {
@@ -18605,10 +19438,10 @@
     "imdbRating": null,
     "imdbVotes": null,
     "metascore": null,
-    "rt": null
+    "rt": 99
    },
-   "omdbAt": "2026-12-04T05:27:59+01:00",
-   "seenAt": "2026-12-04T21:56:33+01:00",
+   "omdbAt": "2026-12-08T15:36:02+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -18691,7 +19524,7 @@
     "rt": 76
    },
    "omdbAt": "2026-12-07T14:40:56+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -18727,8 +19560,8 @@
    "ics": {
     "2026-12-28T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202308"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:16+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:03+01:00"
   },
   "silent-shorts-ii": {
    "facts": {
@@ -18745,8 +19578,8 @@
     "2026-12-07T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202244",
     "2026-12-30T18:45|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202243"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:17+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:03+01:00"
   },
   "skiff": {
    "facts": {
@@ -18768,8 +19601,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:03:58+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:03+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "NL",
@@ -18896,7 +19729,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-07T14:40:57+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -18982,8 +19815,8 @@
     "metascore": null,
     "rt": 87
    },
-   "omdbAt": "2026-12-06T13:03:58+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:04+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -19028,7 +19861,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-07T14:40:58+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -19063,8 +19896,8 @@
     "2026-12-16T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202143",
     "2026-12-21T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202144"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:17+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:04+01:00"
   },
   "sound-shorts-ii": {
    "facts": {
@@ -19081,8 +19914,8 @@
     "2026-12-18T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202133",
     "2027-01-04T19:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202132"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:18+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:05+01:00"
   },
   "spanien": {
    "facts": {
@@ -19280,7 +20113,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-07T14:41:01+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -19418,7 +20251,7 @@
     "2026-12-10T18:30|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=204074",
     "2026-12-10T19:00|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=204050"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -19475,8 +20308,8 @@
     "metascore": 94,
     "rt": 100
    },
-   "omdbAt": "2026-12-06T13:03:59+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:05+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -19517,8 +20350,8 @@
     "metascore": 62,
     "rt": 85
    },
-   "omdbAt": "2026-12-06T13:03:59+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:05+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -19666,6 +20499,49 @@
    "tmdbAt": "2026-11-17T22:00:10+01:00",
    "tmdbId": 1280015
   },
+  "super-fly": {
+   "facts": {
+    "cast": "Ron O'Neal, Carl Lee, Julius W. Harris, Sheila Frazier, Charles McGregor",
+    "description": "Der Blaxploitation-Klassiker von Gordon Parks Jr. zählt zu den seltenen Filmen, deren Soundtrack weitaus bekannter geworden ist als das Werk selbst. Mastermind Curtis Mayfield zeichnete dafür verantwortlich und auch wenn der Streifen zusätzliche Qualitäten aufweist – erst die Musik lässt ihn aus der Masse artverwandter Filme herausragen. Youngblood Priest (Ron O’Neal) ist ein erfolgreicher Kokainhändler in Harlem, der sein Geschäft perfekt im Griff zu haben scheint. Doch Priest will raus. Ein letzter großer Deal soll ihm und seinem Partner Eddie (Carl Lee) genug Geld einbringen, um das Drogengeschäft für immer hinter sich zu lassen. Doch es gibt ein Problem: Niemand will ihn gehen lassen…",
+    "director": "Gordon Parks Jr.",
+    "language": "Englisch",
+    "runtime": 90,
+    "title": "Super Fly",
+    "year": 1972
+   },
+   "factsAt": "2026-12-08T15:36:05+01:00",
+   "ics": {
+    "2026-12-12T22:30|Gartenbaukino": "https://nonstopkino.at/feed/calendar/?id=205942"
+   },
+   "omdb": {
+    "imdbRating": 6.4,
+    "imdbVotes": 9437,
+    "metascore": 67,
+    "rt": 92
+   },
+   "omdbAt": "2026-12-08T15:36:06+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Krimi",
+     "Drama",
+     "Thriller"
+    ],
+    "imdbId": "tt0069332",
+    "origin": "us",
+    "originalTitle": "Super Fly",
+    "overview": "Kokain-Dealer Priest (Ron O'Neal) und sein Kumpel Eddie (Carl Lee) sind gut im Geschäft. Nun wollen die beiden einen letzten Top-Deal durchziehen. Allerdings läuft die Sache ganz anders als sie geplant hatten...",
+    "poster": "/lCj4IZ9l8NfOEiM4zHq3BRF2LzX.jpg",
+    "runtime": 91,
+    "trailer": "https://www.youtube.com/watch?v=4SqdLsCsjYw",
+    "year": 1972
+   },
+   "tmdbAt": "2026-12-08T15:36:06+01:00",
+   "tmdbId": 21968
+  },
   "surf-film-nacht-guts-her-wave": {
    "facts": {
     "cast": "",
@@ -19721,8 +20597,8 @@
     "metascore": 81,
     "rt": 89
    },
-   "omdbAt": "2026-12-06T13:03:59+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:07+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AU"
@@ -20170,6 +21046,49 @@
    "tmdbAt": "2026-11-25T14:04:42+01:00",
    "tmdbId": 1383172
   },
+  "the-apartment": {
+   "facts": {
+    "cast": "Jack Lemmon, Shirley MacLaine, Fred MacMurray, Ray Walston, Edie Adams",
+    "description": "C.C. Baxter (Jack Lemmon) besitzt eine Wohnung, die in erster Linie von anderen benutzt wird. Genauer gesagt von seinen Vorgesetzten, die dort außerhäusliche Hobbies pflegen, während Baxter sich die späten Stunden im Kino, auf Parkbänken oder in billigen Bars vertreibt. Ein Arrangement, das ihm beruflich durchaus zugutekommt. Immerhin führen genügend geliehene Wohnungsschlüssel irgendwann zum Schlüssel der Executivetoilette (samt Executive Titel). Dann verliebt sich Baxter ausgerechnet in die Aufzugsführerin Fran Kubelik (Shirley MacLaine), deren Herz allerdings bereits an einen jener Herren vergeben ist, die regelmäßig mit Baxters Wohnungsschlüssel klimpern. Kurz vor Weihnachten geraten die Dinge dadurch gründlich durcheinander. Büroparties, Lametta, Champagner, gebrochene Spiegeln und Herzen werden mit Tennisschlägersieb als festliches Mahl serviert.",
+    "director": "Billy Wilder",
+    "language": "Englisch",
+    "runtime": 125,
+    "title": "The Apartment",
+    "year": 1960
+   },
+   "factsAt": "2026-12-08T15:36:07+01:00",
+   "ics": {
+    "2026-12-12T14:15|Gartenbaukino": "https://nonstopkino.at/feed/calendar/?id=205945"
+   },
+   "omdb": {
+    "imdbRating": 8.3,
+    "imdbVotes": 223561,
+    "metascore": 94,
+    "rt": 94
+   },
+   "omdbAt": "2026-12-08T15:36:08+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Komödie",
+     "Drama",
+     "Liebesfilm"
+    ],
+    "imdbId": "tt0053604",
+    "origin": "us",
+    "originalTitle": "The Apartment",
+    "overview": "Der kleine Angestellte Baxter will seine Karriere bei einer New Yorker Versicherungsgesellschaft voranbringen. Daher stellt er einigen Vorgesetzten seine Wohnung für deren amouröse Abenteuer zur Verfügung. Als sein Chef Mr. Sheldrake ausgerechnet die Fahrstuhlführerin Fran mitbringt, in die Baxter heimlich verliebt ist, trifft es ihn wie ein Schlag. Doch Frans Affäre mit Sheldrake endet in einer Enttäuschung, und Bud ist fest entschlossen, endlich seine Chance zu ergreifen",
+    "poster": "/5opLK2cHXTZkdCKegPuIRYWKTnq.jpg",
+    "runtime": 125,
+    "trailer": "https://www.youtube.com/watch?v=0wnpi6sQdg4",
+    "year": 1960
+   },
+   "tmdbAt": "2026-12-08T15:36:08+01:00",
+   "tmdbId": 284
+  },
   "the-balkan-cowboy": {
    "facts": {
     "cast": "",
@@ -20443,7 +21362,7 @@
     "rt": 73
    },
    "omdbAt": "2026-12-07T14:41:02+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -20463,6 +21382,48 @@
    "tmdbAt": "2026-12-07T14:41:02+01:00",
    "tmdbId": 873
   },
+  "the-designer-is-dead": {
+   "facts": {
+    "cast": "Miguel Adrover",
+    "description": "THE DESIGNER IS DEAD erzählt die Geschichte von Miguel Adrover, dem wegweisenden New Yorker Designer, der die Modewelt mit seinen mutigen Statements zu Multikulturalismus, Nachhaltigkeit und Politik prägte. Einst als Zukunft der Mode gefeiert, verschwand er später aus dem Rampenlicht und suchte auf Mallorca nach neuer Inspiration. Anhand von seltenem Archivmaterial, bisher unveröffentlichten Modeschauen und Interviews mit Wegbegleiter:innen wie Jennifer Hoffman und der Pulitzer-Preisträgerin und Modekritikerin Robin Givhan zeichnet die Dokumentation seinen Aufstieg, Fall und kreativen Neuanfang nach.",
+    "director": "Gonzalo Hergueta",
+    "language": "Spanisch, Englisch",
+    "runtime": 86,
+    "title": "The Designer is Dead",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:36:09+01:00",
+   "ics": {
+    "2026-12-16T18:15|Burg Kino": "https://nonstopkino.at/feed/calendar/?id=203787"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-08T15:36:10+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "ES",
+     "US"
+    ],
+    "genres": [
+     "Dokumentarfilm"
+    ],
+    "imdbId": "tt38207599",
+    "origin": "us",
+    "originalTitle": "The Designer is Dead",
+    "overview": "",
+    "poster": "/lzewyd5b6GK3ONMdEFlY3sS8qMA.jpg",
+    "runtime": 86,
+    "trailer": "",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:36:09+01:00",
+   "tmdbId": 1492328
+  },
   "the-devil-is-a-woman": {
    "facts": {
     "cast": "Marlene Dietrich, Lionel Atwill, Cesar Romero, Edward Everett Horton, Alison Skipworth, Don Alvarado",
@@ -20478,8 +21439,8 @@
     "2026-12-19T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202124",
     "2027-01-06T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202125"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:18+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:10+01:00"
   },
   "the-dirty-dozen": {
    "facts": {
@@ -20633,7 +21594,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-07T14:41:04+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -20949,7 +21910,7 @@
     "rt": 17
    },
    "omdbAt": "2026-12-07T14:41:05+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -21033,8 +21994,8 @@
     "metascore": 82,
     "rt": 97
    },
-   "omdbAt": "2026-12-06T13:04:00+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:10+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -21087,8 +22048,8 @@
     "metascore": 52,
     "rt": 52
    },
-   "omdbAt": "2026-12-06T13:04:00+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:10+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -21209,8 +22170,8 @@
     "metascore": 56,
     "rt": 67
    },
-   "omdbAt": "2026-12-06T13:04:00+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:11+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -21298,8 +22259,8 @@
     "metascore": 72,
     "rt": 86
    },
-   "omdbAt": "2026-12-06T13:04:00+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:11+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -21338,10 +22299,10 @@
     "imdbRating": 7.5,
     "imdbVotes": 68555,
     "metascore": 82,
-    "rt": null
+    "rt": 95
    },
-   "omdbAt": "2026-12-05T13:07:07+01:00",
-   "seenAt": "2026-12-06T21:38:26+01:00",
+   "omdbAt": "2026-12-08T15:36:11+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -21597,8 +22558,8 @@
     "metascore": null,
     "rt": 93
    },
-   "omdbAt": "2026-12-06T13:04:01+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:12+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -21618,6 +22579,51 @@
    },
    "tmdbAt": "2026-11-28T12:55:55+01:00",
    "tmdbId": 1426957
+  },
+  "the-long-kiss-goodnight": {
+   "facts": {
+    "cast": "Geena Davis, Samuel L. Jackson, Patrick Malahide, Craig Bierko, Brian Cox, David Morse",
+    "description": "Mitch Henessey: What I'm saying is, back when we first met, you were all like \"Oh phooey, I burned the darn muffins.\" Now, you go into a bar, ten minutes later, sailors come runnin' out. What up with that? Samantha Caine lebt als Lehrerin mit Gedächtnisverlust in einer Kleinstadt bis ein Autounfall dunkle Erinnerungen weckt. Mit Hilfe des abgehalfterten Privatdetektivs Mitch Hennessy entdeckt sie ihre Vergangenheit als CIA-Killerin. Bald wird aus der beschaulichen Weihnachtszeit ein explosiver Überlebenskampf mit Schneesturm, Verschwörung und jeder Menge Feuerkraft. Geena Davis brilliert als Actionheldin mit Herz und Härte, unterstützt von Samuel L. Jackson in einer seiner lässigsten Rollen. The Long Kiss Goodnight ist ein Genre-Mix aus Thriller, Komödie und Weihnachtsfilm. Temporeich, bissig und überraschend emotional.",
+    "director": "Renny Harlin",
+    "language": "Englisch",
+    "runtime": 120,
+    "title": "The Long Kiss Goodnight",
+    "year": 1996
+   },
+   "factsAt": "2026-12-08T15:36:12+01:00",
+   "ics": {
+    "2026-12-13T21:15|Gartenbaukino": "https://nonstopkino.at/feed/calendar/?id=205938"
+   },
+   "omdb": {
+    "imdbRating": 6.8,
+    "imdbVotes": 94031,
+    "metascore": 43,
+    "rt": 66
+   },
+   "omdbAt": "2026-12-08T15:36:13+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "genres": [
+     "Krimi",
+     "Action",
+     "Mystery",
+     "Thriller"
+    ],
+    "imdbId": "tt0116908",
+    "origin": "us",
+    "originalTitle": "The Long Kiss Goodnight",
+    "overview": "Samantha Caine ist die ideale Mutter. Sie hat einen Job als Lehrerin und macht die besten Reis-Crispies der Stadt. Als sie einen Schlag auf den Kopf erhält, beginnt sie sich jedoch fragmentarisch an ihr vorheriges Leben als tödliche Geheimagentin zu erinnern. Ihre alten Freunde sind nun hinter ihr her, um sie aus dem Weg zu räumen. Hilfesuchend wendet sich Samantha an einen Detektiv namens Mitch. Mit ihren Erinnerungen kehren auch ihre körperlichen Fähigkeiten zurück …",
+    "poster": "/5WdwQoJyvUgvAqJQoAhfa8gH1vq.jpg",
+    "runtime": 120,
+    "trailer": "https://www.youtube.com/watch?v=oDuma1M09B0",
+    "year": 1996
+   },
+   "tmdbAt": "2026-12-08T15:36:13+01:00",
+   "tmdbId": 11412
   },
   "the-longest-yard": {
    "facts": {
@@ -21717,17 +22723,18 @@
     "title": "The Nightmare Before Christmas",
     "year": 1993
    },
-   "factsAt": "2026-10-31T11:51:52+01:00",
+   "factsAt": "2026-12-08T15:36:13+01:00",
    "ics": {
-    "2026-10-31T18:30|Haydn Kino": "https://nonstopkino.at/feed/calendar/?id=196325"
+    "2026-12-16T20:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206022"
    },
    "omdb": {
     "imdbRating": 7.9,
     "imdbVotes": 416592,
-    "metascore": 82
+    "metascore": 82,
+    "rt": 95
    },
-   "omdbAt": "2026-10-31T12:34:36+01:00",
-   "seenAt": "2026-10-31T20:41:20+01:00",
+   "omdbAt": "2026-12-08T15:36:14+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -21746,7 +22753,7 @@
     "trailer": "https://www.youtube.com/watch?v=bmhXPNg3DZ8",
     "year": 1993
    },
-   "tmdbAt": "2026-10-31T11:34:43+01:00",
+   "tmdbAt": "2026-12-08T15:36:14+01:00",
    "tmdbId": 9479
   },
   "the-odyssey-70mm": {
@@ -21793,6 +22800,47 @@
    "tmdbAt": "2026-11-17T12:59:56+01:00",
    "tmdbId": 1368337
   },
+  "the-party-1968": {
+   "facts": {
+    "cast": "Peter Sellers, Claudine Longet, Steve Franken",
+    "description": "Wir zeigen den grandiosen Filmllassiker „The Party (Der Partyschreck)“ mit dem unvergleichlichen Peter Sellers, wie er als liebenswert-chaotischer Hrundi V. Bakshi die feine Abendgesellschaft in den herrlichsten Wahnsinn treibt. Slapstick vom Feinsten, auch wenn man manche Gags heute so nicht mehr machen würde und sie als Kind seiner Zeit sehen muss.",
+    "director": "Blake Edwards",
+    "language": "Englisch",
+    "runtime": 99,
+    "title": "The Party (1968)",
+    "year": 1968
+   },
+   "factsAt": "2026-12-08T15:36:15+01:00",
+   "ics": {
+    "2026-12-31T20:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205970"
+   },
+   "omdb": {
+    "imdbRating": 7.4,
+    "imdbVotes": 47541,
+    "metascore": 64,
+    "rt": 83
+   },
+   "omdbAt": "2026-12-08T15:36:16+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Komödie"
+    ],
+    "imdbId": "tt0063415",
+    "origin": "us",
+    "originalTitle": "The Party",
+    "overview": "Der indische Filmstatist Hrundi V. Bakshi  zieht Katastrophen magisch an. Während Dreharbeiten zerstört er die Filmkulisse und wird gefeuert. Dann landet der tollpatschige Inder auch noch versehentlich auf der Party eines Hollywood-Produzenten.",
+    "poster": "/vhHzbXnHlh6fjVWbvZoFuNnZNh3.jpg",
+    "runtime": 99,
+    "trailer": "https://www.youtube.com/watch?v=VvgkolEbjeI",
+    "year": 1968
+   },
+   "tmdbAt": "2026-12-08T15:36:16+01:00",
+   "tmdbId": 10794
+  },
   "the-piano": {
    "facts": {
     "cast": "Holly Hunter, Harvey Keitel, Sam Neill, Anna Paquin, Cliff Curtis, u.a.",
@@ -21814,8 +22862,8 @@
     "metascore": 89,
     "rt": 91
    },
-   "omdbAt": "2026-12-06T13:04:01+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:16+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AU",
@@ -21861,8 +22909,8 @@
     "metascore": 75,
     "rt": 94
    },
-   "omdbAt": "2026-12-06T13:04:01+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:16+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "CA",
@@ -21992,8 +23040,8 @@
     "metascore": 65,
     "rt": 81
    },
-   "omdbAt": "2026-12-06T13:04:01+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:17+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -22037,8 +23085,8 @@
     "metascore": 9,
     "rt": 24
    },
-   "omdbAt": "2026-12-06T13:04:02+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:17+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22074,8 +23122,8 @@
     "2026-12-23T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202110",
     "2027-01-05T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202109"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:19+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:17+01:00"
   },
   "the-shop-around-the-corner": {
    "facts": {
@@ -22100,7 +23148,7 @@
     "rt": 99
    },
    "omdbAt": "2026-12-07T14:41:07+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22144,7 +23192,7 @@
     "rt": 85
    },
    "omdbAt": "2026-12-07T14:41:08+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22184,10 +23232,10 @@
     "imdbRating": null,
     "imdbVotes": null,
     "metascore": null,
-    "rt": null
+    "rt": 53
    },
-   "omdbAt": "2026-12-04T05:28:12+01:00",
-   "seenAt": "2026-12-05T21:36:28+01:00",
+   "omdbAt": "2026-12-08T15:36:18+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22230,7 +23278,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:41:09+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22273,7 +23321,7 @@
     "rt": 87
    },
    "omdbAt": "2026-12-07T14:41:10+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22315,7 +23363,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-07T14:41:10+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -22402,8 +23450,8 @@
     "metascore": 97,
     "rt": 99
    },
-   "omdbAt": "2026-12-06T13:04:02+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:18+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -22424,6 +23472,47 @@
    },
    "tmdbAt": "2026-11-28T21:13:16+01:00",
    "tmdbId": 1092
+  },
+  "the-town-that-drove-away": {
+   "facts": {
+    "cast": "",
+    "description": "Hasankeyf, eine jahrtausendealte Stadt am Tigris, wird für den Bau eines Staudamms vollkommen zerstört. Über sechs Jahre begleitetet das polnische Regie-Duo seine Bewohner*innen zwischen Abriss, Umsiedlung und dem Verlust ihrer vertrauten Lebenswelt. Der eindrückliche Film portraitiert eine Gemeinschaft, der die Lebensgrundlage genommen wird und stellt dabei die Frage ob sich Geschichte, Identität und Zugehörigkeit einfach an einen anderen Ort verpflanzen lassen.",
+    "director": "Grzegorz Piekarski, Natalia Pietsch",
+    "language": "",
+    "runtime": 70,
+    "title": "The Town That Drove Away",
+    "year": 2025
+   },
+   "factsAt": "2026-12-08T15:36:18+01:00",
+   "ics": {
+    "2026-12-13T13:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=182584"
+   },
+   "omdb": {
+    "imdbRating": 7.2,
+    "imdbVotes": 24,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-08T15:36:19+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "PL"
+    ],
+    "genres": [
+     "Dokumentarfilm"
+    ],
+    "imdbId": "tt35943486",
+    "origin": "intl",
+    "originalTitle": "The Town That Drove Away",
+    "overview": "",
+    "poster": "/5twMBbLHA9OXj1PrTTaUZIt6Uix.jpg",
+    "runtime": 70,
+    "trailer": "https://www.youtube.com/watch?v=4X3R94e5Awc",
+    "year": 2025
+   },
+   "tmdbAt": "2026-12-08T15:36:19+01:00",
+   "tmdbId": 1464528
   },
   "the-village": {
    "facts": {
@@ -22446,7 +23535,7 @@
     "rt": 43
    },
    "omdbAt": "2026-12-07T14:41:11+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22490,7 +23579,7 @@
     "rt": 68
    },
    "omdbAt": "2026-12-07T14:41:13+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22509,6 +23598,23 @@
    },
    "tmdbAt": "2026-12-07T14:41:12+01:00",
    "tmdbId": 298312
+  },
+  "the-wiz-1978-16mm": {
+   "facts": {
+    "cast": "Diana Ross, Michael Jackson, Nipsey Russell, Ted Ross",
+    "description": "Mit The Wiz kommt ein ganz besonderes Stück Film- und Musikgeschichte auf die Leinwand. Eine farbenprächtige, funky Version des Zauberers von Oz - mit Diana Ross als Dorothy, Michael Jackson als unvergesslichem Scarecrow und Musik vom mehrfachen Grammy-Gewinner Quincy Jones. Ein bisschen Magie, jede Menge Soul und Michael Jackson, lange bevor er zum King of Pop wurde. In dem Musicalfilm übernahm Michael Jackson im Alter von 19 Jahren seine erste große Kinorolle. Obwohl die starbesetzte, urbane und von der afroamerikanischen Kultur geprägte Version von Der Zauberer von Oz an den Kinokassen zunächst ein Misserfolg war, gilt er heute als absoluter Kultklassiker. Michael Jacksons schauspielerische und tänzerische Leistung wurde von Kritikern ausdrücklich gelobt. Zudem war das Set von The Wiz der historische Geburtsort einer der erfolgreichsten Partnerschaften der Musikgeschichte: Hier lernte Michael Jackson den musikalischen Leiter des Films, Quincy Jones, kennen. Jones produzierte in den Folgejahren Jacksons legendäre Erfolgsalben Off the Wall, Thriller und Bad.",
+    "director": "Sidney Lumet",
+    "language": "Englisch",
+    "runtime": 134,
+    "title": "The Wiz (1978) 16mm",
+    "year": 1978
+   },
+   "factsAt": "2026-12-08T15:36:20+01:00",
+   "ics": {
+    "2026-12-19T20:10|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206014"
+   },
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:21+01:00"
   },
   "the-wizard-of-oz": {
    "facts": {
@@ -22530,8 +23636,8 @@
     "metascore": 92,
     "rt": 98
    },
-   "omdbAt": "2026-12-06T13:04:02+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:21+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22689,6 +23795,49 @@
    "tmdbAt": "2026-12-01T22:20:53+01:00",
    "tmdbId": 13398
   },
+  "tony": {
+   "facts": {
+    "cast": "Dominic Sessa, Antonio Banderas, Emilia Jones, Dagmara Dominczyk, Rich Sommers",
+    "description": "Der 19-jährige Anthony Bourdain reist seiner großen Liebe nach Provincetown auf Cape Cod nach. Dort gerät er in die chaotische Welt einer Restaurantküche – es ist ein Sommer, der den Verlauf seines ganzen Lebens prägen wird. Als väterlicher Chefkoch, der Tony nicht nur das Kochen beibringt, ist Antonia Banderas in einer wunderbaren Rolle zu erleben.",
+    "director": "Matt Johnson",
+    "language": "Englisch",
+    "runtime": 90,
+    "title": "Tony",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:36:22+01:00",
+   "ics": {
+    "2026-12-14T20:15|Gartenbaukino": "https://nonstopkino.at/feed/calendar/?id=205936"
+   },
+   "omdb": {
+    "imdbRating": 7.6,
+    "imdbVotes": 8219,
+    "metascore": 75,
+    "rt": 93
+   },
+   "omdbAt": "2026-12-08T15:36:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "CA"
+    ],
+    "genres": [
+     "Drama",
+     "Komödie"
+    ],
+    "imdbId": "tt33095251",
+    "origin": "us",
+    "originalTitle": "Tony",
+    "overview": "Der 19-jährige Anthony Bourdain reist nach Provincetown und gerät unvermittelt in die chaotische Welt einer Restaurantküche – der Auftakt zu einem Sommer, der seinen weiteren Lebensweg prägen wird.",
+    "poster": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+    "runtime": 107,
+    "trailer": "https://www.youtube.com/watch?v=k1MVnzd2aVc",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:36:22+01:00",
+   "tmdbId": 1329016
+  },
   "tony-shelly-und-das-magische-licht": {
    "facts": {
     "cast": "",
@@ -22801,7 +23950,7 @@
     "rt": 96
    },
    "omdbAt": "2026-12-07T14:41:14+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22838,8 +23987,8 @@
     "2026-12-13T20:30|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201642",
     "2027-01-02T18:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201643"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:19+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:23+01:00"
   },
   "traces-%d1%81%d0%bb%d1%96%d0%b4%d0%b8": {
    "facts": {
@@ -22861,8 +24010,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:04:03+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:23+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "PL",
@@ -22903,8 +24052,8 @@
     "metascore": 83,
     "rt": 93
    },
-   "omdbAt": "2026-12-06T13:04:03+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:23+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -22948,7 +24097,7 @@
     "rt": 57
    },
    "omdbAt": "2026-12-07T14:41:15+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -23181,8 +24330,8 @@
    "ics": {
     "2026-12-08T18:00|URANIA CEE🧡NEMA": "https://nonstopkino.at/feed/calendar/?id=204338"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:20+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:24+01:00"
   },
   "ulzanas-raid": {
    "facts": {
@@ -23258,6 +24407,48 @@
    },
    "seenAt": "2026-12-01T22:21:09+01:00",
    "tmdbAt": "2026-12-01T22:20:57+01:00"
+  },
+  "unholy-night": {
+   "facts": {
+    "cast": "Marc Bendavid, Shailene Garnett, Jacqueline Robbins",
+    "description": "Ginos traditionelles Weihnachtsdinner mit der italienischen Großfamilie gerät zum blutspritzenden Überlebenskampf, als die untote Nonna aufschlägt und mörderisches Chaos stiftet. Während die stille Nacht eskaliert und weitere Zombie-Verwandte auftauchen, müssen sich Gino und seine Ex als dysfunktionales Duo zusammentun, um auch das nächste Weihnachten zu erleben. Michael Gabrieles Langfilmdebüt, beim Fantasia International Film Festival vom Publikum zum „Best Canadian Feature“ gekürt, beschert herrlich überdrehten Holiday-Spaß mit jeder Menge Blut und Beuschel, garniert mit markigen One-Linern: „I’m gonna killa grandma … again.“",
+    "director": "Michael Gabriele",
+    "language": "Englisch",
+    "runtime": 91,
+    "title": "Unholy Night",
+    "year": 2026
+   },
+   "factsAt": "2026-12-08T15:36:24+01:00",
+   "ics": {
+    "2026-12-17T22:30|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=203808"
+   },
+   "omdb": {
+    "imdbRating": 7.7,
+    "imdbVotes": 17,
+    "metascore": null,
+    "rt": 62
+   },
+   "omdbAt": "2026-12-08T15:36:25+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdb": {
+    "countries": [
+     "CA"
+    ],
+    "genres": [
+     "Horror",
+     "Komödie"
+    ],
+    "imdbId": "tt39386269",
+    "origin": "intl",
+    "originalTitle": "Unholy Night",
+    "overview": "Als wäre der Weihnachtsabend in einer italienischen Großfamilie nicht anstrengend genug: Als plötzlich Ginos vor Jahren verstorbene Nonna reichlich verwest in der Küche steht, ist schnelles Handeln gefragt. Die tote Oma hat schlechte Laune, was der K.-o.-Schlag von Onkel Bruno mittels einer Bratpfanne belegt. Schließlich fehlt im Nudelwasser das Salz und die Jugend von heute hat vor nichts mehr Respekt. Wer zum Teufel hat es gewagt, ihr Haus zu verkaufen? Ein paar Kämpfe und Leichen später kann Nonna Pina im Keller unschädlich gemacht werden. Zunächst. Denn sie ist nicht die einzige Untote, die sich an diesem Heiligen Abend aus dem Grab erhebt.",
+    "poster": "/ciistWOpV69FicybWfmN36xyIUF.jpg",
+    "runtime": 91,
+    "trailer": "https://www.youtube.com/watch?v=NK6jh04qNyY",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-08T15:36:25+01:00",
+   "tmdbId": 1629109
   },
   "unrwa": {
    "facts": {
@@ -23427,8 +24618,8 @@
     "metascore": 90,
     "rt": 93
    },
-   "omdbAt": "2026-12-06T13:04:03+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:26+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "PL",
@@ -23775,8 +24966,8 @@
     "2026-12-25T20:45|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202136",
     "2027-01-05T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202135"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:20+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:26+01:00"
   },
   "was-haben-wir-gelacht": {
    "facts": {
@@ -23953,8 +25144,8 @@
    "ics": {
     "2026-12-08T18:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201614"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:21+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:27+01:00"
   },
   "was-ist-film-programm-25": {
    "facts": {
@@ -23970,8 +25161,8 @@
    "ics": {
     "2026-12-15T18:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201613"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:21+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:27+01:00"
   },
   "was-ist-film-programm-26": {
    "facts": {
@@ -23987,8 +25178,8 @@
    "ics": {
     "2026-12-15T20:30|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201612"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:22+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:28+01:00"
   },
   "was-ist-film-programm-27": {
    "facts": {
@@ -24004,8 +25195,8 @@
    "ics": {
     "2026-12-22T18:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201611"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:22+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:28+01:00"
   },
   "was-ist-film-programm-28": {
    "facts": {
@@ -24021,8 +25212,8 @@
    "ics": {
     "2026-12-22T20:30|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201610"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:23+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:29+01:00"
   },
   "was-ist-film-programm-29": {
    "facts": {
@@ -24038,8 +25229,8 @@
    "ics": {
     "2027-01-05T18:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201609"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:23+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:30+01:00"
   },
   "was-ist-film-programm-30": {
    "facts": {
@@ -24055,8 +25246,8 @@
    "ics": {
     "2027-01-05T20:30|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201608"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:24+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:30+01:00"
   },
   "wax-gold": {
    "facts": {
@@ -24122,7 +25313,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-07T14:41:17+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24206,8 +25397,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:04:04+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:31+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -24349,7 +25540,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:41:17+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -24393,7 +25584,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-07T14:41:18+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24758,7 +25949,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-07T14:41:20+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -24902,8 +26093,8 @@
     "metascore": null,
     "rt": 93
    },
-   "omdbAt": "2026-12-06T13:04:04+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:31+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -24970,8 +26161,8 @@
     "metascore": 88,
     "rt": 97
    },
-   "omdbAt": "2026-12-06T13:04:04+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:31+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -25013,8 +26204,8 @@
     "metascore": 62,
     "rt": 79
    },
-   "omdbAt": "2026-12-06T13:04:04+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:31+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -25080,8 +26271,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:04:05+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:32+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -25166,7 +26357,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-07T14:41:21+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -25369,8 +26560,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-12-06T13:04:05+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:32+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "AR"
@@ -25431,8 +26622,8 @@
     "metascore": 98,
     "rt": 97
    },
-   "omdbAt": "2026-12-06T13:04:05+01:00",
-   "seenAt": "2026-12-07T14:41:22+01:00",
+   "omdbAt": "2026-12-08T15:36:32+01:00",
+   "seenAt": "2026-12-08T15:36:33+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -25468,8 +26659,8 @@
     "2026-12-28T15:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=205198",
     "2027-01-02T15:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=205197"
    },
-   "seenAt": "2026-12-07T14:41:22+01:00",
-   "tmdbAt": "2026-12-06T21:38:25+01:00"
+   "seenAt": "2026-12-08T15:36:33+01:00",
+   "tmdbAt": "2026-12-08T15:36:33+01:00"
   },
   "yugo-goes-to-america-yugo-ide-u-ameriku": {
    "facts": {
