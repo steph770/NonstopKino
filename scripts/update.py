@@ -649,7 +649,34 @@ def tmdb_upcoming_info(tid: int) -> dict:
         "countries": countries,
         "rel": rel,
         "popularity": det.get("popularity") or 0,
+        "lang": det.get("original_language") or "",
     }
+
+
+# Starts, die in Wien praktisch nie im Abo-Kino laufen: Filme für Communitys aus Indien und der Türkei,
+# Opern-, Ballett- und Konzertübertragungen
+UPCOMING_SKIP_LANG = {"hi", "te", "ta", "ml", "kn", "pa", "bn", "mr", "gu", "ur", "tr"}
+UPCOMING_SKIP_TITLE = re.compile(
+    r"metropolitan opera|royal opera|royal ballet|\bRBO\b|philharmoniker|world tour|mitmach-kino|bolshoi|"
+    r"national theatre live|silvesterkonzert", re.I)
+
+
+def upcoming_relevant(info: dict, today: date) -> bool:
+    if info.get("year") and info["year"] < today.year - 1:
+        return False  # Wiederaufführung eines älteren Films
+    if info.get("lang") in UPCOMING_SKIP_LANG:
+        return False
+    if not re.search(r"[A-Za-zÄÖÜäöüß]", info.get("title") or ""):
+        return False  # kein deutscher oder lateinischer Titel
+    if UPCOMING_SKIP_TITLE.search(info.get("title") or "") or UPCOMING_SKIP_TITLE.search(info.get("originalTitle") or ""):
+        return False
+    if (info.get("popularity") or 0) < 0.5:
+        return False
+    return True
+
+
+def title_words(*titles: str) -> set:
+    return {w for t in titles for w in norm(t or "").split() if len(w) >= 5}
 
 
 def start_in_window(rel: list, lo: date, hi: date) -> tuple[str | None, str | None]:
@@ -692,8 +719,8 @@ def build_upcoming(out_films: list, cache: dict) -> list:
             continue
         if (f.get("year") or 0) < today.year - 1:
             continue
-        if not f.get("tmdbId") and (f.get("runtime") or 0) < 70:
-            continue
+        if not f.get("tmdbId"):
+            continue  # ohne Filmdaten meist Sonderveranstaltungen; echte Filme kommen über TMDB unten dazu
         upcoming[f["id"]] = from_nonstop(f)
 
     # 2) Kinostarts laut TMDB
@@ -710,8 +737,9 @@ def build_upcoming(out_films: list, cache: dict) -> list:
             for t in {norm(f["title"]), norm(f.get("originalTitle") or "")} - {""}:
                 now_by_title.setdefault(t, []).append(f)
 
-        def same_film(info: dict):
-            """nonstop-Film zu einem TMDB-Eintrag: über die TMDB-Nummer, sonst über Titel und Jahr."""
+        def same_film(info: dict, start):
+            """nonstop-Film zu einem TMDB-Eintrag: über die TMDB-Nummer, sonst über Titel und Jahr,
+            sonst über ein gemeinsames Titelwort bei fast gleichem Starttermin (z. B. deutscher und englischer Titel)."""
             if tid in now_by_tmdb:
                 return now_by_tmdb[tid]
             for t in {norm(info["title"]), norm(info["originalTitle"] or "")} - {""}:
@@ -721,11 +749,21 @@ def build_upcoming(out_films: list, cache: dict) -> list:
                     if f.get("year") and info.get("year") and abs(f["year"] - info["year"]) > 1:
                         continue
                     return f
+            if start:
+                words = title_words(info["title"], info["originalTitle"])
+                sd = date.fromisoformat(start)
+                for f in out_films:
+                    if f.get("tmdbId") or not not_started(f):
+                        continue
+                    if abs((date.fromisoformat(f["screenings"][0]["dt"][:10]) - sd).days) > 3:
+                        continue
+                    if words & title_words(f["title"], f.get("originalTitle")):
+                        return f
             return None
         for tid in found:
             key = str(tid)
             c = up_cache.setdefault(key, {})
-            if budget_left() and not is_fresh(c.get("at"), UPCOMING_MAX_AGE):
+            if budget_left() and (not is_fresh(c.get("at"), UPCOMING_MAX_AGE) or "lang" not in (c.get("info") or {"lang": 0})):
                 try:
                     c["info"] = tmdb_upcoming_info(tid)
                     c["at"] = iso_now()
@@ -737,7 +775,7 @@ def build_upcoming(out_films: list, cache: dict) -> list:
             if not info:
                 continue
             start, country = start_in_window(info["rel"], lo, hi)
-            nf = same_film(info)
+            nf = same_film(info, start)
             if nf:
                 if not not_started(nf):
                     continue  # läuft schon bei nonstop
@@ -761,6 +799,8 @@ def build_upcoming(out_films: list, cache: dict) -> list:
                 u["popularity"] = found.get(tid, 0)
                 continue
             if not start:
+                continue
+            if not upcoming_relevant(info, today):
                 continue
             if not info["poster"] and not info["overview"]:
                 continue
