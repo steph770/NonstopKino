@@ -16,7 +16,7 @@ import re
 import sys
 import time
 import unicodedata
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
@@ -602,6 +602,173 @@ def imdb_ratings(ids: set[str]) -> dict[str, tuple[float, int]]:
     return out
 
 
+# ---------------------------------------------------------------- Demnächst
+
+UPCOMING_WEEKS = 8
+UPCOMING_MAX_AGE = timedelta(days=3)
+
+
+def tmdb_discover_ids(lo: date, hi: date) -> dict[int, float]:
+    """Kinostarts (regulär oder begrenzt) in Österreich und Deutschland im Zeitfenster."""
+    ids: dict[int, float] = {}
+    for region in ("AT", "DE"):
+        page, total = 1, 1
+        while page <= total and page <= 12:
+            j = tmdb("/discover/movie", region=region, with_release_type="2|3", include_adult="false",
+                     language="de-DE", sort_by="popularity.desc", page=page,
+                     **{"release_date.gte": lo.isoformat(), "release_date.lte": hi.isoformat()})
+            total = j.get("total_pages", 1) or 1
+            for r in j.get("results", []):
+                ids[r["id"]] = max(ids.get(r["id"], 0), r.get("popularity") or 0)
+            page += 1
+            time.sleep(0.1)
+    return ids
+
+
+def tmdb_upcoming_info(tid: int) -> dict:
+    det = tmdb(f"/movie/{tid}", language="de-DE", append_to_response="external_ids,videos,release_dates",
+               include_video_language="de,en,null")
+    origin, countries = origin_of(det)
+    rel = []
+    for r in (det.get("release_dates") or {}).get("results") or []:
+        if r.get("iso_3166_1") in ("AT", "DE"):
+            for rd in r.get("release_dates") or []:
+                if rd.get("type") in (2, 3) and rd.get("release_date"):
+                    rel.append([r["iso_3166_1"], rd["type"], rd["release_date"][:10]])
+    return {
+        "title": det.get("title") or det.get("original_title") or "",
+        "originalTitle": det.get("original_title", ""),
+        "overview": det.get("overview", ""),
+        "genres": [g["name"] for g in det.get("genres", [])],
+        "runtime": det.get("runtime"),
+        "year": int(det["release_date"][:4]) if det.get("release_date") else None,
+        "poster": det.get("poster_path") or "",
+        "imdbId": (det.get("external_ids") or {}).get("imdb_id") or det.get("imdb_id") or "",
+        "trailer": pick_trailer(det),
+        "origin": origin,
+        "countries": countries,
+        "rel": rel,
+        "popularity": det.get("popularity") or 0,
+    }
+
+
+def start_in_window(rel: list, lo: date, hi: date) -> tuple[str | None, str | None]:
+    """Kinostart im Fenster: Österreich bevorzugt, sonst Deutschland.
+    Hat Österreich einen regulären Start außerhalb des Fensters, wird nicht auf Deutschland ausgewichen."""
+    a, b = lo.isoformat(), hi.isoformat()
+    for country in ("AT", "DE"):
+        t3 = [d for c, t, d in rel if c == country and t == 3]
+        t2 = [d for c, t, d in rel if c == country and t == 2]
+        inside = sorted(d for d in t3 if a <= d <= b)
+        if inside:
+            return inside[0], country
+        if t3:
+            return None, None
+        inside = sorted(d for d in t2 if a <= d <= b)
+        if inside:
+            return inside[0], country
+    return None, None
+
+
+def build_upcoming(out_films: list, cache: dict) -> list:
+    today = now_vienna().date()
+    lo, hi = today + timedelta(days=1), today + timedelta(weeks=UPCOMING_WEEKS)
+    up_cache: dict = cache.setdefault("upcoming", {})
+    upcoming: dict[str, dict] = {}
+
+    # 1) Filme im nonstop-Programm, deren erste Wiener Vorstellung noch bevorsteht
+    for f in out_films:
+        if not f["screenings"]:
+            continue
+        first = f["screenings"][0]
+        if first["dt"][:10] > today.isoformat():
+            upcoming[f["id"]] = {**f, "start": first["dt"][:10], "startSrc": "nonstop",
+                                 "nonstop": {"first": first["dt"], "cinema": first["cinema"], "preview": False}}
+
+    # 2) Kinostarts laut TMDB
+    if TMDB_KEY:
+        try:
+            found = tmdb_discover_ids(lo, hi)
+            log(f"Demnächst: {len(found)} Kinostarts bei TMDB gefunden")
+        except Exception as e:
+            found = {}
+            log(f"Demnächst: TMDB-Suche fehlgeschlagen: {e}")
+        now_by_tmdb = {f["tmdbId"]: f for f in out_films if f.get("tmdbId")}
+        for tid in found:
+            key = str(tid)
+            c = up_cache.setdefault(key, {})
+            if budget_left() and not is_fresh(c.get("at"), UPCOMING_MAX_AGE):
+                try:
+                    c["info"] = tmdb_upcoming_info(tid)
+                    c["at"] = iso_now()
+                    time.sleep(0.1)
+                except Exception as e:
+                    log(f"  TMDB-Fehler (Demnächst {tid}): {e}")
+            c["seenAt"] = iso_now()
+            info = c.get("info")
+            if not info:
+                continue
+            start, country = start_in_window(info["rel"], lo, hi)
+            nf = now_by_tmdb.get(tid)
+            if nf:
+                first = nf["screenings"][0]["dt"] if nf["screenings"] else ""
+                u = upcoming.get(nf["id"])
+                if u and start:
+                    u["start"], u["startSrc"] = start, country
+                    u["nonstop"]["preview"] = first[:10] < start
+                continue  # läuft schon bei nonstop oder ist oben erfasst
+            if not start:
+                continue
+            if not info["poster"] and not info["overview"]:
+                continue
+            if info.get("runtime") and info["runtime"] < 40:
+                continue
+            # OMDb (Metascore, Rotten Tomatoes) für kommende Filme
+            imdb_id = info.get("imdbId")
+            if OMDB_KEY and imdb_id and budget_left() and not is_fresh(c.get("omdbAt"), OMDB_MAX_AGE):
+                try:
+                    c["omdb"] = omdb(imdb_id)
+                    c["omdbAt"] = iso_now()
+                    time.sleep(0.2)
+                except Exception as e:
+                    c["omdbAt"] = iso_now()
+                    log(f"  OMDb (Demnächst {tid}): {str(e).replace(OMDB_KEY, '***')[:120]}")
+            om = c.get("omdb") or {}
+            upcoming[f"tmdb-{tid}"] = {
+                "id": f"tmdb-{tid}",
+                "tmdbId": tid,
+                "title": info["title"],
+                "originalTitle": info["originalTitle"],
+                "year": info["year"],
+                "runtime": info["runtime"],
+                "director": "",
+                "genres": info["genres"],
+                "origin": info["origin"],
+                "countryNames": [COUNTRY_DE.get(x, x) for x in info["countries"]],
+                "imdbId": imdb_id or "",
+                "imdbRating": om.get("imdbRating"),
+                "imdbVotes": om.get("imdbVotes"),
+                "metascore": om.get("metascore"),
+                "rt": om.get("rt"),
+                "overview": info["overview"],
+                "poster": f"https://image.tmdb.org/t/p/{{size}}{info['poster']}" if info["poster"] else "",
+                "trailer": info["trailer"],
+                "nonstopUrl": "",
+                "screenings": [],
+                "start": start,
+                "startSrc": country,
+                "nonstop": None,
+                "popularity": found.get(tid, 0),
+            }
+        for key, c in list(up_cache.items()):
+            if not is_fresh(c.get("seenAt"), timedelta(days=30)):
+                del up_cache[key]
+
+    items = sorted(upcoming.values(), key=lambda x: (x["start"], -(x.get("popularity") or 0), x["title"]))
+    log(f"Demnächst: {len(items)} Filme, davon {sum(1 for x in items if x['nonstop'])} bei nonstop bestätigt")
+    return items
+
+
 # ---------------------------------------------------------------- Hauptablauf
 
 def main() -> int:
@@ -744,6 +911,7 @@ def main() -> int:
             overview = d if len(d) <= 420 else d[:400].rsplit(" ", 1)[0] + " …"
         film = {
             "id": slug,
+            "tmdbId": c.get("tmdbId") if tm else None,
             "title": title,
             "originalTitle": tm.get("originalTitle", ""),
             "year": facts.get("year") or tm.get("year"),
@@ -765,13 +933,20 @@ def main() -> int:
         }
         out_films.append(film)
 
+    # kommende Filme (nonstop-Previews und Kinostarts der nächsten Wochen)
+    try:
+        upcoming = build_upcoming(out_films, cache)
+    except Exception as e:
+        upcoming = []
+        log(f"Demnächst fehlgeschlagen: {e}")
+
     # aktuelle IMDb-Wertungen direkt von IMDb (OMDb ist dafür oft veraltet)
     try:
-        live = imdb_ratings({x["imdbId"] for x in out_films if x["imdbId"]})
+        live = imdb_ratings({x["imdbId"] for x in out_films + upcoming if x["imdbId"]})
     except Exception as e:
         live = {}
         log(f"  IMDb-Wertungsdatei nicht geladen, nutze OMDb-Werte: {e}")
-    for x in out_films:
+    for x in out_films + upcoming:
         if x["imdbId"] in live:
             x["imdbRating"], x["imdbVotes"] = live[x["imdbId"]]
 
@@ -782,7 +957,7 @@ def main() -> int:
         elif not is_fresh(c.get("seenAt"), timedelta(days=60)):
             del films_cache[slug]
 
-    out = {"generated": iso_now(), "region": REGION, "source": PROGRAM_URL, "films": out_films}
+    out = {"generated": iso_now(), "region": REGION, "source": PROGRAM_URL, "films": out_films, "upcoming": upcoming}
     OUT_FILE.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
