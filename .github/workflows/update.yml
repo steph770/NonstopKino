@@ -2,7 +2,7 @@ name: Programm aktualisieren
 
 on:
   schedule:
-    - cron: "17 3,12 * * *"   # zweimal täglich (GitHub startet geplante Läufe oft Stunden später)
+    - cron: "41 */3 * * *"   # alle 3 Stunden (GitHub verschiebt oder überspringt geplante Läufe manchmal)
   workflow_dispatch:        # "Run workflow" auf GitHub startet es sofort
   push:
     branches: [main]
