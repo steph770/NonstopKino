@@ -676,14 +676,25 @@ def build_upcoming(out_films: list, cache: dict) -> list:
     up_cache: dict = cache.setdefault("upcoming", {})
     upcoming: dict[str, dict] = {}
 
-    # 1) Filme im nonstop-Programm, deren erste Wiener Vorstellung noch bevorsteht
-    for f in out_films:
-        if not f["screenings"]:
-            continue
+    def from_nonstop(f: dict) -> dict:
         first = f["screenings"][0]
-        if first["dt"][:10] > today.isoformat():
-            upcoming[f["id"]] = {**f, "start": first["dt"][:10], "startSrc": "nonstop",
-                                 "nonstop": {"first": first["dt"], "cinema": first["cinema"], "preview": False}}
+        return {**f, "start": first["dt"][:10], "startSrc": "nonstop",
+                "nonstop": {"first": first["dt"], "cinema": first["cinema"], "preview": False}}
+
+    def not_started(f: dict) -> bool:
+        return bool(f["screenings"]) and f["screenings"][0]["dt"][:10] > today.isoformat()
+
+    # 1) Neue Filme im nonstop-Programm, deren erste Wiener Vorstellung noch bevorsteht.
+    #    Ältere Filme (Retrospektiven, Klassiker) und Sonderveranstaltungen ohne Filmdaten
+    #    stehen ohnehin unter "Jetzt im Kino" und würden die Vorschau überladen.
+    for f in out_films:
+        if not not_started(f):
+            continue
+        if (f.get("year") or 0) < today.year - 1:
+            continue
+        if not f.get("tmdbId") and (f.get("runtime") or 0) < 70:
+            continue
+        upcoming[f["id"]] = from_nonstop(f)
 
     # 2) Kinostarts laut TMDB
     if TMDB_KEY:
@@ -694,6 +705,23 @@ def build_upcoming(out_films: list, cache: dict) -> list:
             found = {}
             log(f"Demnächst: TMDB-Suche fehlgeschlagen: {e}")
         now_by_tmdb = {f["tmdbId"]: f for f in out_films if f.get("tmdbId")}
+        now_by_title: dict[str, list] = {}
+        for f in out_films:
+            for t in {norm(f["title"]), norm(f.get("originalTitle") or "")} - {""}:
+                now_by_title.setdefault(t, []).append(f)
+
+        def same_film(info: dict):
+            """nonstop-Film zu einem TMDB-Eintrag: über die TMDB-Nummer, sonst über Titel und Jahr."""
+            if tid in now_by_tmdb:
+                return now_by_tmdb[tid]
+            for t in {norm(info["title"]), norm(info["originalTitle"] or "")} - {""}:
+                for f in now_by_title.get(t, []):
+                    if f.get("tmdbId") and f["tmdbId"] != tid:
+                        continue
+                    if f.get("year") and info.get("year") and abs(f["year"] - info["year"]) > 1:
+                        continue
+                    return f
+            return None
         for tid in found:
             key = str(tid)
             c = up_cache.setdefault(key, {})
@@ -709,14 +737,29 @@ def build_upcoming(out_films: list, cache: dict) -> list:
             if not info:
                 continue
             start, country = start_in_window(info["rel"], lo, hi)
-            nf = now_by_tmdb.get(tid)
+            nf = same_film(info)
             if nf:
-                first = nf["screenings"][0]["dt"] if nf["screenings"] else ""
+                if not not_started(nf):
+                    continue  # läuft schon bei nonstop
                 u = upcoming.get(nf["id"])
-                if u and start:
-                    u["start"], u["startSrc"] = start, country
-                    u["nonstop"]["preview"] = first[:10] < start
-                continue  # läuft schon bei nonstop oder ist oben erfasst
+                if not u:
+                    if not start:
+                        continue
+                    u = upcoming[nf["id"]] = from_nonstop(nf)  # z. B. Wiederaufführung eines Klassikers
+                if not u.get("tmdbId"):
+                    u["tmdbId"] = tid
+                if start:
+                    first = u["nonstop"]["first"][:10]
+                    early = first < (date.fromisoformat(start) - timedelta(days=1)).isoformat()
+                    if country == "AT":
+                        # Preview: mehr als einen Tag vor dem österreichischen Start
+                        u["start"], u["startSrc"] = start, country
+                        u["nonstop"]["preview"] = early
+                    elif not early:
+                        u["start"], u["startSrc"] = start, country
+                    # Nur deutsches Datum und nonstop spielt deutlich früher: dann zählt der nonstop-Termin
+                u["popularity"] = found.get(tid, 0)
+                continue
             if not start:
                 continue
             if not info["poster"] and not info["overview"]:
