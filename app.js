@@ -37,11 +37,19 @@ const DEFAULTS = {
   people: [],
   allWant: false,
   unrated: false,
+  view: "jetzt",
+  upSort: "next",
+  upConfirmed: false,
   q: "",
 };
+const VIEWS = ["jetzt", "demnaechst"];
 
 let DATA = null;
 let state = loadState();
+// Alle Filme nach ID (auch kommende und "tmdb-123"), damit Bewertungen, Kommentare und Links überall gleich funktionieren
+let FILM_INDEX = new Map();
+let UPCOMING = [];
+const isUp = () => state.view === "demnaechst";
 
 function loadState() {
   try {
@@ -49,6 +57,8 @@ function loadState() {
     if (!raw) return { ...DEFAULTS };
     const s = { ...DEFAULTS, ...JSON.parse(raw) };
     if (!SORTS.includes(s.sort)) s.sort = DEFAULTS.sort;
+    if (!SORTS.includes(s.upSort)) s.upSort = DEFAULTS.upSort;
+    if (!VIEWS.includes(s.view)) s.view = DEFAULTS.view;
     s.q = "";
     return s;
   } catch (e) {
@@ -136,7 +146,24 @@ function shortLabels() {
   }
   return out;
 }
-function entriesFor(filmId) { return GROUP.votes[filmId] || {}; }
+function keysOf(f) {
+  const k = [f.id];
+  if (f.tmdbId && `tmdb-${f.tmdbId}` !== f.id) k.push(`tmdb-${f.tmdbId}`);
+  return k;
+}
+// Bewertungen unter der nonstop-Adresse haben Vorrang vor denen, die beim Vormerken (tmdb-…) abgegeben wurden
+function entriesFor(x) {
+  const f = typeof x === "string" ? FILM_INDEX.get(x) : x;
+  if (!f) return GROUP.votes[x] || {};
+  const out = {};
+  for (const k of keysOf(f).reverse()) Object.assign(out, GROUP.votes[k] || {});
+  return out;
+}
+function commentsFor(f) {
+  const ks = keysOf(f);
+  if (ks.length === 1) return GROUP.comments[ks[0]] || [];
+  return ks.flatMap((k) => GROUP.comments[k] || []).sort((a, b) => a.at - b.at);
+}
 function mine(filmId) { return (GROUP.me && entriesFor(filmId)[GROUP.me.id]) || {}; }
 function seenByMe(f) { return !!(GROUP.code && mine(f.id).s); }
 function groupScore(f) {
@@ -157,7 +184,7 @@ function votesLine(f) {
     const title = `${p.name}: ${has ? SCALE[e.v][1] : "nicht bewertet"}${e.s ? ", schon gesehen" : ""}`;
     chips.push(`<span class="vchip${GROUP.me && p.id === GROUP.me.id ? " me" : ""}" title="${esc(title)}">${esc(labels[p.id])}${has ? ` ${SCALE[e.v][0]}` : ""}${e.s ? " 👀" : ""}</span>`);
   }
-  const nc = (GROUP.comments[f.id] || []).length;
+  const nc = commentsFor(f).length;
   if (nc) chips.push(`<span class="vchip cmt" title="${nc} ${nc === 1 ? "Kommentar" : "Kommentare"}">💬 ${nc}</span>`);
   return chips.length ? `<span class="votes">${chips.join("")}</span>` : "";
 }
@@ -173,7 +200,7 @@ function agoStr(ms) {
   return `${dayWord(d, now)}, ${timeStr(d)}`;
 }
 function commentsListHTML(f) {
-  const list = GROUP.comments[f.id] || [];
+  const list = commentsFor(f);
   if (!list.length) return `<p class="d-note">Noch keine Kommentare. Schreib als Erste:r, was du vom Film hältst oder wann du kannst.</p>`;
   return `<ul class="cmt-list">${list.map((c) => {
     const own = GROUP.me && c.person === GROUP.me.id;
@@ -189,7 +216,7 @@ function commentFormHTML(f) {
 }
 function commentsSectionHTML(f) {
   if (!GROUP.code) return "";
-  const n = (GROUP.comments[f.id] || []).length;
+  const n = commentsFor(f).length;
   return `<section class="d-cmt">
     <h3>Kommentare <span id="cmtCount">${n ? `(${n})` : ""}</span></h3>
     <div id="cmtList">${commentsListHTML(f)}</div>
@@ -226,8 +253,10 @@ function shareShow(f, s) {
   return waLink(`🎬 *${f.title}*${scoreLine(f)}\n📅 ${WD_LONG[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}, ${timeStr(d)}\n📍 ${s.cinema}, ${s.version}\nWer kommt mit?\n${filmLink(f)}`);
 }
 function shareFilm(f) {
-  return waLink(`🎬 *${f.title}*${scoreLine(f)}\nWollen wir den gemeinsam anschauen?\n${filmLink(f)}`);
+  const start = f.up && !f.screenings.length ? `\n📅 Kinostart ${longDay(parseLocal(f.up.start))}` : "";
+  return waLink(`🎬 *${f.title}*${scoreLine(f)}${start}\nWollen wir den gemeinsam anschauen?\n${filmLink(f)}`);
 }
+function longDay(d) { return `${WD_LONG[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`; }
 
 function groupSectionHTML(f) {
   if (!GROUP.code) {
@@ -285,10 +314,10 @@ function setMine(filmId, patch) {
     toast(GROUP.error ? `Nicht gespeichert. ${GROUP.error}` : "Verbindung zur Bewertungs-Datenbank wird noch aufgebaut, bitte gleich nochmal tippen.", "bad");
     return;
   }
-  const before = entriesFor(filmId)[GROUP.me.id];
+  const before = (GROUP.votes[filmId] || {})[GROUP.me.id];
   const cur = { v: null, s: false, ...mine(filmId) };
   const next = { ...cur, ...patch };
-  GROUP.votes[filmId] = { ...entriesFor(filmId), [GROUP.me.id]: next };
+  GROUP.votes[filmId] = { ...(GROUP.votes[filmId] || {}), [GROUP.me.id]: next };
   refreshAll();
   let done = false;
   const slow = setTimeout(() => {
@@ -298,7 +327,7 @@ function setMine(filmId, patch) {
     .then(() => { done = true; clearTimeout(slow); toast("Gespeichert ✓"); })
     .catch((e) => {
       done = true; clearTimeout(slow);
-      GROUP.votes[filmId] = { ...entriesFor(filmId), [GROUP.me.id]: before };
+      GROUP.votes[filmId] = { ...(GROUP.votes[filmId] || {}), [GROUP.me.id]: before };
       if (!before) delete GROUP.votes[filmId][GROUP.me.id];
       refreshAll();
       groupFail(e);
@@ -308,14 +337,14 @@ function setMine(filmId, patch) {
 function refreshDetail() {
   const dlg = $("#detail");
   if (!dlg || !dlg.open || !DATA) return;
-  const f = DATA.films.find((x) => x.id === $("#detailBody").dataset.id);
+  const f = FILM_INDEX.get($("#detailBody").dataset.id);
   if (!f) return;
   const g = $("#dGroup");
   if (g) g.innerHTML = groupSectionHTML(f);
   const c = $("#dCmtWrap");
   if (!c) return;
   if (!$(".d-cmt") || !GROUP.code) { c.innerHTML = commentsSectionHTML(f); return; }
-  const n = (GROUP.comments[f.id] || []).length;
+  const n = commentsFor(f).length;
   $("#cmtCount").textContent = n ? `(${n})` : "";
   $("#cmtList").innerHTML = commentsListHTML(f);
   const form = $("#cmtForm");
@@ -417,7 +446,7 @@ async function connectGroup() {
   GROUP.me = loadMe();
   renderGroupInfo();
   try {
-    const mod = await import("./gruppe.js?v=19");
+    const mod = await import("./gruppe.js?v=20");
     GROUP.status = "verbinde";
     renderGroupInfo();
     GROUP.api = await mod.connect({
@@ -529,7 +558,41 @@ function voteFilterCount() {
   return state.people.length + (state.allWant ? 1 : 0) + (state.unrated ? 1 : 0);
 }
 
+function sortersFor(view) {
+  const nullsLast = (a, b) => (a == null) - (b == null);
+  const byTitle = (a, b) => a.f.title.localeCompare(b.f.title, "de");
+  const s = {
+    imdb: (a, b) => nullsLast(a.f.imdbRating, b.f.imdbRating) || (b.f.imdbRating || 0) - (a.f.imdbRating || 0) || (b.f.imdbVotes || 0) - (a.f.imdbVotes || 0) || byTitle(a, b),
+    meta: (a, b) => nullsLast(a.f.metascore, b.f.metascore) || (b.f.metascore || 0) - (a.f.metascore || 0) || byTitle(a, b),
+    next: view === "demnaechst"
+      ? (a, b) => a.f.up.start.localeCompare(b.f.up.start) || (!!b.f.up.nonstop - !!a.f.up.nonstop) || (b.f.popularity || 0) - (a.f.popularity || 0) || byTitle(a, b)
+      : (a, b) => a.shows[0]._d - b.shows[0]._d || byTitle(a, b),
+    title: byTitle,
+    group: (a, b) => {
+      const A = groupScore(a.f), B = groupScore(b.f);
+      return (B.n > 0) - (A.n > 0) || B.sum - A.sum || B.top - A.top || s.imdb(a, b);
+    },
+  };
+  return s;
+}
+function currentSort() {
+  const s = isUp() ? state.upSort : state.sort;
+  return s === "group" && !GROUP.code ? (isUp() ? "next" : "imdb") : s;
+}
+function computeUpcoming() {
+  const rows = [];
+  for (const f of UPCOMING) {
+    if (!filmPasses(f)) continue;
+    if (state.upConfirmed && !f.up.nonstop) continue;
+    rows.push({ f, shows: [] });
+  }
+  const sorter = sortersFor("demnaechst")[currentSort()];
+  rows.sort((a, b) => (seenByMe(a.f) - seenByMe(b.f)) || sorter(a, b));
+  return { rows, now: new Date() };
+}
+
 function compute() {
+  if (isUp()) return computeUpcoming();
   const now = new Date();
   const rows = [];
   for (const f of DATA.films) {
@@ -538,26 +601,15 @@ function compute() {
     if (!shows.length) continue;
     rows.push({ f, shows });
   }
-  const nullsLast = (a, b) => (a == null) - (b == null);
-  const byTitle = (a, b) => a.f.title.localeCompare(b.f.title, "de");
-  const sorters = {
-    imdb: (a, b) => nullsLast(a.f.imdbRating, b.f.imdbRating) || (b.f.imdbRating || 0) - (a.f.imdbRating || 0) || (b.f.imdbVotes || 0) - (a.f.imdbVotes || 0) || byTitle(a, b),
-    meta: (a, b) => nullsLast(a.f.metascore, b.f.metascore) || (b.f.metascore || 0) - (a.f.metascore || 0) || byTitle(a, b),
-    next: (a, b) => a.shows[0]._d - b.shows[0]._d || byTitle(a, b),
-    title: byTitle,
-    group: (a, b) => {
-      const A = groupScore(a.f), B = groupScore(b.f);
-      return (B.n > 0) - (A.n > 0) || B.sum - A.sum || B.top - A.top || sorters.imdb(a, b);
-    },
-  };
-  const sorter = sorters[state.sort === "group" && !GROUP.code ? "imdb" : state.sort] || sorters.imdb;
+  const sorter = sortersFor("jetzt")[currentSort()] || sortersFor("jetzt").imdb;
   rows.sort((a, b) => (seenByMe(a.f) - seenByMe(b.f)) || sorter(a, b));
   return { rows, now };
 }
 
 function activeCount() {
-  return (state.when !== DEFAULTS.when ? 1 : 0) + state.cinemas.length + state.versions.length + state.genres.length +
-    state.origins.length + (state.metaMin ? 1 : 0) + (state.rtMin ? 1 : 0) + voteFilterCount();
+  const common = state.genres.length + state.origins.length + (state.metaMin ? 1 : 0) + (state.rtMin ? 1 : 0) + voteFilterCount();
+  if (isUp()) return common + (state.upConfirmed ? 1 : 0);
+  return common + (state.when !== DEFAULTS.when ? 1 : 0) + state.cinemas.length + state.versions.length;
 }
 
 /* ---------- Darstellung ---------- */
@@ -610,10 +662,96 @@ function ticketHTML({ f, shows }, now, i = 0) {
   </button>`;
 }
 
+function scoreStub(f) {
+  const score = f.imdbRating != null
+    ? `<span class="score">${deNum(f.imdbRating)}</span><span class="score-label">IMDb${f.imdbVotes ? `<br>${votesShort(f.imdbVotes)}` : ""}</span>`
+    : `<span class="score none">–</span><span class="score-label">keine IMDb-Wertung</span>`;
+  const meta = f.metascore != null ? `<span class="meta ${metaClass(f.metascore)}" title="Metascore">Meta ${f.metascore}</span>` : "";
+  return `<span class="stub">${score}${meta}${rtBadge(f)}</span>`;
+}
+function shortDay(d) { return `${WD[d.getDay()]} ${d.getDate()}.${d.getMonth() + 1}.`; }
+function startLineHTML(f, now) {
+  const u = f.up;
+  const sd = parseLocal(u.start);
+  const de = u.startSrc === "DE" ? ` <span class="srcde" title="Startdatum in Deutschland, für Österreich noch nicht bekannt">DE</span>` : "";
+  if (!u.nonstop) return `<b>Start ${shortDay(sd)}</b>${de}`;
+  const first = parseLocal(u.nonstop.first);
+  const firstTxt = `${dayWord(first, now)}, ${esc(u.nonstop.cinema)}`;
+  if (u.startSrc === "nonstop") return `<b>Ab ${dayWord(sd, now)}</b> ${esc(u.nonstop.cinema)} <span class="nsbadge">✓ nonstop</span>`;
+  if (u.nonstop.preview) return `<b>Start ${shortDay(sd)}</b>${de} <span class="nsbadge">✓ Preview ${firstTxt}</span>`;
+  if (u.nonstop.first.slice(0, 10) === u.start) return `<b>Start ${shortDay(sd)}</b>${de} <span class="nsbadge">✓ bei nonstop</span>`;
+  return `<b>Start ${shortDay(sd)}</b>${de} <span class="nsbadge">✓ nonstop ab ${firstTxt}</span>`;
+}
+function upTicketHTML(f, now, i) {
+  const genres = f.genres.length ? `<span class="genres">${esc(f.genres.slice(0, 3).join(", "))}</span>` : "";
+  const n = String(i + 1).padStart(2, "0");
+  return `<button class="ticket up${f.up.nonstop ? " confirmed" : ""}${seenByMe(f) ? " is-seen" : ""}" type="button" data-id="${esc(f.id)}">
+    <span class="nr" aria-hidden="true">${n}</span>
+    <span class="edge" aria-hidden="true">▸ ${n}&emsp;&emsp;DEMNÄCHST&emsp;&emsp;NONSTOPKINO 35&emsp;&emsp;▸ ${n}</span>
+    ${posterHTML(f)}
+    <span class="body">
+      <span class="title">${esc(f.title)}</span>
+      <span class="facts">${esc(factsLine(f))}</span>
+      ${genres}
+      <span class="next">${startLineHTML(f, now)}</span>
+      ${votesLine(f)}
+    </span>
+    ${scoreStub(f)}
+  </button>`;
+}
+// Startwochen von Donnerstag bis Mittwoch: deutsche Starts (Do) und österreichische (meist Fr) landen in derselben Woche
+function cinemaWeek(d) { return addDays(startOfDay(d), -((d.getDay() + 3) % 7)); }
+function weekHead(ws, now) {
+  const we = addDays(ws, 6);
+  const range = ws.getMonth() === we.getMonth()
+    ? `${ws.getDate()}. bis ${we.getDate()}. ${MON[we.getMonth()]}`
+    : `${ws.getDate()}. ${MON[ws.getMonth()]} bis ${we.getDate()}. ${MON[we.getMonth()]}`;
+  const cw = cinemaWeek(now).getTime();
+  if (cw === ws.getTime()) return `Diese Woche <span>${range}</span>`;
+  if (addDays(new Date(cw), 7).getTime() === ws.getTime()) return `Nächste Woche <span>${range}</span>`;
+  return range;
+}
+function renderUpcoming(el, rows, now) {
+  const ac = activeCount() + (state.q ? 1 : 0);
+  const conf = rows.filter((r) => r.f.up.nonstop).length;
+  const joinHint = GROUP.code ? "" : `<div class="join-hint"><p>Noch nicht mit eurer Kinogruppe verbunden. Ohne Verbindung kannst du nichts vormerken.</p><button type="button" class="primary" data-join-open>Einladungslink einfügen</button></div>`;
+  const summary = joinHint + `<p class="summary"><span>${rows.length} ${rows.length === 1 ? "Film" : "Filme"} in den nächsten 8 Wochen, ${conf} bei nonstop bestätigt</span>${ac ? `<button type="button" data-reset>Filter zurücksetzen</button>` : ""}</p>`;
+  if (!UPCOMING.length) {
+    el.innerHTML = `<div class="empty-state"><h2>Vorschau kommt</h2><p>Die Liste der kommenden Filme wird beim nächsten Update erstellt.</p></div>`;
+    return;
+  }
+  if (!rows.length) {
+    el.innerHTML = `<div class="empty-state"><h2>Nichts gefunden</h2><p>Kein kommender Film passt zu allen gewählten Filtern.</p><button type="button" class="primary" data-reset>Filter zurücksetzen</button></div>`;
+    return;
+  }
+  let html = summary, lastWeek = null;
+  rows.forEach((r, i) => {
+    if (currentSort() === "next" && !seenByMe(r.f)) {
+      const ws = cinemaWeek(parseLocal(r.f.up.start)).getTime();
+      if (ws !== lastWeek) { html += `<h3 class="weekhead">${weekHead(new Date(ws), now)}</h3>`; lastWeek = ws; }
+    }
+    html += upTicketHTML(r.f, now, i);
+  });
+  el.innerHTML = html;
+}
+
 function renderList() {
   fixStaleDay();
   const el = $("#list");
   const { rows, now } = compute();
+  document.querySelectorAll(".viewtabs button").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.view === state.view)));
+  document.body.dataset.view = state.view;
+  const nb = document.querySelector('.sortrow [data-sort="next"]');
+  if (nb) nb.textContent = isUp() ? "Start" : "Nächste";
+  if (isUp()) {
+    renderUpcoming(el, rows, now);
+    $("#showN").textContent = rows.length ? `${rows.length} ${rows.length === 1 ? "Film" : "Filme"} anzeigen` : "Keine Treffer";
+    renderChips();
+    const gbu = document.querySelector('.sortrow [data-sort="group"]');
+    if (gbu) gbu.hidden = !GROUP.code;
+    document.querySelectorAll(".sortrow button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.sort === currentSort())));
+    return;
+  }
   const totalShows = rows.reduce((n, r) => n + r.shows.length, 0);
   const ac = activeCount() + (state.q ? 1 : 0);
   const joinHint = GROUP.code ? "" : `<div class="join-hint"><p>Noch nicht mit eurer Kinogruppe verbunden. Ohne Verbindung siehst du keine Bewertungen und Kommentare.</p><button type="button" class="primary" data-join-open>Einladungslink einfügen</button></div>`;
@@ -629,8 +767,7 @@ function renderList() {
   renderChips();
   const gb = document.querySelector('.sortrow [data-sort="group"]');
   if (gb) gb.hidden = !GROUP.code;
-  const eff = state.sort === "group" && !GROUP.code ? "imdb" : state.sort;
-  document.querySelectorAll(".sortrow button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.sort === eff)));
+  document.querySelectorAll(".sortrow button").forEach((b) => b.setAttribute("aria-checked", String(b.dataset.sort === currentSort())));
 }
 
 const CHIP_DEFS = [
@@ -645,10 +782,12 @@ const CHIP_DEFS = [
 function renderChips() {
   const any = activeCount() + (state.q ? 1 : 0) > 0;
   const clear = any ? `<button type="button" class="chip clear" data-reset>✕ Filter löschen</button>` : "";
-  $("#chips").innerHTML = clear + CHIP_DEFS.map(([key, label, val]) => {
+  const conf = isUp() ? `<button type="button" class="chip${state.upConfirmed ? " on" : ""}" data-group="upConfirmed" data-value="1" aria-pressed="${state.upConfirmed}">✓ bei nonstop</button>` : "";
+  $("#chips").innerHTML = clear + conf + CHIP_DEFS.map(([key, label, val]) => {
     const v = val();
     const on = !!v;
     if (key === "votes" && !GROUP.code) return "";
+    if (isUp() && (key === "when" || key === "cinemas" || key === "versions")) return "";
     if (key === "when") {
       const cur = whenLabel(state.when);
       return `<button type="button" class="chip${on ? " on" : ""}" data-open="when">${esc(cur)}</button>`;
@@ -701,8 +840,8 @@ function filterHTML() {
     cinemaCount[s.cinema] = (cinemaCount[s.cinema] || 0) + 1;
     versionCount[s.version] = (versionCount[s.version] || 0) + 1;
   }
-  for (const f of DATA.films) {
-    if (!f.screenings.some((s) => s._d >= now)) continue;
+  for (const f of isUp() ? UPCOMING : DATA.films) {
+    if (!isUp() && !f.screenings.some((s) => s._d >= now)) continue;
     for (const g of f.genres) genreCount[g] = (genreCount[g] || 0) + 1;
   }
   const cinemas = Object.keys(cinemaCount).sort((a, b) => a.localeCompare(b, "de"));
@@ -722,20 +861,13 @@ function filterHTML() {
     </div><p class="hint sub">Mehrere Personen: nur Filme, die alle Gewählten sehen wollen.</p>` : ""}
   </section>` : "";
 
-  return `
-  <section class="fgroup" id="f-when"><h3>Wann</h3><div class="opts">
-    ${WHEN.map(([k, l]) => optBtn("when", k, l, state.when === k)).join("")}
-  </div>
-    <p class="hint sub">Oder ein bestimmter Tag. Die Zahl zeigt, wie viele Vorstellungen zu deinen übrigen Filtern passen.</p>
-    ${dayStripHTML(now, upcoming)}
-  </section>
-  ${votesHTML}
-  <section class="fgroup" id="f-cinemas"><h3>Kino</h3><div class="opts">
-    ${cinemas.map((c) => optBtn("cinemas", c, c, state.cinemas.includes(c))).join("")}
-  </div></section>
-  <section class="fgroup" id="f-versions"><h3>Fassung</h3><div class="vlist">
-    ${versions.map((v) => `<button type="button" class="opt" data-group="versions" data-value="${esc(v)}" aria-pressed="${state.versions.includes(v)}"><span>${esc(v)}</span><span>${esc(VERSION_INFO[v] || "")}</span></button>`).join("")}
-  </div></section>
+  const upHTML = `
+  <section class="fgroup" id="f-up"><h3>Demnächst</h3>
+    <div class="vlist">
+      <button type="button" class="opt" data-group="upConfirmed" data-value="1" aria-pressed="${state.upConfirmed}"><span>✓ Nur bei nonstop bestätigt</span><span>Filme mit Terminen oder Preview in einem Abo-Kino</span></button>
+    </div>
+  </section>`;
+  const rest = `
   <section class="fgroup" id="f-genres"><h3>Genre</h3><p class="hint">Zeigt Filme mit mindestens einem der gewählten Genres.</p><div class="opts">
     ${genres.map((g) => optBtn("genres", g, g, state.genres.includes(g), String(genreCount[g]))).join("")}
   </div></section>
@@ -752,6 +884,22 @@ function filterHTML() {
       ${RT_STEPS.map((m) => optBtn("rtMin", m, m ? `🍅 ab ${m} %` : "Alle", state.rtMin === m)).join("")}
     </div>
   </section>`;
+  if (isUp()) return upHTML + votesHTML + rest;
+
+  return `
+  <section class="fgroup" id="f-when"><h3>Wann</h3><div class="opts">
+    ${WHEN.map(([k, l]) => optBtn("when", k, l, state.when === k)).join("")}
+  </div>
+    <p class="hint sub">Oder ein bestimmter Tag. Die Zahl zeigt, wie viele Vorstellungen zu deinen übrigen Filtern passen.</p>
+    ${dayStripHTML(now, upcoming)}
+  </section>
+  ${votesHTML}
+  <section class="fgroup" id="f-cinemas"><h3>Kino</h3><div class="opts">
+    ${cinemas.map((c) => optBtn("cinemas", c, c, state.cinemas.includes(c))).join("")}
+  </div></section>
+  <section class="fgroup" id="f-versions"><h3>Fassung</h3><div class="vlist">
+    ${versions.map((v) => `<button type="button" class="opt" data-group="versions" data-value="${esc(v)}" aria-pressed="${state.versions.includes(v)}"><span>${esc(v)}</span><span>${esc(VERSION_INFO[v] || "")}</span></button>`).join("")}
+  </div></section>${rest}`;
 }
 
 function renderFilters() {
@@ -774,6 +922,7 @@ function toggle(group, value) {
   else if (group === "rtMin") state.rtMin = Number(value);
   else if (group === "allWant") state.allWant = !state.allWant;
   else if (group === "unrated") state.unrated = !state.unrated;
+  else if (group === "upConfirmed") state.upConfirmed = !state.upConfirmed;
   else {
     const arr = state[group];
     const i = arr.indexOf(value);
@@ -785,8 +934,8 @@ function toggle(group, value) {
 }
 
 function resetFilters() {
-  const sort = state.sort;
-  state = { ...DEFAULTS, cinemas: [], versions: [], genres: [], origins: [], people: [], sort };
+  const { sort, upSort, view } = state;
+  state = { ...DEFAULTS, cinemas: [], versions: [], genres: [], origins: [], people: [], sort, upSort, view };
   $("#q").value = "";
   saveState();
   renderFilters();
@@ -796,9 +945,9 @@ function resetFilters() {
 /* ---------- Detail ---------- */
 let detailAll = false;
 function openDetail(id, push = true) {
-  const f = DATA.films.find((x) => x.id === id);
+  const f = FILM_INDEX.get(id);
   if (!f) { if (!push) history.replaceState(null, "", location.pathname + location.search); toast("Dieser Film läuft nicht mehr im Programm.", "bad"); return; }
-  detailAll = false;
+  detailAll = isUp() || !f.screenings.length;
   renderDetail(f);
   const dlg = $("#detail");
   if (!dlg.open) dlg.showModal();
@@ -854,6 +1003,7 @@ function renderDetail(f) {
         ${f.originalTitle && norm(f.originalTitle) !== norm(f.title) ? `<p class="d-orig">${esc(f.originalTitle)}</p>` : ""}
         <p class="d-facts">${esc(facts)}</p>
         ${f.genres.length ? `<p class="d-facts">${esc(f.genres.join(", "))}</p>` : ""}
+        ${f.up ? `<p class="d-start">${startDetailHTML(f, now)}</p>` : ""}
         <div class="d-scores">${scores.join("")}</div>
       </div>
     </div>
@@ -865,10 +1015,22 @@ function renderDetail(f) {
       <div class="d-shows-head"><h3>Vorstellungen in Wien</h3>
         ${filtered || detailAll ? `<button type="button" data-toggle-all>${detailAll ? "Nur passend zu meinen Filtern" : `Alle ${allCount} zeigen`}</button>` : ""}
       </div>
-      ${days || `<p class="d-note">Keine kommenden Vorstellungen.</p>`}
+      ${days || (f.screenings.length ? `<p class="d-note">Keine kommenden Vorstellungen.</p>` : `<p class="d-note">Noch keine Vorstellungen bei nonstop. Sobald ein Abo-Kino den Film ins Programm nimmt, stehen die Termine hier.</p>`)}
     </section>
     <p class="d-note">Reservierung und Abo-Bedingungen stehen auf der Website des jeweiligen Kinos.</p>`;
   $("#detailBody").dataset.id = f.id;
+}
+
+function startDetailHTML(f, now) {
+  const u = f.up;
+  const sd = parseLocal(u.start);
+  const where = u.startSrc === "AT" ? "in Österreich" : u.startSrc === "DE" ? "in Deutschland (für Österreich noch nicht bekannt)" : "";
+  let s = u.startSrc === "nonstop" ? `🎬 Bei nonstop ab ${longDay(sd)}` : `🎬 Kinostart ${where}: ${longDay(sd)}`;
+  if (u.nonstop && u.startSrc !== "nonstop") {
+    const first = parseLocal(u.nonstop.first);
+    s += `<br>✓ ${u.nonstop.preview ? "Preview" : "Bei nonstop ab"} ${longDay(first)}, ${timeStr(first)}, ${esc(u.nonstop.cinema)}`;
+  }
+  return s;
 }
 
 function closeDetail(fromPop = false) {
@@ -892,7 +1054,17 @@ function bind() {
       return;
     }
     if (t.dataset.group) return toggle(t.dataset.group, t.dataset.value);
-    if (t.dataset.sort) { state.sort = t.dataset.sort; saveState(); return renderList(); }
+    if (t.dataset.sort) { if (isUp()) state.upSort = t.dataset.sort; else state.sort = t.dataset.sort; saveState(); return renderList(); }
+    if (t.dataset.view) {
+      if (state.view === t.dataset.view) return;
+      state.view = t.dataset.view;
+      saveState();
+      renderFilters();
+      renderList();
+      const bar = document.querySelector(".bar");
+      if (bar && window.scrollY > bar.offsetTop) window.scrollTo({ top: bar.offsetTop });
+      return;
+    }
     if (t.dataset.stil) return applyStil(t.dataset.stil);
     if (t.dataset.vote !== undefined) {
       const id = $("#detailBody").dataset.id;
@@ -927,7 +1099,7 @@ function bind() {
     if (t.hasAttribute("data-close-detail")) return closeDetail();
     if (t.hasAttribute("data-toggle-all")) {
       detailAll = !detailAll;
-      const f = DATA.films.find((x) => x.id === $("#detailBody").dataset.id);
+      const f = FILM_INDEX.get($("#detailBody").dataset.id);
       if (f) renderDetail(f);
     }
   });
@@ -998,6 +1170,32 @@ function countdown() {
   });
 }
 
+function buildIndex() {
+  FILM_INDEX = new Map();
+  for (const f of DATA.films) FILM_INDEX.set(f.id, f);
+  UPCOMING = [];
+  for (const u of DATA.upcoming || []) {
+    const up = { start: u.start, startSrc: u.startSrc, nonstop: u.nonstop };
+    const known = FILM_INDEX.get(u.id);
+    if (known) {
+      known.up = up;
+      if (!known.tmdbId && u.tmdbId) known.tmdbId = u.tmdbId;
+      UPCOMING.push(known);
+      continue;
+    }
+    u.genres = u.genres || [];
+    u.screenings = u.screenings || [];
+    for (const s of u.screenings) s._d = parseLocal(s.dt);
+    u.up = up;
+    FILM_INDEX.set(u.id, u);
+    UPCOMING.push(u);
+  }
+  // Alte Links und Vormerkungen über die TMDB-Nummer finden auch den nonstop-Film
+  for (const f of [...DATA.films, ...UPCOMING]) {
+    if (f.tmdbId && !FILM_INDEX.has(`tmdb-${f.tmdbId}`)) FILM_INDEX.set(`tmdb-${f.tmdbId}`, f);
+  }
+}
+
 async function init() {
   bind();
   tileTitle();
@@ -1023,6 +1221,7 @@ async function init() {
     for (const s of f.screenings) s._d = parseLocal(s.dt);
     f.screenings.sort((a, b) => a._d - b._d);
   }
+  buildIndex();
   $("#status").textContent = statusText();
   renderFilters();
   centerDay();

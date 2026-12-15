@@ -1,7 +1,7 @@
 // Offline-Speicher: App-Gerüst aus dem Cache, Programmdaten immer zuerst frisch aus dem Netz.
-const SHELL = "kinosieb-shell-v17";
+const SHELL = "kinosieb-shell-v18";
 const IMG = "kinosieb-img-v1";
-const SHELL_FILES = ["./", "index.html", "app.css?v=19", "stil-film.css?v=19", "stil-sessel.css?v=19", "stil-leinwand.css?v=19", "stil-popcorn.css?v=19", "app.js?v=19", "firebase-config.js?v=19", "gruppe.js?v=19", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png"];
+const SHELL_FILES = ["./", "index.html", "app.css?v=20", "stil-film.css?v=20", "stil-sessel.css?v=20", "stil-leinwand.css?v=20", "stil-popcorn.css?v=20", "app.js?v=20", "firebase-config.js?v=20", "gruppe.js?v=20", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));

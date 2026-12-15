@@ -9,11 +9,11 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="app.css?v=19">
-<link rel="stylesheet" href="stil-film.css?v=19">
-<link rel="stylesheet" href="stil-sessel.css?v=19">
-<link rel="stylesheet" href="stil-leinwand.css?v=19">
-<link rel="stylesheet" href="stil-popcorn.css?v=19">
+<link rel="stylesheet" href="app.css?v=20">
+<link rel="stylesheet" href="stil-film.css?v=20">
+<link rel="stylesheet" href="stil-sessel.css?v=20">
+<link rel="stylesheet" href="stil-leinwand.css?v=20">
+<link rel="stylesheet" href="stil-popcorn.css?v=20">
 <script>
   // Stil vor dem ersten Zeichnen setzen, damit nichts flackert
   (function () {
@@ -32,6 +32,10 @@
     <div class="brand">
       <h1>NonstopKino</h1>
       <p class="status" id="status">Programm wird geladen …</p>
+    </div>
+    <div class="viewtabs" role="tablist" aria-label="Ansicht">
+      <button type="button" role="tab" data-view="jetzt">Jetzt im Kino</button>
+      <button type="button" role="tab" data-view="demnaechst">Demnächst</button>
     </div>
     <label class="search">
       <span class="sr-only">Film suchen</span>
@@ -94,7 +98,7 @@
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<script src="firebase-config.js?v=19"></script>
-<script src="app.js?v=19" defer></script>
+<script src="firebase-config.js?v=20"></script>
+<script src="app.js?v=20" defer></script>
 </body>
 </html>
