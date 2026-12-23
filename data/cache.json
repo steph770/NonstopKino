@@ -280,7 +280,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:11:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -315,7 +315,7 @@
     "2026-12-26T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202104",
     "2027-01-03T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202103"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:26+01:00"
   },
   "a-goodnight-kiss-irena": {
@@ -423,7 +423,7 @@
     "rt": 76
    },
    "omdbAt": "2026-12-21T12:11:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -542,7 +542,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-22T20:38:01+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -584,7 +584,7 @@
     "rt": 63
    },
    "omdbAt": "2026-12-22T20:38:01+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -655,7 +655,7 @@
     "2026-12-22T20:30|URANIA CEE🧡NEMA": "https://nonstopkino.at/feed/calendar/?id=207062",
     "2026-12-26T20:00|URANIA CEE🧡NEMA": "https://nonstopkino.at/feed/calendar/?id=207059"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "PL"
@@ -759,7 +759,7 @@
    "ics": {
     "2027-02-04T19:30|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=205243"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:26+01:00"
   },
   "abschied-von-gestern": {
@@ -847,6 +847,24 @@
    "tmdbAt": "2026-11-10T20:48:53+01:00",
    "tmdbId": 678931
   },
+  "ach-diese-luecke-diese-entsetzliche-luecke": {
+   "facts": {
+    "cast": "Bruno Alexander, Senta Berger, Michael Wittenborn, Jella Haase",
+    "description": "Mit 20 wird Joachim unerwartet an der renommierten Schauspielschule in München angenommen und zieht in die Villa zu seinen Großeltern: Inge ist eine ehemalige Schauspielerin mit Diva-Allüren und Hermann ein strenger Philosophieprofessor. Während Joachim sich an der Schauspielschule ungeahnten Schwierigkeiten stellen muss, ertränkt er seine Sorgen abends gemeinsam mit den Großeltern in Rotwein. Joachim lebt alles andere als ein gewöhnliches Studentenleben und versucht seinen Platz in der Welt zu finden – ohne (noch) zu wissen, welche Rolle er darin eigentlich spielt. Die Verfilmung des autobiografischen Bestseller-Romanes von Autor und Schauspieler Joachim Meyerhoff (Endlich wird es wieder so, wie es nie war) beleuchtet selbstkritisch und humorvoll die schwierigen Anfänge seiner Schauspielkarriere.",
+    "director": "Simon Verhoeven",
+    "language": "Deutsch",
+    "runtime": 135,
+    "title": "Ach, diese Lücke, diese entsetzliche Lücke",
+    "year": 2025
+   },
+   "factsAt": "2026-12-23T11:53:36+01:00",
+   "ics": {
+    "2026-12-31T16:30|De France": "https://nonstopkino.at/feed/calendar/?id=209459",
+    "2026-12-31T18:30|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209331"
+   },
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdbAt": "2026-12-23T11:53:36+01:00"
+  },
   "adams-acht": {
    "facts": {
     "cast": "Oliver Masucci, Felix Kammerer, Svenja Jung, Leonard Kunz, Nick Romeo Reimann",
@@ -914,7 +932,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-22T20:38:01+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -1080,7 +1098,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-22T11:46:27+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "JP",
@@ -1210,7 +1228,7 @@
     "rt": 88
    },
    "omdbAt": "2026-12-22T20:38:02+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -1286,7 +1304,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:02+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -1367,18 +1385,20 @@
     "title": "Bitteres Fest (Amarga navidad)",
     "year": 2026
    },
-   "factsAt": "2026-10-31T11:42:06+01:00",
+   "factsAt": "2026-12-23T11:53:37+01:00",
    "ics": {
-    "2026-11-02T15:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=196148"
+    "2026-12-25T16:45|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209409",
+    "2026-12-27T15:45|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209408",
+    "2026-12-29T18:15|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209407"
    },
    "omdb": {
     "imdbRating": 6.3,
     "imdbVotes": 4901,
     "metascore": 69,
-    "rt": 87
+    "rt": 76
    },
-   "omdbAt": "2026-11-01T11:29:27+01:00",
-   "seenAt": "2026-11-02T22:45:38+01:00",
+   "omdbAt": "2026-12-23T11:53:38+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "ES"
@@ -1396,7 +1416,7 @@
     "trailer": "https://www.youtube.com/watch?v=B1hY8AUSD0E",
     "year": 2026
    },
-   "tmdbAt": "2026-10-31T11:15:40+01:00",
+   "tmdbAt": "2026-12-23T11:53:37+01:00",
    "tmdbId": 1088548
   },
   "american-guerrilla-in-the-philippines": {
@@ -1507,7 +1527,7 @@
     "rt": 86
    },
    "omdbAt": "2026-12-22T20:38:02+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -1550,7 +1570,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-22T20:38:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "NZ",
@@ -1627,7 +1647,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-22T20:38:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -1732,6 +1752,50 @@
    },
    "tmdbAt": "2026-10-31T11:15:48+01:00",
    "tmdbId": 43329
+  },
+  "artificial": {
+   "facts": {
+    "cast": "Andrew Garfield, Yuri Borisov, Monica Barbaro, Cooper Hoffmann",
+    "description": "Als Wissenschaftler einen KI-Durchbruch erzielen, wetteifern prominente Persönlichkeiten aus dem Silicon Valley darum, Teil ihrer Vision zu werden und gründen OpenAI. Mit zunehmender Leistungsfähigkeit der KI entbrennt ein Kampf darum, wer die Technologie kontrollieren soll, die das Schicksal der Menschheit verändern könnte.",
+    "director": "Luca Guadagnino",
+    "language": "Englisch",
+    "runtime": 140,
+    "title": "Artificial",
+    "year": 2027
+   },
+   "factsAt": "2026-12-23T11:53:38+01:00",
+   "ics": {
+    "2026-12-31T21:15|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209413"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": 94
+   },
+   "omdbAt": "2026-12-23T11:53:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "IT",
+     "GB"
+    ],
+    "genres": [
+     "Drama",
+     "Komödie"
+    ],
+    "imdbId": "tt37171180",
+    "origin": "us",
+    "originalTitle": "Artificial",
+    "overview": "",
+    "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+    "runtime": 141,
+    "trailer": "https://www.youtube.com/watch?v=kHU6xA3l_Fw",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-23T11:53:39+01:00",
+   "tmdbId": 1492198
   },
   "ash-and-crayons-%d0%b4%d1%96%d1%82%d0%b8-%d1%83-%d0%b2%d0%be%d0%b3%d0%bd%d1%96": {
    "facts": {
@@ -1843,7 +1907,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:11:56+01:00",
-   "seenAt": "2026-12-22T20:38:52+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -1974,7 +2038,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "NO"
@@ -2017,7 +2081,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-21T12:11:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "TR",
@@ -2098,7 +2162,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -2140,7 +2204,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:11:57+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "LV",
@@ -2444,7 +2508,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-21T12:11:57+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -2665,7 +2729,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-22T20:38:04+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -2819,7 +2883,7 @@
     "rt": 79
    },
    "omdbAt": "2026-12-22T20:38:04+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -3042,7 +3106,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:04+01:00",
-   "seenAt": "2026-12-22T20:38:52+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -3214,7 +3278,7 @@
     "rt": 73
    },
    "omdbAt": "2026-12-21T12:11:57+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -3306,7 +3370,7 @@
     "rt": 86
    },
    "omdbAt": "2026-12-21T12:11:58+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -3470,7 +3534,7 @@
     "2027-01-13T20:30|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=205072",
     "2027-01-19T20:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203617"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:27+01:00"
   },
   "breaking-dawn-biss-zum-ende-der-nacht-teil-1": {
@@ -3619,6 +3683,48 @@
    "tmdbAt": "2026-12-18T11:02:21+01:00",
    "tmdbId": 29963
   },
+  "bringing-up-baby-leoparden-kuesst-man-nicht": {
+   "facts": {
+    "cast": "Katharine Hepburn, Cary Grant, Charles Ruggles, Walter Catlett",
+    "description": "Der Paläontologe David Huxley wartet auf die Ankunft eines Knochens, um das Dinosaurierskelett eines Museums zu vervollständigen, als er durch eine bizarre Verkettung von Umständen Susan Vance kennenlernt. Das Duo erlebt eine Reihe turbulenter Missgeschicke, zu denen auch ein Leopard namens Baby gehört.",
+    "director": "Howard Hawks,",
+    "language": "Englisch",
+    "runtime": 102,
+    "title": "Bringing Up Baby (Leoparden küßt man nicht)",
+    "year": 1938
+   },
+   "factsAt": "2026-12-23T11:53:39+01:00",
+   "ics": {
+    "2026-12-30T18:00|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=209336"
+   },
+   "omdb": {
+    "imdbRating": 7.8,
+    "imdbVotes": 69951,
+    "metascore": 91,
+    "rt": 97
+   },
+   "omdbAt": "2026-12-23T11:53:40+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "US"
+    ],
+    "genres": [
+     "Komödie",
+     "Liebesfilm"
+    ],
+    "imdbId": "tt0029947",
+    "origin": "us",
+    "originalTitle": "Bringing Up Baby",
+    "overview": "Der verschroben vertrottelte Biologieprofessor David Huxley steht kurz vor seiner Hochzeit, als die junge Lebedame Susan Vance seinen Weg kreuzt und alle hochfliegenden Zukunftspläne im Keim erstickt. David fühlt sich nämlich verpflichtet, dem ebenso aufgeweckten wie rücksichtslosen Mädchen bei internen Familienproblemen sowie im Umgang mit einem ausgewachsenen Leoparden zur Seite zu stehen, wodurch die eigene Beziehung ebenso wie das berufliche Streben schwerwiegend in Mitleidenschaft gezogen werden.",
+    "poster": "/CzkkEZ8qhabXPxczxnjCWGTG74.jpg",
+    "runtime": 102,
+    "trailer": "https://www.youtube.com/watch?v=FvEpJp9A6VY",
+    "year": 1938
+   },
+   "tmdbAt": "2026-12-23T11:53:40+01:00",
+   "tmdbId": 900
+  },
   "broken-english-marianne-faithfull": {
    "facts": {
     "cast": "Tilda Swinton, George MacKay, Marianne Faithfull, Suki Waterhouse",
@@ -3651,7 +3757,7 @@
     "rt": 89
    },
    "omdbAt": "2026-12-22T20:38:04+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -3708,7 +3814,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:05+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -3980,7 +4086,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:06+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -4160,7 +4266,7 @@
    "ics": {
     "2026-12-23T19:45|URANIA CEE🧡NEMA": "https://nonstopkino.at/feed/calendar/?id=207057"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:27+01:00"
   },
   "cartografia-del-tropico-terco-viaje-de-iniciacion-un-bananero-en-su-laberinto": {
@@ -4219,7 +4325,7 @@
     "rt": 99
    },
    "omdbAt": "2026-12-22T20:38:07+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -4261,7 +4367,7 @@
     "rt": 96
    },
    "omdbAt": "2026-12-21T12:11:58+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -4303,7 +4409,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:11:58+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -4426,6 +4532,48 @@
    "seenAt": "2026-11-20T21:27:53+01:00",
    "tmdbAt": "2026-11-19T21:43:17+01:00"
   },
+  "charleys-tante": {
+   "facts": {
+    "cast": "Peter Alexander, Maria Sebaldt, Peter Vogel,",
+    "description": "Um seinem kleinen Bruder (Alfred Böhm) und dessen Freund Charley (Peter Vogel) aus der Patsche zu helfen, verkleidet sich ein junger Diplomat (Peter Alexander) als Frau. In der Rolle von Charleys reicher Erbtante aus Brasilien (Maria Sebaldt) soll er für ein Rendezvous die Anstandsdame zweier attraktiver Schwedinnen mimen. Als dann überraschend die echte Erbtante erscheint, gerät er in Schwierigkeiten... Der Film basiert, wie etliche Filme vor ihm, auf der Farce Charleys Tante von Brandon Thomas, die hier in die damalige Gegenwart verlegt wurde.",
+    "director": "Géza von Cziffra",
+    "language": "Deutsch",
+    "runtime": 90,
+    "title": "Charleys Tante",
+    "year": 1963
+   },
+   "factsAt": "2026-12-23T11:53:41+01:00",
+   "ics": {
+    "2026-12-31T15:00|Bellaria Kino": "https://nonstopkino.at/feed/calendar/?id=209337"
+   },
+   "omdb": {
+    "imdbRating": 4.9,
+    "imdbVotes": 312,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-23T11:53:41+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "DE",
+     "AT"
+    ],
+    "genres": [
+     "Komödie"
+    ],
+    "imdbId": "tt0056924",
+    "origin": "at",
+    "originalTitle": "Charleys Tante",
+    "overview": "Peter Alexander in einer Kult-Rolle: Der Diplomat Dr. Otto Wilder schlüpft seinem Bruder Ralf und dessen Freund Charley zuliebe in Frauenkleider. Als \"Charleys Tante\" gibt Otto bei einem romantischen Treffen der beiden mit zwei hübschen Schwedinnen die Anstandsdame. Doch da taucht die echte Erbtante auf...",
+    "poster": "/dPqLA0yWHY9DA2tqgpl2r1YQwB8.jpg",
+    "runtime": 90,
+    "trailer": "",
+    "year": 1963
+   },
+   "tmdbAt": "2026-12-23T11:53:41+01:00",
+   "tmdbId": 6005
+  },
   "charlie-und-die-schokoladenfabrik": {
    "facts": {
     "cast": "Gene Wilder, Peter Ostrum, Jack Albertson, Diana Sowle, Roy Kinnear",
@@ -4492,7 +4640,7 @@
     "rt": 83
    },
    "omdbAt": "2026-12-22T20:38:08+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -4515,6 +4663,24 @@
    },
    "tmdbAt": "2026-12-10T19:25:33+01:00",
    "tmdbId": 118
+  },
+  "checker-tobi-und-das-geheimnis-unseres-planeten": {
+   "facts": {
+    "cast": "Tobias Krell, Lars Rudolph, Ulla Lohmann",
+    "description": "Checker Tobi (Tobias Krell) beschäftigt sich gerade mit dem Thema Piraten, als er in den Wellen eine geheimnisvolle Flaschenpost findet. Darin ist ein Rätsel verborgen, dass Tobi natürlich sofort lösen möchte, doch dafür benötigt er das Geheimnis unserer Planeten. Also begibt er sich auf eine Reise, die ihn etwa an den Rand eines aktiven Vulkans, in die tasmanische Unterwasserwelt, ins ewige Eis und in die indische Metropole Mumbai führt. Schließlich bemerkt Tobi, dass er die Lösung des Rätsels die ganze Zeit direkt vor seiner Nase hatte...",
+    "director": "Martin Tischer",
+    "language": "",
+    "runtime": 84,
+    "title": "Checker Tobi und das Geheimnis unseres Planeten",
+    "year": 2018
+   },
+   "factsAt": "2026-12-23T11:53:42+01:00",
+   "ics": {
+    "2026-12-25T16:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209322",
+    "2026-12-28T13:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209321"
+   },
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdbAt": "2026-12-23T11:53:42+01:00"
   },
   "chopin-eine-sonate-in-paris": {
    "facts": {
@@ -4547,7 +4713,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:08+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "PL"
@@ -4649,7 +4815,7 @@
     "rt": 88
    },
    "omdbAt": "2026-12-22T20:38:08+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "HK"
@@ -4788,7 +4954,7 @@
     "2026-12-30T20:15|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=200148",
     "2027-01-27T20:15|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=205080"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:27+01:00"
   },
   "cloak-and-dagger": {
@@ -4856,7 +5022,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-21T12:11:58+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -4903,7 +5069,7 @@
     "rt": 98
    },
    "omdbAt": "2026-12-22T20:38:08+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -4938,7 +5104,7 @@
    "ics": {
     "2027-01-17T18:00|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=208384"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:28+01:00"
   },
   "cocl-seff-company": {
@@ -5094,7 +5260,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T11:46:29+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -5135,7 +5301,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:09+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -5228,8 +5394,37 @@
     "2027-01-07T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206747",
     "2027-01-08T15:40|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206746"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
-   "tmdbAt": "2026-12-22T11:46:29+01:00"
+   "omdb": {
+    "imdbRating": 6.9,
+    "imdbVotes": 36,
+    "metascore": 68,
+    "rt": 95
+   },
+   "omdbAt": "2026-12-23T11:53:44+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "BE",
+     "FR",
+     "NL",
+     "GB"
+    ],
+    "genres": [
+     "Drama",
+     "Liebesfilm",
+     "Kriegsfilm"
+    ],
+    "imdbId": "tt39328391",
+    "origin": "intl",
+    "originalTitle": "Les Braves",
+    "overview": "Während sich der Erste Weltkrieg immer weiter hinzieht, brennt Pierre, ein neu an der Front eingetroffener Soldat, darauf, sich zu beweisen. Hinter den Linien begegnet er Francis, der seine Kameraden mit einer Theaterrevue aufheitern will. Während die Gewalt unvermindert anhält, suchen beide Männer nach Wegen, der Brutalität des Krieges zu entkommen – und sei es nur für einen Augenblick.",
+    "poster": "/xGiQYHSBXVlMqCdhEoSBjcMUWex.jpg",
+    "runtime": 120,
+    "trailer": "https://www.youtube.com/watch?v=6E28mNqDIQU",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-23T11:53:43+01:00",
+   "tmdbId": 1437981
   },
   "coyote-vs-acme": {
    "facts": {
@@ -5400,7 +5595,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:11:59+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -5653,7 +5848,7 @@
     "rt": 0
    },
    "omdbAt": "2026-12-22T20:38:10+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -5698,7 +5893,7 @@
     "rt": 75
    },
    "omdbAt": "2026-12-22T20:38:10+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -5793,7 +5988,7 @@
     "rt": 87
    },
    "omdbAt": "2026-12-22T20:38:10+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -5932,7 +6127,7 @@
     "2026-12-27T18:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202257",
     "2027-01-01T20:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202256"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:28+01:00"
   },
   "der-bockerer": {
@@ -5956,7 +6151,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:11:59+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -6046,7 +6241,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:11:59+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -6086,7 +6281,7 @@
     "2026-12-30T15:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205977",
     "2027-01-23T14:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=205217"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:28+01:00"
   },
   "der-illusionist": {
@@ -6210,6 +6405,49 @@
    },
    "tmdbAt": "2026-11-10T12:19:58+01:00",
    "tmdbId": 18352
+  },
+  "der-magier-im-kreml": {
+   "facts": {
+    "cast": "Jude Law, Alicia Vikander, Paul Dano, Jeffrey Wright",
+    "description": "DER MAGIER IM KREML ist ein Abstieg in die dunklen Korridore der Macht, wo jedes Wort einem Plan dient und den Lauf der Welt verändern kann. Nach dem Zusammenbruch der UdSSR wird der ehemalige Künstler und Reality-TV-Produzent Vadim Baranov zum Spindoktor eines aufstrebenden KGB-Agenten, Wladimir Putin. Jahre später bricht er schließlich sein Schweigen und enthüllt die Machtmaschinerie, die er selbst mitgeschaffen hat. Ein spannendes politisches Intrigenspiel, das vor dem Hintergrund aktueller politischer Spannungen und medialer Manipulation besondere Brisanz gewinnt und dessen Auswirkungen bis in die heutige Zeit spürbar sind – DER MAGIER IM KREML lässt tief in die Strukturen der Macht blicken.",
+    "director": "Olivier Assayas",
+    "language": "Englisch",
+    "runtime": 152,
+    "title": "Der Magier im Kreml",
+    "year": 2026
+   },
+   "factsAt": "2026-12-23T11:53:44+01:00",
+   "ics": {
+    "2026-12-29T17:15|De France": "https://nonstopkino.at/feed/calendar/?id=209456"
+   },
+   "omdb": {
+    "imdbRating": 6.1,
+    "imdbVotes": 7361,
+    "metascore": 56,
+    "rt": 44
+   },
+   "omdbAt": "2026-12-23T11:53:45+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "FR",
+     "GB",
+     "US"
+    ],
+    "genres": [
+     "Drama"
+    ],
+    "imdbId": "tt32386654",
+    "origin": "intl",
+    "originalTitle": "Le Mage du Kremlin",
+    "overview": "Der junge russische Filmemacher Wadim Baranow wird zum Berater von Wladimir Putin, der im postsowjetischen Russland an die Macht kommt und sich durch die Komplexität und das Chaos der neuen Ära navigiert.",
+    "poster": "/7eHSKAGN3IHoB3y3xDgEuALfcrY.jpg",
+    "runtime": 136,
+    "trailer": "https://www.youtube.com/watch?v=9FXViPLcXb8",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-23T11:53:45+01:00",
+   "tmdbId": 1291659
   },
   "der-magische-dschungel": {
    "facts": {
@@ -6454,7 +6692,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:12+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -6492,7 +6730,7 @@
     "2026-12-22T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202116",
     "2027-01-05T20:15|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202115"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:29+01:00"
   },
   "der-tiger-von-eschnapur": {
@@ -6534,7 +6772,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-21T12:12:00+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -6618,7 +6856,7 @@
     "rt": 98
    },
    "omdbAt": "2026-12-22T20:38:12+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -6704,7 +6942,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T12:12:00+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -6835,7 +7073,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-21T12:12:00+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7061,7 +7299,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:00+01:00",
-   "seenAt": "2026-12-22T20:38:52+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -7118,7 +7356,7 @@
     "rt": 84
    },
    "omdbAt": "2026-12-22T20:38:12+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -7284,7 +7522,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-22T20:38:13+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7389,7 +7627,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:14+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "BE",
@@ -7432,7 +7670,7 @@
     "rt": 79
    },
    "omdbAt": "2026-12-22T20:38:14+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7477,7 +7715,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:14+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -7666,7 +7904,7 @@
     "rt": 83
    },
    "omdbAt": "2026-12-22T20:38:15+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -7747,7 +7985,7 @@
     "2027-01-16T14:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=205218",
     "2027-01-30T14:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=208088"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:29+01:00"
   },
   "die-wolle-der-mensch-das-schaf": {
@@ -7846,7 +8084,7 @@
     "rt": 53
    },
    "omdbAt": "2026-12-22T20:38:15+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -7943,7 +8181,7 @@
    "ics": {
     "2026-12-23T20:15|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202145"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:30+01:00"
   },
   "diu-code-sykora-%d0%b3%d1%83%d1%80-%d0%ba%d0%be%d0%b4-%d1%81%d1%96%d0%ba%d0%be%d1%80%d0%b0": {
@@ -7984,7 +8222,7 @@
     "rt": 89
    },
    "omdbAt": "2026-12-22T20:38:15+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8109,7 +8347,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:01+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "XC",
@@ -8153,7 +8391,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-22T20:38:16+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8291,7 +8529,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:16+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -8378,7 +8616,7 @@
     "rt": 99
    },
    "omdbAt": "2026-12-22T20:38:16+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8444,7 +8682,7 @@
     "rt": 55
    },
    "omdbAt": "2026-12-22T20:38:17+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -8572,7 +8810,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-22T20:38:18+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -8633,7 +8871,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:01+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "EE"
@@ -8737,7 +8975,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:18+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "IS",
@@ -8784,7 +9022,7 @@
     "rt": 78
    },
    "omdbAt": "2026-12-22T20:38:18+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -8871,7 +9109,7 @@
     "2026-12-22T18:00|Schikaneder": "https://nonstopkino.at/feed/calendar/?id=207086",
     "2026-12-23T20:00|Schikaneder": "https://nonstopkino.at/feed/calendar/?id=207082"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -8912,7 +9150,7 @@
     "rt": 69
    },
    "omdbAt": "2026-12-21T12:12:01+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -9056,7 +9294,7 @@
     "rt": 75
    },
    "omdbAt": "2026-12-21T12:12:01+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -9177,7 +9415,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T03:51:58+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -9329,7 +9567,7 @@
     "rt": 76
    },
    "omdbAt": "2026-12-22T20:38:19+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -9475,7 +9713,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T11:46:31+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -9510,7 +9748,7 @@
    "ics": {
     "2027-01-06T15:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=201871"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:30+01:00"
   },
   "everyones-child": {
@@ -9627,7 +9865,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-22T20:38:19+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -9669,7 +9907,7 @@
     "rt": 86
    },
    "omdbAt": "2026-12-21T12:12:02+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -9692,6 +9930,48 @@
    },
    "tmdbAt": "2026-12-21T22:17:45+01:00",
    "tmdbId": 4193
+  },
+  "exit-8": {
+   "facts": {
+    "cast": "Kazunari Ninomiya, Yamato Kochi, Naru Asanuma, Kotone Hanase",
+    "description": "Nachdem er auf dem Weg zur Arbeit die U-Bahn verlässt, findet sich ein junger Mann in einem merkwürdig sterilen Gang wieder, der sich wie eine Endlosschleife permanent wiederholt. Um zu entkommen, muss er den Ausgang 8 finden. Die Regeln seiner Suche sind einfach: Wenn du eine Anomalie siehst, kehre sofort um. Wenn nicht, gehe weiter. Doch selbst die kleinste Unachtsamkeit wirft ihn zurück an den Anfang. Wird er jemals sein Ziel erreichen und diesem unendlichen Korridor entkommen?",
+    "director": "Genki Kawamura",
+    "language": "Japanisch",
+    "runtime": 95,
+    "title": "Exit 8",
+    "year": 2025
+   },
+   "factsAt": "2026-12-23T11:53:45+01:00",
+   "ics": {
+    "2026-12-30T21:00|De France": "https://nonstopkino.at/feed/calendar/?id=209449"
+   },
+   "omdb": {
+    "imdbRating": 6.5,
+    "imdbVotes": 35960,
+    "metascore": 71,
+    "rt": 92
+   },
+   "omdbAt": "2026-12-23T11:53:46+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "JP"
+    ],
+    "genres": [
+     "Horror",
+     "Mystery"
+    ],
+    "imdbId": "tt35222590",
+    "origin": "intl",
+    "originalTitle": "８番出口",
+    "overview": "Ein Mann ist in einem seltsam sterilen U-Bahn-Gang gefangen, der sich in einer scheinbar endlosen Schleife ständig wiederholt. Um zu entkommen, muss er den „Exit 8“ finden. Die Regeln sind einfach: Entdeckst du eine Veränderung, kehr sofort um. Entdeckst du keine, geh weiter. Wenn du auch nur einen einzigen Hinweis übersiehst, musst du zurück zum Anfang. Wird er je den „Exit 8“ finden und diesem albtraumhaften Labyrinth entkommen?  EXIT 8 fängt den unheimlichen Sog des BACKROOMS-Phänomens ein und macht aus einem scheinbar gewöhnlichen U-Bahn-Gang einen Ort ohne Entkommen. Was als kleines Indie-Game im Netz viral ging und sich zum Sensations-Hit mit Millionen Downloads entwickelte, hat Regisseur Genki Kawamura in einen unheimlichen Kino-Trip verwandelt, der von der ersten Minute an in seinen hypnotischen Bann zieht.",
+    "poster": "/1MQlTLck75wCDi7bKFEJpqJkjwl.jpg",
+    "runtime": 95,
+    "trailer": "https://www.youtube.com/watch?v=q5GBSTza77w",
+    "year": 2025
+   },
+   "tmdbAt": "2026-12-23T11:53:46+01:00",
+   "tmdbId": 1408208
   },
   "explanation-for-everything": {
    "facts": {
@@ -9759,7 +10039,7 @@
     "rt": 79
    },
    "omdbAt": "2026-12-21T12:12:02+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -9805,7 +10085,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-21T12:12:02+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -9827,6 +10107,53 @@
    },
    "tmdbAt": "2026-12-21T22:17:47+01:00",
    "tmdbId": 275
+  },
+  "father-mother-sister-brother": {
+   "facts": {
+    "cast": "Tom Waits, Adam Driver, Mayim Bialik, Charlotte Rampling, Cate Blanchett, Vicky Krieps u.a.",
+    "description": "FATHER MOTHER SISTER BROTHER ist ein Spielfilm, der jedoch sorgfältig in Form eines Triptychons aufgebaut ist. Alle drei Geschichten befassen sich mit den Beziehungen zwischen erwachsenen Kindern, ihren teils distanzierten Eltern (oder einem Elternteil) und miteinander. Jedes der drei Kapitel spielt in der Gegenwart – und jeweils in einem anderen Land. „Father“ spielt im Nordosten der USA, „Mother“ in Dublin, Irland, und „Sister Brother“ in Paris, Frankreich. Der Film ist eine Reihe von Charakterstudien: leise, beobachtend und urteilsfrei – eine Komödie, durchzogen von Fäden der Melancholie. Director’s Statement: FATHER MOTHER SISTER BROTHER is a kind of anti-action film, its subtle and quiet style carefully constructed to allow small details to accumulate — almost like flowers being carefully placed in three delicate arrangements.",
+    "director": "Jim Jarmusch",
+    "language": "Englisch, Französisch",
+    "runtime": 110,
+    "title": "Father Mother Sister Brother",
+    "year": 2025
+   },
+   "factsAt": "2026-12-23T11:53:46+01:00",
+   "ics": {
+    "2026-12-27T16:00|De France": "https://nonstopkino.at/feed/calendar/?id=209448",
+    "2026-12-31T19:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209299"
+   },
+   "omdb": {
+    "imdbRating": 6.5,
+    "imdbVotes": 15724,
+    "metascore": 76,
+    "rt": 81
+   },
+   "omdbAt": "2026-12-23T11:53:47+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "FR",
+     "IE",
+     "IT",
+     "DE",
+     "GB"
+    ],
+    "genres": [
+     "Drama"
+    ],
+    "imdbId": "tt31189315",
+    "origin": "us",
+    "originalTitle": "Father Mother Sister Brother",
+    "overview": "Drei Geschichten kreisen um die Beziehungen erwachsener Kinder zu ihren teils distanzierten Eltern und untereinander. Jedes der drei Kapitel spielt in der Gegenwart, jedes in einem anderen Land: FATHER ist im Nordosten der USA angesiedelt, MOTHER in Dublin und SISTER BROTHER in Paris.",
+    "poster": "/8xxzEL5bYhuCAqH6lWl7RPFzl3m.jpg",
+    "runtime": 110,
+    "trailer": "https://www.youtube.com/watch?v=eCzlo6A_SZ8",
+    "year": 2025
+   },
+   "tmdbAt": "2026-12-23T11:53:47+01:00",
+   "tmdbId": 1159206
   },
   "feherlofia-sohn-der-weissen-stute": {
    "facts": {
@@ -10016,7 +10343,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-22T20:38:20+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "RO",
@@ -10115,7 +10442,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-22T20:38:20+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -10207,7 +10534,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T11:46:33+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "CA"
@@ -10429,7 +10756,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:20+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -10539,7 +10866,7 @@
     "rt": 70
    },
    "omdbAt": "2026-12-22T20:38:21+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -10628,7 +10955,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:17:48+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -10822,9 +11149,9 @@
     "title": "Glennkill: Ein Schafskrimi",
     "year": 2026
    },
-   "factsAt": "2026-11-28T21:12:45+01:00",
+   "factsAt": "2026-12-23T11:53:48+01:00",
    "ics": {
-    "2026-12-09T15:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=167621"
+    "2026-12-31T18:45|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209295"
    },
    "omdb": {
     "imdbRating": 7.4,
@@ -10832,8 +11159,8 @@
     "metascore": 72,
     "rt": 95
    },
-   "omdbAt": "2026-12-08T15:35:23+01:00",
-   "seenAt": "2026-12-09T17:55:02+01:00",
+   "omdbAt": "2026-12-23T11:53:49+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -10853,7 +11180,7 @@
     "trailer": "https://www.youtube.com/watch?v=isxd1p7VsMQ",
     "year": 2026
    },
-   "tmdbAt": "2026-11-28T12:55:27+01:00",
+   "tmdbAt": "2026-12-23T11:53:48+01:00",
    "tmdbId": 1301421
   },
   "go-1999": {
@@ -10877,7 +11204,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-22T11:46:34+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -11005,7 +11332,7 @@
     "rt": 87
    },
    "omdbAt": "2026-12-22T20:38:21+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -11350,7 +11677,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-21T12:12:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "HK"
@@ -11491,7 +11818,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -11773,7 +12100,7 @@
     "2026-12-17T17:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=205864",
     "2026-12-17T17:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=205713"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:30+01:00"
   },
   "hitlerjunge-quex": {
@@ -11927,7 +12254,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T12:12:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -12011,7 +12338,7 @@
     "rt": 46
    },
    "omdbAt": "2026-12-22T20:38:22+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AU",
@@ -12056,7 +12383,7 @@
     "rt": 66
    },
    "omdbAt": "2026-12-21T12:12:03+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -12157,7 +12484,7 @@
     "rt": 96
    },
    "omdbAt": "2026-12-22T20:38:22+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -12200,7 +12527,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:23+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -12347,7 +12674,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-21T12:12:04+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -12721,7 +13048,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:04+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -12867,7 +13194,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:04+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AU",
@@ -12970,7 +13297,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-22T20:38:24+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -13013,7 +13340,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-21T12:12:04+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -13057,7 +13384,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-21T12:12:05+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -13101,7 +13428,7 @@
     "rt": 96
    },
    "omdbAt": "2026-12-22T20:38:24+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -13122,6 +13449,63 @@
    },
    "tmdbAt": "2026-12-12T19:24:57+01:00",
    "tmdbId": 1061798
+  },
+  "jimpa": {
+   "facts": {
+    "cast": "John Lithgow, Olivia Colman, Audrey Mason-Hyde, Daniel Henshall",
+    "description": "Opa Jim (John Lithgow) war als er jung war zu politisch und zu kontrovers für ein konservatives Familienleben in Adelaide, Australien. Er zog in die Welt hinaus und verließ seine Tochter Hannah (Olivia Colman), als sie ein Kind war. Nun wagt Hannah mit ihrem Mann und ihrem nicht-binären Teenager Frances (Audrey Mason-Hyde) einen Schritt auf ihn zu. Für Frances ist Jim kein gewöhnlicher Grandpa, sondern der liebevoll „Jimpa“. Begeistert will Frances ein Jahr bei dem Professor und queeren Aktivisten in Amsterdam bleiben. Für Hannah reißt das alte Wunden auf. Eine ungewöhnliche und wunderschöne Familiengeschichte.",
+    "director": "Sophie Hyde",
+    "language": "Englisch",
+    "runtime": 113,
+    "title": "Jimpa",
+    "year": 2025
+   },
+   "factsAt": "2026-12-23T11:53:49+01:00",
+   "ics": {
+    "2026-12-31T19:00|De France": "https://nonstopkino.at/feed/calendar/?id=209445",
+    "2027-01-07T15:45|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206749",
+    "2027-01-08T18:05|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206745",
+    "2027-01-09T15:45|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206743",
+    "2027-01-10T10:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203640",
+    "2027-01-10T10:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203601",
+    "2027-01-10T20:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206738",
+    "2027-01-11T18:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206736",
+    "2027-01-12T15:45|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206734",
+    "2027-01-13T17:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203611",
+    "2027-01-13T20:15|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206729",
+    "2027-01-14T15:45|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206728",
+    "2027-01-30T11:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=205206"
+   },
+   "omdb": {
+    "imdbRating": 5.8,
+    "imdbVotes": 1232,
+    "metascore": 47,
+    "rt": 51
+   },
+   "omdbAt": "2026-12-23T11:53:50+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "AU",
+     "NL",
+     "US",
+     "FI",
+     "BE"
+    ],
+    "genres": [
+     "Drama"
+    ],
+    "imdbId": "tt23745668",
+    "origin": "intl",
+    "originalTitle": "Jimpa",
+    "overview": "Hannah reist mit ihrem Mann und dem gemeinsamen Teenager Frances von Adelaide nach Amsterdam, um ihren Vater zu besuchen. Jimpa, wie dieser liebevoll genannt wird, ist ein renommierter Professor, Aktivist und eine schillernde Größe in der queeren Community. Frances vergöttert den Großvater und verkündet überraschend, ein Jahr bei ihm wohnen zu wollen. Ein Wunsch, der alte Wunden aufreißt und Hannah dazu zwingt, sich ihrer Vergangenheit zu stellen: Hat sie Jimpa wirklich vergeben, dass er sie als Kind verließ, um seinen Traum leben zu können?  Regisseurin Sophie Hyde (MEINE STUNDEN MIT LEO) erzählt in JIMPA eine ebenso kluge wie warmherzige Familiengeschichte über Identität, Akzeptanz und die Herausforderungen unterschiedlicher Lebensentwürfe. Dabei kann sie sich voll auf ihr herausragendes Ensemble verlassen, angeführt von John Lithgow in der Titelrolle und der wundervollen Olivia Colman.",
+    "poster": "/7OGKr5zVzSrHf3c2hlyOyUJP9ME.jpg",
+    "runtime": 113,
+    "trailer": "https://www.youtube.com/watch?v=5q2AGHZR1jc",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-23T11:53:49+01:00",
+   "tmdbId": 1286491
   },
   "jugofilm": {
    "facts": {
@@ -13186,7 +13570,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-21T12:12:05+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -13292,7 +13676,7 @@
     "rt": 55
    },
    "omdbAt": "2026-12-21T22:17:55+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -13536,7 +13920,7 @@
    "ics": {
     "2027-02-14T11:00|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=206811"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:31+01:00"
   },
   "kino-fuer-die-kleinsten-das-kann-ich-schon-allein": {
@@ -13587,7 +13971,7 @@
    "ics": {
     "2027-01-24T11:00|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=208394"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:31+01:00"
   },
   "kino-fuer-die-kleinsten-oh-was-hast-du-denn-entdeckt": {
@@ -13621,7 +14005,7 @@
    "ics": {
     "2027-02-07T11:00|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=208398"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:31+01:00"
   },
   "kino-fuer-die-kleinsten-sonne-mond-und-sterne": {
@@ -13689,7 +14073,7 @@
    "ics": {
     "2026-12-27T11:00|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=179464"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:32+01:00"
   },
   "kiss-me-deadly": {
@@ -13756,7 +14140,7 @@
     "rt": 67
    },
    "omdbAt": "2026-12-21T12:12:05+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -13777,6 +14161,136 @@
    },
    "tmdbAt": "2026-12-21T22:17:59+01:00",
    "tmdbId": 631842
+  },
+  "kochschule-schwarz": {
+   "facts": {
+    "cast": "Florian David Fitz, Hannah Herzsprung, Sunnyi Melles, Petra Berndt, Andreas Giebel u.a.",
+    "description": "Eine scharfsinnige Komödie und eine wahre Geschichte! 1938 spitzt sich die Lage der jüdischen Bevölkerung immer weiter zu. Nach den Zerstörungen in der Pogromnacht wittert der windige Edgar (Florian David Fitz) ein lukratives Geschäft. Der charismatische Lebenskünstler gründet eine Kochschule für Jüdinnen und Juden, mit dem Anreiz, ihnen die Ausreise zu ermöglichen. Schnell gewinnt er das Vertrauen der Münchner Nazi-Gauleitung. Währenddessen bangt die frisch vermählte Gattin des Gauleiters (Sunnyi Melles) um ihre Ehe, da sie ihrem Ehemann verschwiegen hat, dass sie nicht kochen kann. Als die Nicht-Köchin die Münchner Nazi-Prominenz und auch Hitler bewirten soll, verbündet sie sich ausgerechnet mit ihrem früheren Liebhaber Edgar von der Kochschule. Das Vorhaben läuft immer mehr aus dem Ruder, und für die KochschülerInnen geht es bald um Leben und Tod. Nur die kluge Mathematikerin Antonia (Hannah Herzsprung) bewahrt die Nerven. Diese Kochschule gab es 1938 in München tatsächlich, und sie verhalf Hunderten zur Flucht. Regisseur Dani Levy (Alles auf Zucker!, Mein Führer) zeigt mit viel Witz jüdische Identität und deutsche Zeitgeschichte. Er macht aus der realen Vorlage eine schwarzhumorige Komödie mit Haltung und Gefühl.",
+    "director": "Dani Levy",
+    "language": "Deutsch",
+    "runtime": 105,
+    "title": "Kochschule Schwarz",
+    "year": 2026
+   },
+   "factsAt": "2026-12-23T11:53:50+01:00",
+   "ics": {
+    "2026-12-25T17:45|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209287",
+    "2026-12-25T17:45|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209551",
+    "2026-12-25T18:15|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=209075",
+    "2026-12-25T19:30|De France": "https://nonstopkino.at/feed/calendar/?id=209444",
+    "2026-12-25T19:45|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=208980",
+    "2026-12-25T20:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=207006",
+    "2026-12-25T20:00|Leokino": "https://nonstopkino.at/feed/calendar/?id=208807",
+    "2026-12-25T20:00|Stadtkino Villach": "https://nonstopkino.at/feed/calendar/?id=209024",
+    "2026-12-25T20:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=207182",
+    "2026-12-25T20:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208872",
+    "2026-12-25T20:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=209183",
+    "2026-12-26T13:30|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209286",
+    "2026-12-26T17:15|Stadtkino Villach": "https://nonstopkino.at/feed/calendar/?id=209023",
+    "2026-12-26T18:00|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=208979",
+    "2026-12-26T18:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209540",
+    "2026-12-26T18:15|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=209074",
+    "2026-12-26T18:30|De France": "https://nonstopkino.at/feed/calendar/?id=209443",
+    "2026-12-26T20:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=207005",
+    "2026-12-26T20:00|Leokino": "https://nonstopkino.at/feed/calendar/?id=208801",
+    "2026-12-26T20:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209285",
+    "2026-12-26T20:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=207181",
+    "2026-12-26T20:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=209185",
+    "2026-12-26T20:30|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208864",
+    "2026-12-27T10:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203646",
+    "2026-12-27T10:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203470",
+    "2026-12-27T11:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208862",
+    "2026-12-27T11:15|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209536",
+    "2026-12-27T12:15|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209382",
+    "2026-12-27T13:45|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209284",
+    "2026-12-27T17:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=207004",
+    "2026-12-27T17:30|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=208978",
+    "2026-12-27T17:45|De France": "https://nonstopkino.at/feed/calendar/?id=209442",
+    "2026-12-27T17:45|Stadtkino Villach": "https://nonstopkino.at/feed/calendar/?id=209022",
+    "2026-12-27T18:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=207180",
+    "2026-12-27T18:00|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209527",
+    "2026-12-27T18:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208854",
+    "2026-12-27T20:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209283",
+    "2026-12-27T20:05|Leokino": "https://nonstopkino.at/feed/calendar/?id=208792",
+    "2026-12-27T20:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=209180",
+    "2026-12-27T20:30|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=209073",
+    "2026-12-28T17:45|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209282",
+    "2026-12-28T18:15|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=209072",
+    "2026-12-28T18:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208847",
+    "2026-12-28T18:15|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209517",
+    "2026-12-28T19:45|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=208977",
+    "2026-12-28T19:45|Stadtkino Villach": "https://nonstopkino.at/feed/calendar/?id=209021",
+    "2026-12-28T20:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=208901",
+    "2026-12-28T20:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=208758",
+    "2026-12-28T20:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=209182",
+    "2026-12-28T20:25|Leokino": "https://nonstopkino.at/feed/calendar/?id=208786",
+    "2026-12-28T20:30|De France": "https://nonstopkino.at/feed/calendar/?id=209441",
+    "2026-12-29T16:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209281",
+    "2026-12-29T17:15|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=208976",
+    "2026-12-29T17:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=208900",
+    "2026-12-29T18:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=208757",
+    "2026-12-29T18:15|De France": "https://nonstopkino.at/feed/calendar/?id=209440",
+    "2026-12-29T18:15|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209507",
+    "2026-12-29T18:20|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=209071",
+    "2026-12-29T20:00|Stadtkino Villach": "https://nonstopkino.at/feed/calendar/?id=209020",
+    "2026-12-29T20:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209280",
+    "2026-12-29T20:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208837",
+    "2026-12-29T20:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=209181",
+    "2026-12-29T20:25|Leokino": "https://nonstopkino.at/feed/calendar/?id=208780",
+    "2026-12-30T16:45|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209279",
+    "2026-12-30T18:15|De France": "https://nonstopkino.at/feed/calendar/?id=209439",
+    "2026-12-30T18:15|KIZ Royalkino": "https://nonstopkino.at/feed/calendar/?id=209070",
+    "2026-12-30T18:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208830",
+    "2026-12-30T18:15|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209498",
+    "2026-12-30T19:45|Stadtkino Villach": "https://nonstopkino.at/feed/calendar/?id=209019",
+    "2026-12-30T20:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=208899",
+    "2026-12-30T20:00|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=208975",
+    "2026-12-30T20:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209278",
+    "2026-12-30T20:15|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=208715",
+    "2026-12-30T20:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=209184",
+    "2026-12-30T20:25|Leokino": "https://nonstopkino.at/feed/calendar/?id=208775",
+    "2026-12-31T17:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209277",
+    "2026-12-31T17:15|De France": "https://nonstopkino.at/feed/calendar/?id=209438",
+    "2026-12-31T17:15|Moviemento": "https://nonstopkino.at/feed/calendar/?id=209489",
+    "2026-12-31T17:30|Geidorf Kunstkino": "https://nonstopkino.at/feed/calendar/?id=208974",
+    "2026-12-31T17:45|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=201797",
+    "2026-12-31T18:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=201806",
+    "2026-12-31T19:15|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208824",
+    "2026-12-31T21:45|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209381",
+    "2027-01-03T10:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203469",
+    "2027-01-06T10:30|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203643",
+    "2027-01-17T12:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203468",
+    "2027-01-20T09:30|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203696",
+    "2027-01-25T16:00|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203775",
+    "2027-01-25T16:01|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=204514"
+   },
+   "omdb": {
+    "imdbRating": null,
+    "imdbVotes": null,
+    "metascore": null,
+    "rt": null
+   },
+   "omdbAt": "2026-12-23T11:53:51+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "DE",
+     "AT"
+    ],
+    "genres": [
+     "Drama"
+    ],
+    "imdbId": "tt39119853",
+    "origin": "at",
+    "originalTitle": "Kochschule Schwarz",
+    "overview": "Drama über einen arischen Anwalt und einen jüdischen Koch, die kurz vor dem Ausbruch des Zweiten Weltkriegs eine Kochschule für Juden in München gegründet haben",
+    "poster": "/xyFfRXhrl8zP7j22OMWKwakuoXI.jpg",
+    "runtime": 105,
+    "trailer": "https://www.youtube.com/watch?v=MMK9xocmri8",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-23T11:53:51+01:00",
+   "tmdbId": 1470039
   },
   "koerhinta-merry-go-round": {
    "facts": {
@@ -13954,7 +14468,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:06+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -14196,7 +14710,7 @@
     "rt": 86
    },
    "omdbAt": "2026-12-22T20:38:25+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "ES",
@@ -14306,7 +14820,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-22T20:38:25+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -14367,7 +14881,7 @@
     "rt": 62
    },
    "omdbAt": "2026-12-22T20:38:25+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "BR",
@@ -14426,7 +14940,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:06+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -14469,7 +14983,7 @@
     "rt": 63
    },
    "omdbAt": "2026-12-21T12:12:06+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -14556,7 +15070,7 @@
     "rt": 25
    },
    "omdbAt": "2026-12-21T12:12:06+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -14599,7 +15113,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:07+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "PL"
@@ -14823,8 +15337,8 @@
     "2026-12-29T17:00|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=208840",
     "2026-12-30T15:45|Filmstudio Villach": "https://nonstopkino.at/feed/calendar/?id=201915"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
-   "tmdbAt": "2026-12-22T11:46:36+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdbAt": "2026-12-23T11:53:51+01:00"
   },
   "leica-ein-jahrhundert-in-bildern": {
    "facts": {
@@ -14878,7 +15392,7 @@
     "2027-01-10T12:45|Cinema Paradiso Baden": "https://nonstopkino.at/feed/calendar/?id=203635",
     "2027-01-10T13:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203598"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -14921,7 +15435,7 @@
     "rt": 96
    },
    "omdbAt": "2026-12-22T20:38:26+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AU"
@@ -15056,7 +15570,7 @@
     "2027-01-11T16:01|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=204516",
     "2027-01-17T13:00|Cinema Paradiso St. Pölten": "https://nonstopkino.at/feed/calendar/?id=203454"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:32+01:00"
   },
   "lieblingsmenschen-die-aussergewoehnliche-freundschaft-von-agnes-amir": {
@@ -15177,7 +15691,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-21T12:12:07+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -15279,7 +15793,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:26+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -15521,7 +16035,7 @@
     "rt": 65
    },
    "omdbAt": "2026-12-22T20:38:27+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -15558,7 +16072,7 @@
    "ics": {
     "2027-01-05T22:30|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=208391"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:32+01:00"
   },
   "low-expectations": {
@@ -15583,7 +16097,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:28+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "NO",
@@ -15671,7 +16185,7 @@
     "rt": 56
    },
    "omdbAt": "2026-12-22T20:38:28+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -15808,7 +16322,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-22T20:38:29+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -15856,7 +16370,7 @@
     "rt": 58
    },
    "omdbAt": "2026-12-21T12:12:07+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -15901,7 +16415,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-22T20:38:31+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -15945,7 +16459,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-21T12:12:07+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -16153,7 +16667,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-22T20:38:31+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -16219,7 +16733,7 @@
     "rt": 38
    },
    "omdbAt": "2026-12-22T20:38:32+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -16401,7 +16915,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:08+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "SI",
@@ -16593,7 +17107,7 @@
     "2026-12-17T20:20|Programmkino Wels": "https://nonstopkino.at/feed/calendar/?id=205356",
     "2026-12-29T19:45|URANIA CEE🧡NEMA": "https://nonstopkino.at/feed/calendar/?id=204349"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:33+01:00"
   },
   "mira": {
@@ -16700,7 +17214,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:32+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "NO"
@@ -16744,7 +17258,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:33+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -16913,7 +17427,7 @@
     "rt": 90
    },
    "omdbAt": "2026-12-22T20:38:33+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -16943,16 +17457,9 @@
     "title": "MONSTER MIA",
     "year": 2026
    },
-   "factsAt": "2026-11-14T19:13:11+01:00",
+   "factsAt": "2026-12-23T11:53:52+01:00",
    "ics": {
-    "2026-11-14T14:00|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=200047",
-    "2026-11-14T14:45|Kino Freistadt": "https://nonstopkino.at/feed/calendar/?id=198843",
-    "2026-11-14T16:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=198724",
-    "2026-11-15T15:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=198722",
-    "2026-11-15T16:00|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=200046",
-    "2026-11-16T16:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=200045",
-    "2026-11-19T16:15|Schubert Kino": "https://nonstopkino.at/feed/calendar/?id=200044",
-    "2026-11-22T15:30|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=199154"
+    "2026-12-26T15:00|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209256"
    },
    "omdb": {
     "imdbRating": null,
@@ -16960,8 +17467,8 @@
     "metascore": null,
     "rt": null
    },
-   "omdbAt": "2026-11-21T20:23:21+01:00",
-   "seenAt": "2026-11-22T20:46:01+01:00",
+   "omdbAt": "2026-12-23T11:53:53+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT",
@@ -16982,7 +17489,7 @@
     "trailer": "https://www.youtube.com/watch?v=RB10MT41GY0",
     "year": 2026
    },
-   "tmdbAt": "2026-11-14T11:35:11+01:00",
+   "tmdbAt": "2026-12-23T11:53:52+01:00",
    "tmdbId": 1572116
   },
   "moonfleet": {
@@ -17055,7 +17562,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:33+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "SE",
@@ -17378,7 +17885,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:33+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -17419,7 +17926,7 @@
     "rt": 72
    },
    "omdbAt": "2026-12-21T12:12:08+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -17485,7 +17992,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-22T20:38:34+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -17528,7 +18035,7 @@
     "rt": 80
    },
    "omdbAt": "2026-12-22T20:38:34+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -17890,7 +18397,7 @@
     "rt": 64
    },
    "omdbAt": "2026-12-22T20:38:34+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -18040,7 +18547,7 @@
     "2026-12-21T18:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=206009",
     "2026-12-25T17:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205989"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -18072,7 +18579,7 @@
    "ics": {
     "2027-02-09T20:00|Stadtkino Wien": "https://nonstopkino.at/feed/calendar/?id=201752"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:33+01:00"
   },
   "nome": {
@@ -18238,7 +18745,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-22T20:38:36+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -18385,7 +18892,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:36+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -18429,7 +18936,7 @@
     "rt": 50
    },
    "omdbAt": "2026-12-21T12:12:09+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -18491,7 +18998,7 @@
     "rt": 69
    },
    "omdbAt": "2026-12-21T12:12:09+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -18826,6 +19333,55 @@
    "tmdbAt": "2026-11-14T11:35:15+01:00",
    "tmdbId": 1417
   },
+  "paper-tiger": {
+   "facts": {
+    "cast": "Adam Driver, Scarlett Johansson, Miles Teller",
+    "description": "In James Grays tiefgründigem und packendem Drama verstricken sich zwei Brüder in ein Komplott, das sich als zu schön zum Wahrsein herausstellt. Während sie versuchen, sich in der gefährlichen Welt der russischen Mafia zurechtzufinden, beginnen die familiären Bindungen zu bröckeln – mit lebensverändernden Folgen.",
+    "director": "James Gray",
+    "language": "Englisch",
+    "runtime": 115,
+    "title": "Paper Tiger",
+    "year": 2026
+   },
+   "factsAt": "2026-12-23T11:53:53+01:00",
+   "ics": {
+    "2026-12-31T19:00|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209362"
+   },
+   "omdb": {
+    "imdbRating": 7.0,
+    "imdbVotes": 556,
+    "metascore": 79,
+    "rt": 87
+   },
+   "omdbAt": "2026-12-23T11:53:54+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "BR",
+     "IT",
+     "FR",
+     "CY",
+     "GB",
+     "QA"
+    ],
+    "genres": [
+     "Krimi",
+     "Drama",
+     "Thriller"
+    ],
+    "imdbId": "tt34385689",
+    "origin": "us",
+    "originalTitle": "Paper Tiger",
+    "overview": "Im New York des Jahres 1986 versuchen zwei Brüder, Gary und Irwin Pearl, im Stadtteil Queens das große Geschäft zu machen. Der Plan zieht sie jedoch tief in die Kreise der aufstrebenden russischen Mafia hinein. Eine vermeintlich harmlose Gelegenheit eskaliert und bedroht das Leben ihrer Vorstadtfamilie sowie ihren Zusammenhalt als Brüder.",
+    "poster": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+    "runtime": 115,
+    "trailer": "https://www.youtube.com/watch?v=dUxQ3ltEEwU",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-23T11:53:54+01:00",
+   "tmdbId": 1381273
+  },
   "pardon-us": {
    "facts": {
     "cast": "STAN LAUREL, OLIVER HARDY, JUNE MARLOWE, WILFRED LUCAS, JAMES FINLAYSON, WALTER LONG, TINY SANDFORD,",
@@ -18847,7 +19403,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:09+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -18988,7 +19544,7 @@
    "ics": {
     "2026-12-31T16:00|Breitenseer Lichtspiele": "https://nonstopkino.at/feed/calendar/?id=205974"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -19027,7 +19583,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:37+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -19101,7 +19657,7 @@
     "rt": 99
    },
    "omdbAt": "2026-12-21T12:12:09+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -19147,7 +19703,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:10+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "SE",
@@ -19190,7 +19746,7 @@
     "rt": 33
    },
    "omdbAt": "2026-12-22T20:38:37+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "SE",
@@ -19526,7 +20082,7 @@
     "rt": 87
    },
    "omdbAt": "2026-12-22T11:46:37+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -19570,7 +20126,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-21T12:12:10+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "JP"
@@ -19785,7 +20341,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-21T12:12:10+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -20047,7 +20603,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-21T12:12:10+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -20081,7 +20637,7 @@
    "ics": {
     "2027-01-19T19:30|Admiral Kino": "https://nonstopkino.at/feed/calendar/?id=206327"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:34+01:00"
   },
   "romeria": {
@@ -20153,7 +20709,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:38+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "SE",
@@ -20197,8 +20753,8 @@
     "metascore": 88,
     "rt": 95
    },
-   "omdbAt": "2026-12-19T13:45:49+01:00",
-   "seenAt": "2026-12-20T20:34:51+01:00",
+   "omdbAt": "2026-12-23T11:53:54+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE",
@@ -20308,7 +20864,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-21T12:12:11+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -20561,7 +21117,7 @@
     "rt": 78
    },
    "omdbAt": "2026-12-22T20:38:38+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -20597,7 +21153,7 @@
    "ics": {
     "2026-12-26T20:45|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202193"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:34+01:00"
   },
   "shaun-das-schaf-der-film": {
@@ -20672,7 +21228,7 @@
     "rt": 99
    },
    "omdbAt": "2026-12-22T20:38:38+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -20754,7 +21310,7 @@
     "rt": 76
    },
    "omdbAt": "2026-12-21T12:12:11+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -20790,7 +21346,7 @@
    "ics": {
     "2026-12-28T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202308"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:34+01:00"
   },
   "silent-shorts-ii": {
@@ -20807,7 +21363,7 @@
    "ics": {
     "2026-12-30T18:45|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202243"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:34+01:00"
   },
   "skiff": {
@@ -20958,7 +21514,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T12:12:11+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -21089,7 +21645,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T12:12:12+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -21140,7 +21696,7 @@
    "ics": {
     "2027-01-04T19:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202132"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:35+01:00"
   },
   "spanien": {
@@ -21471,7 +22027,7 @@
     "2027-01-22T16:00|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206701",
     "2027-01-22T18:10|Volkskino": "https://nonstopkino.at/feed/calendar/?id=206700"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -21529,7 +22085,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-22T20:38:39+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -21817,7 +22373,7 @@
     "rt": 89
    },
    "omdbAt": "2026-12-22T20:38:39+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AU"
@@ -22015,6 +22571,51 @@
    "tmdbAt": "2026-11-20T12:48:47+01:00",
    "tmdbId": 86431
   },
+  "tangles": {
+   "facts": {
+    "cast": "Seth Rogen, Bryan Cranston, Sarah Silverman",
+    "description": "Eine fortschreitende Alzheimer-Erkrankung verändert die Persönlichkeit einer Mutter, die einst als lebendig galt. Sarah, in den 1990er-Jahren in San Francisco als Aktivistin und Künstlerin unterwegs, kehrt in ihre konservative Heimatstadt zurück, aus der sie sich erst vor Kurzem gelöst hatte. Dort begegnet sie ihrer eigenwilligen Familie und einem Umfeld, das ihr längst fremd geworden ist. Zunächst glaubt sie, die Situation ordnen und die Pflege organisieren zu können, doch die Krankheit untergräbt nach und nach jede Gewissheit und löst vertraute Strukturen auf. Je stärker die Diagnose in den Alltag eingreift, desto deutlicher wird, dass eine Anpassung ihrer Haltung notwendig wird, um der Rolle als Tochter und den familiären Anforderungen gerecht zu werden.",
+    "director": "Leah Nelson",
+    "language": "Englisch",
+    "runtime": 102,
+    "title": "Tangles",
+    "year": 2027
+   },
+   "factsAt": "2026-12-23T11:53:55+01:00",
+   "ics": {
+    "2027-02-08T20:30|Filmhaus": "https://nonstopkino.at/feed/calendar/?id=209463"
+   },
+   "omdb": {
+    "imdbRating": 7.6,
+    "imdbVotes": 99,
+    "metascore": null,
+    "rt": 95
+   },
+   "omdbAt": "2026-12-23T11:53:55+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "CA",
+     "US"
+    ],
+    "genres": [
+     "Animation",
+     "Drama",
+     "Komödie",
+     "Historie"
+    ],
+    "imdbId": "tt22183852",
+    "origin": "us",
+    "originalTitle": "Tangles",
+    "overview": "",
+    "poster": "/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+    "runtime": 102,
+    "trailer": "https://www.youtube.com/watch?v=mdGrH_f4wJw",
+    "year": 2026
+   },
+   "tmdbAt": "2026-12-23T11:53:55+01:00",
+   "tmdbId": 1316999
+  },
   "taxi-zum-klo": {
    "facts": {
     "cast": "Frank Ripploh, Bernd Broaderup, Gitta Lederer, Hans Gerd Mertens",
@@ -22085,19 +22686,18 @@
     "title": "Teenage Sex and Death at Camp Miasma",
     "year": 2026
    },
-   "factsAt": "2026-11-14T19:13:39+01:00",
+   "factsAt": "2026-12-23T11:53:56+01:00",
    "ics": {
-    "2026-11-14T21:45|Schikaneder": "https://nonstopkino.at/feed/calendar/?id=199131",
-    "2026-11-16T17:30|Schikaneder": "https://nonstopkino.at/feed/calendar/?id=199129"
+    "2026-12-31T21:30|De France": "https://nonstopkino.at/feed/calendar/?id=209422"
    },
    "omdb": {
     "imdbRating": 7.1,
     "imdbVotes": 10079,
     "metascore": 89,
-    "rt": null
+    "rt": 93
    },
-   "omdbAt": "2026-11-25T14:04:41+01:00",
-   "seenAt": "2026-11-25T14:04:54+01:00",
+   "omdbAt": "2026-12-23T11:53:57+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -22117,7 +22717,7 @@
     "trailer": "https://www.youtube.com/watch?v=1kDVF_bkDtY",
     "year": 2026
    },
-   "tmdbAt": "2026-11-14T11:35:21+01:00",
+   "tmdbAt": "2026-12-23T11:53:56+01:00",
    "tmdbId": 1240889
   },
   "tempo": {
@@ -22579,7 +23179,7 @@
     "rt": 73
    },
    "omdbAt": "2026-12-21T12:12:12+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -22655,7 +23255,7 @@
    "ics": {
     "2027-01-06T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202125"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:35+01:00"
   },
   "the-dirty-dozen": {
@@ -22808,7 +23408,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-21T12:12:12+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -22955,6 +23555,49 @@
    },
    "tmdbAt": "2026-11-25T14:04:44+01:00",
    "tmdbId": 205054
+  },
+  "the-great-gatsby": {
+   "facts": {
+    "cast": "Leonardo Di Caprio, Carey Mulligan, Joel Edgerton, Isla Fisher, Tobey Maguire",
+    "description": "New York City, Frühjahr 1922. Nick Carraway, der sich als Schriftsteller versuchen möchte, kommt aus dem Mittelwesten der USA in die Stadt des Jazz, des Alkoholschmuggels und der lockeren Moral. Um sich bis zum großen Durchbruch seinen Lebensunterhalt zu finanzieren, arbeitet er als Aktienhändler an der Wall Street. Nick zieht in ein kleines Haus auf Long Island, wo er zum Nachbarn des geheimnisumwitterten, superreichen Jay Gatsby wird, der für seine rauschenden Partys berühmt ist. In Nicks inzwischen mit dem Ex-Sportstar Tom Buchanan verheiratete Cousine Daisy, die auf der gegenüberliegenden Seite der Bucht lebt, ist Gatsby noch immer verliebt. So lernt Nick nicht nur die Welt der oberen Zehntausend, sondern auch den Menschen Jay kennen.",
+    "director": "Baz Luhrmann",
+    "language": "Englisch",
+    "runtime": 143,
+    "title": "The Great Gatsby",
+    "year": 2013
+   },
+   "factsAt": "2026-12-23T11:53:57+01:00",
+   "ics": {
+    "2026-12-31T18:45|Votiv Kino": "https://nonstopkino.at/feed/calendar/?id=209395"
+   },
+   "omdb": {
+    "imdbRating": 7.2,
+    "imdbVotes": 650893,
+    "metascore": 55,
+    "rt": 48
+   },
+   "omdbAt": "2026-12-23T11:53:58+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "US",
+     "AU"
+    ],
+    "genres": [
+     "Drama",
+     "Liebesfilm"
+    ],
+    "imdbId": "tt1343092",
+    "origin": "us",
+    "originalTitle": "The Great Gatsby",
+    "overview": "Nicholas Carraway kommt aus der Provinz nach New York, wo er gerne in der Liga der Schönen und Reichen mitspielen würde. Eines Tages schafft er es, zu einer Party bei Jay Gatsby eingeladen zu werden, einem mysteriösen Mann, über den kaum jemand etwas weiß. Dieser tritt an ihn heran, und bittet ihn, ein Treffen mit seiner Cousine Daisy, die im Nachbarhaus lebt, in die Wege zu leiten, denn schon vor Jahren, als er noch Soldat war, hat er sich in sie verliebt. Daisys Ehemann Tom ahnt, was Gatsby vorhat, und beschuldigt diesen daher eines Verbrechens.",
+    "poster": "/nq1A7LoZEEVeToZ7fPvQcRjVNWY.jpg",
+    "runtime": 143,
+    "trailer": "https://www.youtube.com/watch?v=LXQX4mP4bmQ",
+    "year": 2013
+   },
+   "tmdbAt": "2026-12-23T11:53:57+01:00",
+   "tmdbId": 64682
   },
   "the-greatest-showman-sing-along": {
    "facts": {
@@ -23262,7 +23905,7 @@
     "rt": 52
    },
    "omdbAt": "2026-12-22T20:38:39+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -23370,7 +24013,7 @@
     "rt": 67
    },
    "omdbAt": "2026-12-22T20:38:39+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -23458,7 +24101,7 @@
     "rt": 86
    },
    "omdbAt": "2026-12-22T20:38:40+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -23501,7 +24144,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-22T20:38:40+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -23748,7 +24391,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-22T20:38:40+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AT"
@@ -23878,7 +24521,7 @@
     "rt": 73
    },
    "omdbAt": "2026-12-21T12:12:12+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -23967,7 +24610,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:13+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "RO",
@@ -24012,7 +24655,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-22T20:38:42+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24055,7 +24698,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-22T11:46:38+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -24099,7 +24742,7 @@
     "rt": 83
    },
    "omdbAt": "2026-12-22T20:38:43+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24140,7 +24783,7 @@
     "rt": 91
    },
    "omdbAt": "2026-12-22T20:38:43+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "AU",
@@ -24233,7 +24876,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:13+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "PL"
@@ -24321,7 +24964,7 @@
     "rt": 81
    },
    "omdbAt": "2026-12-22T20:38:43+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -24366,7 +25009,7 @@
     "rt": 24
    },
    "omdbAt": "2026-12-22T20:38:44+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24402,7 +25045,7 @@
     "2026-12-23T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202110",
     "2027-01-05T18:00|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202109"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:35+01:00"
   },
   "the-shop-around-the-corner": {
@@ -24427,7 +25070,7 @@
     "rt": 99
    },
    "omdbAt": "2026-12-21T12:12:13+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24470,7 +25113,7 @@
     "rt": 85
    },
    "omdbAt": "2026-12-21T12:12:14+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24555,7 +25198,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:14+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24598,7 +25241,7 @@
     "rt": 87
    },
    "omdbAt": "2026-12-21T12:12:14+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24729,7 +25372,7 @@
     "rt": 99
    },
    "omdbAt": "2026-12-22T20:38:44+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB",
@@ -24856,7 +25499,7 @@
     "rt": 68
    },
    "omdbAt": "2026-12-21T12:12:15+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -24903,7 +25546,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:15+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -24964,7 +25607,7 @@
     "rt": 98
    },
    "omdbAt": "2026-12-22T20:38:44+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -25144,7 +25787,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-22T20:38:46+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -25276,7 +25919,7 @@
     "rt": 96
    },
    "omdbAt": "2026-12-21T12:12:15+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -25312,7 +25955,7 @@
    "ics": {
     "2027-01-02T18:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201643"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:36+01:00"
   },
   "traces-%d1%81%d0%bb%d1%96%d0%b4%d0%b8": {
@@ -25378,7 +26021,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-22T20:38:46+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "GB"
@@ -25421,7 +26064,7 @@
     "rt": 57
    },
    "omdbAt": "2026-12-21T12:12:15+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -25516,7 +26159,7 @@
     "rt": 68
    },
    "omdbAt": "2026-12-21T12:12:16+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -25991,7 +26634,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-22T20:38:46+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "PL",
@@ -26106,7 +26749,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T11:46:40+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -26127,6 +26770,48 @@
    },
    "tmdbAt": "2026-12-22T11:46:39+01:00",
    "tmdbId": 1471224
+  },
+  "verflucht-normal": {
+   "facts": {
+    "cast": "Robert Aramayo, Maxine Peake, Peter Mullan, Shirley Henderson",
+    "description": "John Davidson wächst in einer schottischen Kleinstadt Anfang der 1980er Jahre auf und entwickelt mit zwölf Jahren ausgeprägte Nerventicks. Was erst Jahre später als Tourette-Syndrom diagnostiziert wird, bestimmt fortan seinen Alltag. Weder im schulischen Umfeld noch im eigenen Zuhause gelten die unkontrollierten Bewegungen und spontanen Ausrufe als medizinische Symptome, stattdessen reagiert man mit Spott oder Strafen. Rund 15 Jahre später verändert eine zufällige Begegnung mit seinem früheren Klassenkameraden Murray sowie dessen Mutter Dottie seine Situation. Als Krankenschwester begegnet sie ihm mit Verständnis, nimmt ihn in ihre Familie auf und vermittelt ihm eine Anstellung als Assistent des Hausmeisters Tommy im örtlichen Gemeindezentrum. Zwischen den beiden entwickelt sich eine enge Freundschaft, durch die John beginnt, seinen eigenen Weg zu gehen. „Verflucht Normal“ unterhält mit erstklassigem Schauspiel, einer berührenden Geschichte und einer erstaunlichen Menge an Humor.",
+    "director": "Kirk Jones",
+    "language": "Englisch",
+    "runtime": 121,
+    "title": "Verflucht normal (I swear)",
+    "year": 2025
+   },
+   "factsAt": "2026-12-23T11:53:58+01:00",
+   "ics": {
+    "2026-12-28T20:00|De France": "https://nonstopkino.at/feed/calendar/?id=209421"
+   },
+   "omdb": {
+    "imdbRating": 8.3,
+    "imdbVotes": 68158,
+    "metascore": 70,
+    "rt": 96
+   },
+   "omdbAt": "2026-12-23T11:53:59+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "GB"
+    ],
+    "genres": [
+     "Drama",
+     "Historie"
+    ],
+    "imdbId": "tt31514146",
+    "origin": "intl",
+    "originalTitle": "I Swear",
+    "overview": "Bei John Davidson wurde im Alter von 15 Jahren das Tourette-Syndrom diagnostiziert. Er kämpft sich gegen alle Widerstände durch seine schwierige Jugendzeit und bis ins Erwachsenenalter vor und findet Inspiration in der Freundlichkeit anderer, um seinen wahren Lebenssinn zu entdecken.",
+    "poster": "/2PoZYBlW5BaEUpKWz4phBQLBykX.jpg",
+    "runtime": 121,
+    "trailer": "https://www.youtube.com/watch?v=zqWYI2eaf9c",
+    "year": 2025
+   },
+   "tmdbAt": "2026-12-23T11:53:59+01:00",
+   "tmdbId": 1317149
   },
   "verity": {
    "facts": {
@@ -26186,6 +26871,49 @@
    },
    "seenAt": "2026-11-11T20:40:09+01:00",
    "tmdbAt": "2026-11-11T12:06:23+01:00"
+  },
+  "vie-privee-paris-murder-mystery": {
+   "facts": {
+    "cast": "Jodie Foster, Daniel Auteuil, Virginie Efira, Vincent Lacostev,",
+    "description": "Als die renommierte Psychiaterin Lilian Steiner vom Tod einer ihrer Patientinnen erfährt, ist sie zutiefst beunruhigt. Überzeugt davon, dass es sich um Mord handelt, beschließt sie, Nachforschungen anzustellen…",
+    "director": "Rebecca Zlotowski",
+    "language": "Französisch",
+    "runtime": 105,
+    "title": "Vie privée (Paris Murder Mystery)",
+    "year": 2025
+   },
+   "factsAt": "2026-12-23T11:53:59+01:00",
+   "ics": {
+    "2026-12-31T19:15|CineCenter": "https://nonstopkino.at/feed/calendar/?id=209239"
+   },
+   "omdb": {
+    "imdbRating": 5.9,
+    "imdbVotes": 8048,
+    "metascore": 67,
+    "rt": 82
+   },
+   "omdbAt": "2026-12-23T11:54:00+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
+   "tmdb": {
+    "countries": [
+     "FR"
+    ],
+    "genres": [
+     "Mystery",
+     "Krimi",
+     "Drama"
+    ],
+    "imdbId": "tt33852162",
+    "origin": "intl",
+    "originalTitle": "Vie privée",
+    "overview": "Die Amerikanerin Lilian Steiner (Jodie Foster) lebt seit Jahren in Paris und hat sich dort einen Namen als brillante Therapeutin gemacht. Als ihre Patientin Paula (Virginie Efira) unter mysteriösen Umständen ums Leben kommt, ist sie fassungslos. War es wirklich Selbstmord, wie die Polizei rasch annimmt? Oder hat jemand sehr geschickt nachgeholfen? Zusammen mit ihrem Ex-Mann Gabriel (Daniel Auteuil), der noch immer nicht von ihr lassen kann, begibt sich Lilian auf eine turbulente Spurensuche, um dem Geheimnis von Paula auf die Spur zu kommen.  Regisseurin Rebecca Zlotowski gelingt ein temporeicher Cocktail voller überraschender Wendungen und pointierter Dialoge, der mit viel Fantasie und Leichtigkeit zwischen Humor, Spannung und Romantik navigiert.",
+    "poster": "/gzHDNvKTyI1TjyXrX8LozvJYiak.jpg",
+    "runtime": 105,
+    "trailer": "https://www.youtube.com/watch?v=6UzN7rRUDwA",
+    "year": 2025
+   },
+   "tmdbAt": "2026-12-23T11:54:00+01:00",
+   "tmdbId": 1290432
   },
   "vienna-screenings-film-festival-2026": {
    "facts": {
@@ -26441,7 +27169,7 @@
     "2026-12-25T20:45|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202136",
     "2027-01-05T17:30|Metro Kinokulturhaus": "https://nonstopkino.at/feed/calendar/?id=202135"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:36+01:00"
   },
   "was-haben-wir-gelacht": {
@@ -26468,7 +27196,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T11:46:41+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "DE"
@@ -26706,7 +27434,7 @@
    "ics": {
     "2027-01-05T18:00|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201609"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:36+01:00"
   },
   "was-ist-film-programm-30": {
@@ -26723,7 +27451,7 @@
    "ics": {
     "2027-01-05T20:30|Filmmuseum": "https://nonstopkino.at/feed/calendar/?id=201608"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:37+01:00"
   },
   "wax-gold": {
@@ -26789,7 +27517,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T12:12:16+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -26877,7 +27605,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:47+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR",
@@ -27020,7 +27748,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:16+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -27065,7 +27793,7 @@
     "rt": 92
    },
    "omdbAt": "2026-12-21T12:12:16+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -27548,7 +28276,7 @@
     "rt": 93
    },
    "omdbAt": "2026-12-22T20:38:47+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -27611,7 +28339,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-22T20:38:47+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -27654,7 +28382,7 @@
     "rt": 79
    },
    "omdbAt": "2026-12-22T20:38:47+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -27739,7 +28467,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:48+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "FR"
@@ -27823,7 +28551,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T12:12:17+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -27866,7 +28594,7 @@
     "rt": 73
    },
    "omdbAt": "2026-12-22T20:38:48+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US",
@@ -28187,7 +28915,7 @@
     "rt": 97
    },
    "omdbAt": "2026-12-22T20:38:48+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdb": {
     "countries": [
      "US"
@@ -28223,7 +28951,7 @@
     "2026-12-28T15:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=205198",
     "2027-01-02T15:00|Filmcasino": "https://nonstopkino.at/feed/calendar/?id=205197"
    },
-   "seenAt": "2026-12-23T02:44:39+01:00",
+   "seenAt": "2026-12-23T11:54:02+01:00",
    "tmdbAt": "2026-12-23T02:44:37+01:00"
   },
   "yugo-goes-to-america-yugo-ide-u-ameriku": {
@@ -28455,7 +29183,7 @@
     "trailer": "https://www.youtube.com/watch?v=zbZvQRtp3YU",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1016069": {
    "at": "2026-12-20T13:52:33+01:00",
@@ -28495,7 +29223,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:31+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1046771": {
    "at": "2026-12-21T12:12:28+01:00",
@@ -28535,7 +29263,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:51+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1056272": {
    "at": "2026-12-21T12:12:31+01:00",
@@ -28573,7 +29301,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T03:52:00+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1074074": {
    "at": "2026-12-21T12:12:24+01:00",
@@ -28611,7 +29339,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T03:52:01+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1096228": {
    "at": "2026-12-21T12:12:24+01:00",
@@ -28648,7 +29376,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-21T22:18:47+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "10997": {
    "at": "2026-12-15T10:26:34+01:00",
@@ -28736,7 +29464,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:36+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "11047": {
    "at": "2026-12-21T12:12:28+01:00",
@@ -28782,7 +29510,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:24+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1145110": {
    "at": "2026-12-21T12:12:21+01:00",
@@ -28820,7 +29548,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:16+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "11454": {
    "at": "2026-12-21T12:12:40+01:00",
@@ -28864,7 +29592,7 @@
     "rt": 82
    },
    "omdbAt": "2026-12-15T10:19:45+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1147572": {
    "at": "2026-12-20T13:52:33+01:00",
@@ -28904,7 +29632,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:21+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1165366": {
    "at": "2026-12-21T12:12:23+01:00",
@@ -28945,7 +29673,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:46+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1170608": {
    "at": "2026-12-15T10:26:34+01:00",
@@ -29022,7 +29750,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-21T12:12:20+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1214368": {
    "at": "2026-12-21T12:12:22+01:00",
@@ -29061,7 +29789,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:21+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1228841": {
    "at": "2026-12-21T12:12:36+01:00",
@@ -29102,7 +29830,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1234054": {
    "at": "2026-12-21T12:12:26+01:00",
@@ -29140,7 +29868,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:20+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1254800": {
    "at": "2026-12-21T12:12:28+01:00",
@@ -29178,7 +29906,7 @@
     "rt": 70
    },
    "omdbAt": "2026-12-21T22:18:50+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1260649": {
    "at": "2026-12-21T12:12:20+01:00",
@@ -29258,7 +29986,7 @@
     "rt": 51
    },
    "omdbAt": "2026-12-22T03:52:01+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1300926": {
    "at": "2026-12-21T12:12:20+01:00",
@@ -29345,7 +30073,7 @@
     "rt": 50
    },
    "omdbAt": "2026-12-21T22:18:52+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1319522": {
    "at": "2026-12-21T12:12:26+01:00",
@@ -29382,7 +30110,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:48+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1337446": {
    "at": "2026-12-21T12:12:33+01:00",
@@ -29421,7 +30149,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:50+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1365378": {
    "at": "2026-12-21T12:12:27+01:00",
@@ -29459,7 +30187,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:49+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1372443": {
    "at": "2026-12-20T13:52:33+01:00",
@@ -29496,7 +30224,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:23+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1384758": {
    "at": "2026-12-21T12:12:22+01:00",
@@ -29536,7 +30264,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:45+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1391239": {
    "at": "2026-12-21T12:12:21+01:00",
@@ -29575,7 +30303,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:45+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1396640": {
    "at": "2026-12-21T12:12:30+01:00",
@@ -29614,7 +30342,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:51+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1399459": {
    "at": "2026-12-21T12:12:32+01:00",
@@ -29652,7 +30380,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:54+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1401459": {
    "at": "2026-12-21T12:12:20+01:00",
@@ -29688,7 +30416,7 @@
     "trailer": "https://www.youtube.com/watch?v=frg59VOungA",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1403189": {
    "at": "2026-12-21T12:12:27+01:00",
@@ -29726,7 +30454,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:49+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1404582": {
    "at": "2026-12-21T12:12:34+01:00",
@@ -29767,7 +30495,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:54+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1404684": {
    "at": "2026-12-15T10:26:37+01:00",
@@ -29830,7 +30558,7 @@
     "trailer": "https://www.youtube.com/watch?v=0parbJjb-WE",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1425859": {
    "at": "2026-12-21T12:12:23+01:00",
@@ -29869,7 +30597,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:47+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1426809": {
    "at": "2026-12-21T12:12:31+01:00",
@@ -29906,7 +30634,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:52+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1430841": {
    "at": "2026-12-20T13:52:33+01:00",
@@ -29945,7 +30673,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:29+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1437981": {
    "at": "2026-12-21T12:12:22+01:00",
@@ -29987,7 +30715,7 @@
     "rt": 95
    },
    "omdbAt": "2026-12-21T22:18:45+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1440304": {
    "at": "2026-12-21T12:12:30+01:00",
@@ -30024,7 +30752,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:52+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1440769": {
    "at": "2026-12-21T12:12:22+01:00",
@@ -30064,7 +30792,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:45+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1442669": {
    "at": "2026-12-21T12:12:27+01:00",
@@ -30103,7 +30831,7 @@
     "rt": 54
    },
    "omdbAt": "2026-12-21T22:18:50+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1459622": {
    "at": "2026-12-15T10:26:48+01:00",
@@ -30173,7 +30901,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:48+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1470034": {
    "at": "2026-12-21T12:12:30+01:00",
@@ -30212,7 +30940,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:53+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1470039": {
    "at": "2026-12-21T12:12:19+01:00",
@@ -30255,7 +30983,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:43+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1471224": {
    "at": "2026-12-21T12:12:26+01:00",
@@ -30294,7 +31022,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:48+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1496491": {
    "at": "2026-12-21T12:12:29+01:00",
@@ -30331,7 +31059,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:51+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1504729": {
    "at": "2026-12-21T12:12:24+01:00",
@@ -30371,7 +31099,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:23+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1504880": {
    "at": "2026-12-21T12:12:34+01:00",
@@ -30408,7 +31136,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:55+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1507840": {
    "at": "2026-12-21T12:12:42+01:00",
@@ -30439,7 +31167,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1517161": {
    "at": "2026-12-15T10:26:45+01:00",
@@ -30508,7 +31236,7 @@
     "rt": 94
    },
    "omdbAt": "2026-12-21T22:18:47+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1529848": {
    "at": "2026-12-21T12:12:37+01:00",
@@ -30551,7 +31279,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1532610": {
    "at": "2026-12-21T12:12:22+01:00",
@@ -30591,7 +31319,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:46+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1533741": {
    "at": "2026-12-23T02:44:38+01:00",
@@ -30622,7 +31350,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1537157": {
    "at": "2026-12-21T12:12:31+01:00",
@@ -30664,7 +31392,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:53+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1539642": {
    "at": "2026-12-21T12:12:29+01:00",
@@ -30701,7 +31429,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:52+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1554138": {
    "at": "2026-12-21T12:12:32+01:00",
@@ -30731,7 +31459,7 @@
     "trailer": "",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1554807": {
    "at": "2026-12-22T20:38:51+01:00",
@@ -30771,7 +31499,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:51+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1555734": {
    "at": "2026-12-21T12:12:36+01:00",
@@ -30812,7 +31540,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:51+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1556894": {
    "at": "2026-12-21T12:12:36+01:00",
@@ -30847,7 +31575,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1562691": {
    "at": "2026-12-20T13:52:34+01:00",
@@ -30885,7 +31613,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:36+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1563558": {
    "at": "2026-12-21T12:12:35+01:00",
@@ -30925,7 +31653,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:54+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1571521": {
    "at": "2026-12-21T12:12:32+01:00",
@@ -30965,7 +31693,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:53+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1571904": {
    "at": "2026-12-21T12:12:34+01:00",
@@ -31004,7 +31732,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:55+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1579338": {
    "at": "2026-12-21T12:12:35+01:00",
@@ -31041,7 +31769,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:55+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1585239": {
    "at": "2026-12-21T12:12:22+01:00",
@@ -31072,7 +31800,7 @@
     "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1591487": {
    "at": "2026-12-21T12:12:39+01:00",
@@ -31102,7 +31830,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1599073": {
    "at": "2026-12-20T13:52:33+01:00",
@@ -31139,7 +31867,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:30+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1603262": {
    "at": "2026-12-21T12:12:24+01:00",
@@ -31178,7 +31906,7 @@
     "rt": 76
    },
    "omdbAt": "2026-12-15T10:19:18+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1609274": {
    "at": "2026-12-21T12:12:28+01:00",
@@ -31219,7 +31947,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:50+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1616861": {
    "at": "2026-12-21T12:12:19+01:00",
@@ -31259,7 +31987,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T22:18:44+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1618195": {
    "at": "2026-12-21T12:12:34+01:00",
@@ -31289,7 +32017,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1619903": {
    "at": "2026-12-21T12:12:25+01:00",
@@ -31328,7 +32056,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:48+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1620210": {
    "at": "2026-12-22T20:38:51+01:00",
@@ -31358,7 +32086,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1625205": {
    "at": "2026-12-21T12:12:27+01:00",
@@ -31395,7 +32123,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:49+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1632665": {
    "at": "2026-12-21T12:12:28+01:00",
@@ -31434,7 +32162,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:30+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1638257": {
    "at": "2026-12-21T12:12:38+01:00",
@@ -31464,7 +32192,7 @@
     "trailer": "",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1640576": {
    "at": "2026-12-21T12:12:39+01:00",
@@ -31501,7 +32229,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:39+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1653830": {
    "at": "2026-12-21T12:12:36+01:00",
@@ -31540,7 +32268,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:54+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1666089": {
    "at": "2026-12-21T12:12:32+01:00",
@@ -31579,7 +32307,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-22T20:38:50+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1666864": {
    "at": "2026-12-21T12:12:29+01:00",
@@ -31618,7 +32346,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T22:18:51+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1675753": {
    "at": "2026-12-20T13:52:33+01:00",
@@ -31655,7 +32383,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:25+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1675803": {
    "at": "2026-12-21T12:12:41+01:00",
@@ -31685,7 +32413,7 @@
     "trailer": "https://www.youtube.com/watch?v=diu1DKURzx8",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1702769": {
    "at": "2026-12-21T12:12:41+01:00",
@@ -31713,7 +32441,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1703629": {
    "at": "2026-12-21T12:12:35+01:00",
@@ -31750,7 +32478,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:41+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1706730": {
    "at": "2026-12-15T10:26:42+01:00",
@@ -31820,7 +32548,7 @@
     "trailer": "https://www.youtube.com/watch?v=gBa6NiFW3Ek",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1711927": {
    "at": "2026-12-21T12:12:37+01:00",
@@ -31848,7 +32576,7 @@
     "trailer": "",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1728590": {
    "at": "2026-12-21T12:12:19+01:00",
@@ -31885,7 +32613,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:11+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1733988": {
    "at": "2026-12-21T12:12:39+01:00",
@@ -31948,7 +32676,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1764175": {
    "at": "2026-12-21T12:12:32+01:00",
@@ -31986,7 +32714,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:35+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1767269": {
    "at": "2026-12-21T12:12:36+01:00",
@@ -32023,7 +32751,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:55+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1773511": {
    "at": "2026-12-21T12:12:33+01:00",
@@ -32053,7 +32781,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1783749": {
    "at": "2026-12-21T12:12:40+01:00",
@@ -32083,7 +32811,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1795551": {
    "at": "2026-12-21T12:12:42+01:00",
@@ -32111,7 +32839,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1795556": {
    "at": "2026-12-21T12:12:41+01:00",
@@ -32139,7 +32867,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1797335": {
    "at": "2026-12-21T12:12:33+01:00",
@@ -32177,7 +32905,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:53+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1797424": {
    "at": "2026-12-21T12:12:34+01:00",
@@ -32215,7 +32943,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1807142": {
    "at": "2026-12-21T12:12:39+01:00",
@@ -32245,7 +32973,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1817164": {
    "at": "2026-12-21T12:12:19+01:00",
@@ -32276,7 +33004,7 @@
     "trailer": "",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1820088": {
    "at": "2026-12-21T12:12:26+01:00",
@@ -32313,7 +33041,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:33+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1821550": {
    "at": "2026-12-23T02:44:39+01:00",
@@ -32344,7 +33072,7 @@
     "trailer": "https://www.youtube.com/watch?v=IqAtXxm6O_A",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1826758": {
    "at": "2026-12-21T12:12:37+01:00",
@@ -32421,7 +33149,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:49+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1847729": {
    "at": "2026-12-21T12:12:42+01:00",
@@ -32447,7 +33175,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1849629": {
    "at": "2026-12-21T12:12:35+01:00",
@@ -32484,7 +33212,7 @@
     "trailer": "https://www.youtube.com/watch?v=fGgFqiILbTg",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1849682": {
    "at": "2026-12-21T12:12:40+01:00",
@@ -32517,7 +33245,7 @@
     "trailer": "https://www.youtube.com/watch?v=jdMud0vL_GE",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1854843": {
    "at": "2026-12-21T12:12:41+01:00",
@@ -32545,7 +33273,7 @@
     "trailer": "https://www.youtube.com/watch?v=4BqV9ATKb34",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1858218": {
    "at": "2026-12-21T12:12:38+01:00",
@@ -32575,7 +33303,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1860292": {
    "at": "2026-12-21T12:12:38+01:00",
@@ -32612,7 +33340,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T12:12:38+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1865458": {
    "at": "2026-12-21T12:12:42+01:00",
@@ -32640,7 +33368,7 @@
     "trailer": "",
     "year": null
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1868953": {
    "at": "2026-12-21T12:12:40+01:00",
@@ -32668,7 +33396,7 @@
     "trailer": "https://www.youtube.com/watch?v=VSx-95PCT4A",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1881416": {
    "at": "2026-12-22T11:46:43+01:00",
@@ -32701,7 +33429,7 @@
     "trailer": "https://www.youtube.com/watch?v=2mv8sEpJ3u0",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1882638": {
    "at": "2026-12-22T20:38:52+01:00",
@@ -32731,7 +33459,7 @@
     "trailer": "",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1886195": {
    "at": "2026-12-22T11:46:43+01:00",
@@ -32771,7 +33499,7 @@
     "trailer": "https://www.youtube.com/watch?v=7m_V78EzaNo",
     "year": 2027
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "1887706": {
    "at": "2026-12-21T12:12:42+01:00",
@@ -32793,7 +33521,7 @@
     "trailer": "",
     "year": null
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "32319": {
    "at": "2026-12-21T12:12:32+01:00",
@@ -32836,7 +33564,7 @@
     "rt": 89
    },
    "omdbAt": "2026-12-15T10:19:31+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "445": {
    "at": "2026-12-21T12:12:26+01:00",
@@ -32881,7 +33609,7 @@
     "trailer": "https://www.youtube.com/watch?v=DKBWZ8Yfsck",
     "year": 2005
    },
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "52721": {
    "at": "2026-12-21T12:12:33+01:00",
@@ -32926,7 +33654,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:29+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "531429": {
    "at": "2026-12-20T13:52:34+01:00",
@@ -32968,7 +33696,7 @@
     "trailer": "",
     "year": 1974
    },
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "621304": {
    "at": "2026-12-21T12:12:23+01:00",
@@ -33007,7 +33735,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:46+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "830721": {
    "at": "2026-12-15T10:26:38+01:00",
@@ -33085,7 +33813,7 @@
     "rt": 80
    },
    "omdbAt": "2026-12-21T22:18:50+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "920167": {
    "at": "2026-12-21T12:12:19+01:00",
@@ -33129,7 +33857,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-21T22:18:44+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "934372": {
    "at": "2026-12-21T12:12:35+01:00",
@@ -33163,7 +33891,7 @@
     "year": 2026
    },
    "omdbAt": "2026-12-21T22:18:56+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "9385": {
    "at": "2026-12-21T12:12:25+01:00",
@@ -33209,7 +33937,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:20+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "947493": {
    "at": "2026-12-21T12:12:24+01:00",
@@ -33249,7 +33977,7 @@
     "rt": 100
    },
    "omdbAt": "2026-12-21T22:18:47+01:00",
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "969681": {
    "at": "2026-12-21T12:12:20+01:00",
@@ -33291,7 +34019,7 @@
     "trailer": "https://www.youtube.com/watch?v=6S1CDWZfuM0",
     "year": 2026
    },
-   "seenAt": "2026-12-23T02:44:38+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "991332": {
    "at": "2026-12-21T12:12:41+01:00",
@@ -33335,7 +34063,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:43+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   },
   "9929": {
    "at": "2026-12-21T12:12:27+01:00",
@@ -33381,7 +34109,7 @@
     "rt": null
    },
    "omdbAt": "2026-12-15T10:19:22+01:00",
-   "seenAt": "2026-12-23T02:44:39+01:00"
+   "seenAt": "2026-12-23T11:54:02+01:00"
   }
  }
 }
